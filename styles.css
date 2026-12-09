@@ -467,3 +467,11 @@ button{ font-family:inherit; cursor:pointer; }
 @media(max-width:560px){ .scope-grid{ grid-template-columns:1fr; } }
 
 .dev-note{ font-size:13.5px; color:var(--text3); text-align:center; }
+
+/* ---------------- How it starts / barns ---------------- */
+.start-steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+@media(max-width:860px){ .start-steps{ grid-template-columns:1fr; } }
+.feature-grid.two-col{ grid-template-columns:repeat(2,1fr); }
+@media(max-width:560px){ .feature-grid.two-col{ grid-template-columns:1fr; } }
+.shared-value{ margin-top:32px; text-align:center; }
+.shared-value h3{ font-size:clamp(18px,2.4vw,22px); margin:0; }
