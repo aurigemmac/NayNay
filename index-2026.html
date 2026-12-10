@@ -29,10 +29,7 @@
     <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true"></span>NayNay</a>
     <nav class="nav-links">
       <a href="#ecosystem">Ecosystem</a>
-      <a href="#barns">Barns</a>
-      <a href="#payments">Payments</a>
       <a href="#features">Features</a>
-      <a href="#screenshots">Screenshots</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="developers.html">Developers</a>
@@ -158,105 +155,40 @@
     </div>
   </section>
 
-  <!-- ============ FOR BARNS ============ -->
-  <section class="section" id="barns">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">For barns</span>
-        <h2>Everything a barn runs on, in one place.</h2>
-        <p>Managers, staff, boarders, and the pros who visit all work from the same barn, so the day's work, the hours, and the billing stop living in separate notebooks, group texts, and spreadsheets.</p>
-      </div>
-      <div class="feature-grid two-col">
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">checklist</span>
-          <h3>The day's work, for whoever's on shift</h3>
-          <p>Repeating barn tasks like feeding, turnout, and meds, plus one-time notes to staff, in one list. Staff on shift see exactly what needs doing today and tick it off as they go.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">schedule</span>
-          <h3>Staff hours and schedules</h3>
-          <p>Staff clock in and out and see their own hours and upcoming shifts. Managers set the schedule, fix a missed clock-out, and see what's owed for each pay period.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">receipt_long</span>
-          <h3>Boarding that bills itself</h3>
-          <p>Price board by the month and give each horse a board plan. Every owner gets one invoice a month, paid automatically from the card or bank account they keep on file.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">library_add</span>
-          <h3>Bring your whole barn in at once</h3>
-          <p>Add many horses in one pass, or start from the paperwork you already have. Then invite owners to take over their own horse's record.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PAYMENTS ============ -->
-  <section class="section" id="payments">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Payments</span>
-        <h2>Get paid through NayNay.</h2>
-        <p>Barns and professionals get paid into their own account, the way their clients already like to pay. Every payment is tied to the visit, lesson, or month of board it's for.</p>
-      </div>
-      <div class="feature-grid">
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">credit_card</span>
-          <h3>Every way your clients pay</h3>
-          <p>Card on file, bank account, or tap a card on your phone at the barn. Cash and checks get recorded too, so every payment is in one place.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">event_available</span>
-          <h3>Deposits, holds, and prepay</h3>
-          <p>Choose how each service is paid. Take a deposit when a visit is booked or hold the card, and collect the rest when the work is done.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">confirmation_number</span>
-          <h3>Lesson packs and credits</h3>
-          <p>Sell five lessons at a discount. Credits sit in the owner's wallet and apply automatically at checkout.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">receipt_long</span>
-          <h3>Monthly board invoices</h3>
-          <p>One invoice per owner each month, covering board and any extras, paid automatically.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">account_balance_wallet</span>
-          <h3>Clear for both sides</h3>
-          <p>Owners see what they owe and what they've paid. Barns and pros see who's paid, who hasn't, and what's coming in.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">handshake</span>
-          <h3>Barns and pros, settled</h3>
-          <p>When a pro works at a barn, everyone can see who was paid what, for which horse and which visit.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ FEATURES ============ -->
   <section class="section" id="features">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Features</span>
         <h2>Built around how care actually happens.</h2>
-        <p>Every feature exists because something in this workflow used to live on paper, in a text thread, or in someone's memory.</p>
+        <p>Every feature exists because something in this workflow used to live on paper, in a text thread, or in someone's memory. Pick who you are to see what NayNay does for you.</p>
       </div>
-      <div class="feature-grid">
+
+      <div class="pricing-toggle feature-toggle" role="tablist" aria-label="Features for">
+        <button class="toggle-opt active" type="button" role="tab" aria-selected="true" data-feature-audience="owners">Owners</button>
+        <button class="toggle-opt" type="button" role="tab" aria-selected="false" data-feature-audience="barns">Barns</button>
+        <button class="toggle-opt" type="button" role="tab" aria-selected="false" data-feature-audience="pros">Pros</button>
+      </div>
+
+      <div class="feature-panel" data-feature-panel="owners">
+        <div class="feature-grid">
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">hub</span>
           <h3>Horse Profile</h3>
-          <p>A complete, unified profile for every horse — pedigree, ownership, immunizations, insurance, lab results, vet visits, training and rehab schedules, feed and medication programs, competition history, and more. No scattered folders, no memory-reliant logs.</p>
+          <p>A complete, unified profile for every horse — pedigree, ownership, immunizations, insurance, lab results, vet visits, training and rehab schedules, feed and medication programs, competition history, and more.</p>
+          <button class="see-it" type="button" data-shot="horse-profile">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
         </div>
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">assignment</span>
-          <h3>Documentation</h3>
-          <p>Log vitals, observations, vaccines, exams, and lab results — each in a guided flow built for how care actually happens. Snap a photo or video right from your phone to document an observation in the moment. Once submitted, it's instantly part of the horse's permanent record, visible to the owner and barn.</p>
+          <h3>Health Record &amp; Documentation</h3>
+          <p>Vitals, observations, vaccines, exams, imaging, and lab results, each in a guided flow. Snap a photo or video from your phone, and it's part of the permanent record right away.</p>
+          <button class="see-it" type="button" data-shot="health-exam">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
         </div>
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">event_available</span>
           <h3>Schedule &amp; Visits</h3>
-          <p>One schedule with day, week, and month views across your horses, your barn, and the pros who visit. Professionals schedule visits to a barn, and owners book appointments directly. No separate booking app, no phone tag.</p>
+          <p>One schedule with day, week, and month views across your horses. Book appointments with your vet, farrier, or trainer directly. No phone tag.</p>
+          <button class="see-it" type="button" data-shot="schedule">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
         </div>
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">fitness_center</span>
@@ -266,24 +198,141 @@
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">forum</span>
           <h3>Messaging</h3>
-          <p>Messaging is the thread that holds everyone around a horse together. Conversations can start automatically right after documentation — an exam, a vitals check, a vaccine, an observation — so the right people are looped in without a separate update, and scheduling can happen right there in the thread.</p>
-        </div>
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">mic</span>
-          <h3>Natural Language Logging</h3>
-          <p>Tell NayNay what happened, in your own words — including the shorthand and terminology vets already use. Rattle off vitals during an exam and NayNay captures the detail correctly, without you stopping to fill out a form.</p>
+          <p>Conversations around each horse, started automatically after an exam, a vaccine, or an observation, so the right people are looped in. Scheduling can happen right in the thread.</p>
+          <button class="see-it" type="button" data-shot="messages">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
         </div>
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">group_add</span>
           <h3>Invitations &amp; Connections</h3>
-          <p>Invite your barn, vet, farrier, or trainer from the horse, the barn, or the practice. One code or link can cover several horses. The owner decides who has access to the health record.</p>
+          <p>Invite your barn, vet, farrier, or trainer with one code or link, even for several horses. You decide who has access to the health record.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">mic</span>
+          <h3>Log It Your Way</h3>
+          <p>Tell NayNay what happened in your own words, or tap a quick action to schedule, document, or upload. NayNay captures the detail without a long form.</p>
         </div>
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">emoji_events</span>
-          <h3>Competition Integration</h3>
-          <p>Registration, entry documentation, and results connect automatically to each horse's health and training history — so you can see which horses are thriving, which are lagging, and adjust care or training accordingly.</p>
+          <h3>Competition Records</h3>
+          <p>Entries, results, and event paperwork sit next to each horse's training and care, so you can see which horses are thriving and which are lagging.</p>
         </div>
-        <!-- Hidden for now; may be reintroduced later.
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">devices</span>
+          <h3>Web, iOS &amp; Android</h3>
+          <p>Native apps, not a wrapped webpage. Use your camera to capture observations, get push notifications the moment something changes, and pick up on any device.</p>
+        </div>
+        </div>
+      </div>
+      <div class="feature-panel" data-feature-panel="barns" hidden>
+        <div class="feature-grid">
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">checklist</span>
+          <h3>The Day's Work, for Whoever's on Shift</h3>
+          <p>Repeating barn tasks like feeding, turnout, and meds, plus one-time notes to staff, in one list. Staff on shift see exactly what needs doing today and tick it off as they go.</p>
+          <button class="see-it" type="button" data-shot="barn-home">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">schedule</span>
+          <h3>Staff Hours &amp; Schedules</h3>
+          <p>Staff clock in and out and see their own hours and upcoming shifts. Managers set the schedule, fix a missed clock-out, and see what's owed for each pay period.</p>
+          <button class="see-it" type="button" data-shot="staff-hours">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">receipt_long</span>
+          <h3>Boarding That Bills Itself</h3>
+          <p>Price board by the month and give each horse a board plan. Every owner gets one invoice a month, paid automatically from the card or bank account they keep on file.</p>
+          <button class="see-it" type="button" data-shot="invoices">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">library_add</span>
+          <h3>Bring Your Whole Barn In at Once</h3>
+          <p>Add many horses in one pass, or start from the paperwork you already have. Then invite owners to take over their own horse's record.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">event_available</span>
+          <h3>One Barn Schedule</h3>
+          <p>Rides, sessions, tasks, and pro visits across every horse in the barn, in day, week, and month views.</p>
+          <button class="see-it" type="button" data-shot="schedule">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">fitness_center</span>
+          <h3>Feed, Meds &amp; Programs</h3>
+          <p>Log feed and medication intake and run each horse's weekly training and rehab program, so care stays consistent across staff and shifts.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">credit_card</span>
+          <h3>Get Paid Every Way Boarders Pay</h3>
+          <p>Card on file, bank account, or tap a card on your phone at the barn. Cash and checks get recorded too, so every payment is in one place.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">handshake</span>
+          <h3>Barns and Pros, Settled</h3>
+          <p>When a pro works at your barn, everyone can see who was paid what, for which horse and which visit.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">forum</span>
+          <h3>Owners in the Loop</h3>
+          <p>Owners see feeding changes, sessions, and notes without asking, and message the barn about their horse in one thread.</p>
+          <button class="see-it" type="button" data-shot="messages">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        </div>
+      </div>
+      <div class="feature-panel" data-feature-panel="pros" hidden>
+        <div class="feature-grid">
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">assignment</span>
+          <h3>Care Documentation</h3>
+          <p>Document exams, vaccinations, lab results, and treatment plans once, in a guided flow built for each. The owner and barn see them right away, without a phone call or a fax.</p>
+          <button class="see-it" type="button" data-shot="health-exam">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">event_available</span>
+          <h3>Schedule &amp; Visits</h3>
+          <p>Schedule visits to a barn and let owners book appointments with you directly, in one calendar with your clinical work.</p>
+          <button class="see-it" type="button" data-shot="schedule">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">event_upcoming</span>
+          <h3>Deposits, Holds &amp; Prepay</h3>
+          <p>Choose how each service is paid. Take a deposit when a visit is booked or hold the card, and collect the rest when the work is done.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">confirmation_number</span>
+          <h3>Lesson Packs &amp; Credits</h3>
+          <p>Sell five lessons at a discount. Credits sit in the owner's wallet and apply automatically at checkout.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">credit_card</span>
+          <h3>Every Way Your Clients Pay</h3>
+          <p>Get paid into your own account by card on file, bank account, or tap-to-pay on your phone. Cash and checks get recorded too.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">account_balance_wallet</span>
+          <h3>Clear for Both Sides</h3>
+          <p>Clients see what they owe and what they've paid. You see who's paid, who hasn't, and what's coming in.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">mic</span>
+          <h3>Natural Language Logging</h3>
+          <p>Rattle off vitals during an exam in the shorthand you already use, and NayNay captures the detail correctly, without stopping to fill out a form.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">forum</span>
+          <h3>Messaging</h3>
+          <p>A thread for every visit and every horse, with the owner and barn already in it.</p>
+          <button class="see-it" type="button" data-shot="messages">See it<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">group_add</span>
+          <h3>Your Client Network</h3>
+          <p>Owners and barns invite you to their horses, and every horse in your client network is free. Nothing counts toward a limit, for you or for them.</p>
+        </div>
+        </div>
+      </div>
+
+      <p class="see-all"><button class="see-it" type="button" data-shot="horse-profile">See all screenshots<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></p>
+
+      <!-- Hidden for now; may be reintroduced later.
         <div class="feature-card">
           <span class="material-symbols-outlined feature-icon">handshake</span>
           <h3>Trial &amp; Sales</h3>
@@ -300,76 +349,79 @@
           <p>Intelligent analysis flags potential health or performance risks based on event context and historical data, with actionable recommendations — not just a dashboard of numbers.</p>
         </div>
         -->
-        <div class="feature-card">
-          <span class="material-symbols-outlined feature-icon">devices</span>
-          <h3>Multiplatform, Built Native</h3>
-          <p>NayNay works on the web, iOS, and Android — with real native integrations, not a wrapped webpage. Use your camera to capture observations, get push notifications the moment something changes, and pick up right where you left off on any device.</p>
-        </div>
-      </div>
     </div>
   </section>
 
-  <!-- ============ SCREENSHOTS ============ -->
-  <section class="section" id="screenshots">
-    <div class="wrap">
-      <div class="section-head center" style="margin-left:auto;margin-right:auto;">
-        <span class="eyebrow">See it in action</span>
-        <h2>A closer look at NayNay.</h2>
-        <p>The same record, viewed from wherever you sit in the ecosystem — owner, barn, or professional — plus the tools a barn runs on.</p>
+  <!-- ============ SCREENSHOT CAROUSEL ============ -->
+  <dialog class="shot-modal" id="shot-modal" aria-label="NayNay screenshots">
+    <div class="shot-modal-inner">
+      <button class="shot-close" type="button" aria-label="Close screenshots"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+      <div class="carousel">
+        <button class="carousel-nav prev" type="button" aria-label="Previous screenshot"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button>
+        <div class="carousel-track" tabindex="0">
+          <figure class="carousel-slide" id="shot-horse-profile" data-shot-slide="horse-profile">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-horse-profile-light.jpg" alt="NayNay horse profile screen showing Apollo's health, training, and appointment details" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-horse-profile-dark.jpg" alt="NayNay horse profile screen showing Apollo's health, training, and appointment details" loading="lazy" />
+            </div>
+            <figcaption>Horse Profile</figcaption>
+          </figure>
+          <figure class="carousel-slide" id="shot-health-exam" data-shot-slide="health-exam">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-health-exam-light.png" alt="NayNay health record screen showing Apollo's exams and visits, including a lameness exam with Dr. Goudz" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-health-exam-dark.png" alt="NayNay health record screen showing Apollo's exams and visits, including a lameness exam with Dr. Goudz" loading="lazy" />
+            </div>
+            <figcaption>Health Record</figcaption>
+          </figure>
+          <figure class="carousel-slide" id="shot-schedule" data-shot-slide="schedule">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-schedule-light.jpg" alt="NayNay schedule showing the week's training sessions across a barn's horses" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-schedule-dark.jpg" alt="NayNay schedule showing the week's training sessions across a barn's horses" loading="lazy" />
+            </div>
+            <figcaption>Schedule</figcaption>
+          </figure>
+          <figure class="carousel-slide" id="shot-messages" data-shot-slide="messages">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-messages-light.png" alt="NayNay messaging screen showing a conversation between a vet and barn manager about an upcoming visit" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-messages-dark.png" alt="NayNay messaging screen showing a conversation between a vet and barn manager about an upcoming visit" loading="lazy" />
+            </div>
+            <figcaption>Messaging</figcaption>
+          </figure>
+          <figure class="carousel-slide" id="shot-barn-home" data-shot-slide="barn-home">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-barn-home-light.jpg" alt="NayNay barn home for Sunrise Stables with tasks, services, scheduling, payroll, and payments" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-barn-home-dark.jpg" alt="NayNay barn home for Sunrise Stables with tasks, services, scheduling, payroll, and payments" loading="lazy" />
+            </div>
+            <figcaption>Barn Home</figcaption>
+          </figure>
+          <figure class="carousel-slide" id="shot-staff-hours" data-shot-slide="staff-hours">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-staff-hours-light.jpg" alt="NayNay payroll screen showing each staff member's hours, hourly rate, and pay for the week" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-staff-hours-dark.jpg" alt="NayNay payroll screen showing each staff member's hours, hourly rate, and pay for the week" loading="lazy" />
+            </div>
+            <figcaption>Staff Hours</figcaption>
+          </figure>
+          <figure class="carousel-slide" id="shot-invoices" data-shot-slide="invoices">
+            <div class="phone">
+              <img class="shot-light" src="images/screenshot-invoices-light.jpg" alt="NayNay invoices screen listing monthly board invoices for each owner" loading="lazy" />
+              <img class="shot-dark" src="images/screenshot-invoices-dark.jpg" alt="NayNay invoices screen listing monthly board invoices for each owner" loading="lazy" />
+            </div>
+            <figcaption>Boarding Invoices</figcaption>
+          </figure>
+        </div>
+        <button class="carousel-nav next" type="button" aria-label="Next screenshot"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
       </div>
-      <div class="shots-row">
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-horse-profile-light.jpg" alt="NayNay horse profile screen showing Apollo's health, training, and appointment details" />
-            <img class="shot-dark" src="images/screenshot-horse-profile-dark.jpg" alt="NayNay horse profile screen showing Apollo's health, training, and appointment details" />
-          </div>
-          <p class="cap">Horse Profile</p>
-        </div>
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-health-exam-light.png" alt="NayNay health record screen showing Apollo's exams and visits, including a lameness exam with Dr. Goudz" />
-            <img class="shot-dark" src="images/screenshot-health-exam-dark.png" alt="NayNay health record screen showing Apollo's exams and visits, including a lameness exam with Dr. Goudz" />
-          </div>
-          <p class="cap">Health Record</p>
-        </div>
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-messages-light.png" alt="NayNay messaging screen showing a conversation between a vet and barn manager about an upcoming visit" />
-            <img class="shot-dark" src="images/screenshot-messages-dark.png" alt="NayNay messaging screen showing a conversation between a vet and barn manager about an upcoming visit" />
-          </div>
-          <p class="cap">Messaging</p>
-        </div>
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-schedule-light.jpg" alt="NayNay schedule showing the week's training sessions across a barn's horses" loading="lazy" />
-            <img class="shot-dark" src="images/screenshot-schedule-dark.jpg" alt="NayNay schedule showing the week's training sessions across a barn's horses" loading="lazy" />
-          </div>
-          <p class="cap">Schedule</p>
-        </div>
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-barn-home-light.jpg" alt="NayNay barn home for Sunrise Stables with tasks, services, scheduling, payroll, and payments" loading="lazy" />
-            <img class="shot-dark" src="images/screenshot-barn-home-dark.jpg" alt="NayNay barn home for Sunrise Stables with tasks, services, scheduling, payroll, and payments" loading="lazy" />
-          </div>
-          <p class="cap">Barn Home</p>
-        </div>
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-staff-hours-light.jpg" alt="NayNay payroll screen showing each staff member's hours, hourly rate, and pay for the week" loading="lazy" />
-            <img class="shot-dark" src="images/screenshot-staff-hours-dark.jpg" alt="NayNay payroll screen showing each staff member's hours, hourly rate, and pay for the week" loading="lazy" />
-          </div>
-          <p class="cap">Staff Hours</p>
-        </div>
-        <div class="shot-frame">
-          <div class="phone">
-            <img class="shot-light" src="images/screenshot-invoices-light.jpg" alt="NayNay invoices screen listing monthly board invoices for each owner" loading="lazy" />
-            <img class="shot-dark" src="images/screenshot-invoices-dark.jpg" alt="NayNay invoices screen listing monthly board invoices for each owner" loading="lazy" />
-          </div>
-          <p class="cap">Boarding Invoices</p>
-        </div>
+      <div class="carousel-dots" role="tablist" aria-label="Choose a screenshot">
+        <button type="button" class="carousel-dot" data-shot-dot="horse-profile" aria-label="Horse Profile"></button>
+        <button type="button" class="carousel-dot" data-shot-dot="health-exam" aria-label="Health Record"></button>
+        <button type="button" class="carousel-dot" data-shot-dot="schedule" aria-label="Schedule"></button>
+        <button type="button" class="carousel-dot" data-shot-dot="messages" aria-label="Messaging"></button>
+        <button type="button" class="carousel-dot" data-shot-dot="barn-home" aria-label="Barn Home"></button>
+        <button type="button" class="carousel-dot" data-shot-dot="staff-hours" aria-label="Staff Hours"></button>
+        <button type="button" class="carousel-dot" data-shot-dot="invoices" aria-label="Boarding Invoices"></button>
       </div>
     </div>
-  </section>
+  </dialog>
 
   <!-- ============ PRICING ============ -->
   <section class="section" id="pricing">
