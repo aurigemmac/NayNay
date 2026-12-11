@@ -163,7 +163,7 @@
       <span>Built with and alongside the equine community. Your horse's data is encrypted and handled with the same care we'd want for our own. &copy; 2026 NayNay. All rights reserved.</span>
       <span class="footer-legal">
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms and Conditions</a>
+        <a href="terms.html">Terms of Service</a>
       </span>
     </div>
   </div>
@@ -237,7 +237,7 @@
     syncReason();
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending...';
-    var endpoint = ['https://formsubmit.co/ajax/', 'aurigemmac', '@', 'gmail.com'].join('');
+    var endpoint = ['https://formsubmit.co/ajax/', 'info', '@', 'yungbux.com'].join('');
     var payload = new FormData(form);
     payload.delete('website');
     fetch(endpoint, {

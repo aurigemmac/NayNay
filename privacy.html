@@ -11,6 +11,45 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+  /* Legal page typography, scoped to .prose */
+  .prose > *{ max-width:780px; }
+  .prose p{ color:var(--text2); line-height:1.75; margin:0 0 14px; }
+  .prose strong{ color:var(--text); }
+  .prose a{ color:var(--teal); font-weight:600; text-decoration:underline; text-underline-offset:2px; overflow-wrap:anywhere; }
+  .prose a:hover{ text-decoration-thickness:2px; }
+  .prose h2{ font-size:clamp(22px,3vw,26px); color:var(--text); margin:56px 0 14px; padding-top:24px; border-top:1px solid var(--border); scroll-margin-top:96px; }
+  .prose h3{ font-size:18px; color:var(--text); margin:30px 0 10px; scroll-margin-top:96px; }
+  .prose ul, .prose ol{ color:var(--text2); line-height:1.7; margin:0 0 16px; padding-left:22px; }
+  .prose ul{ list-style:disc; }
+  .prose ol{ list-style:decimal; }
+  .prose li{ margin:0 0 8px; padding-left:4px; }
+  .prose li::marker{ color:var(--text3); }
+  .prose code{ font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:0.9em; background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:1px 6px; color:var(--text); }
+  .prose .table-wrap{ overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0 22px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); }
+  .prose table{ width:100%; border-collapse:collapse; font-size:14.5px; line-height:1.55; }
+  .prose table.cols-3{ min-width:520px; }
+  .prose table.cols-6{ min-width:960px; }
+  .prose th, .prose td{ text-align:left; vertical-align:top; padding:12px 14px; border-bottom:1px solid var(--border); color:var(--text2); }
+  .prose th + th, .prose td + td{ border-left:1px solid var(--border); }
+  .prose th{ color:var(--text); font-weight:700; font-size:13.5px; }
+  .prose tr:last-child td{ border-bottom:none; }
+  .prose .summary-box{ background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--teal); border-radius:var(--radius-md); padding:24px 26px; margin:0 0 32px; }
+  .prose .summary-box h2{ margin:0 0 14px; padding-top:0; border-top:none; font-size:20px; }
+  .prose .summary-box ul{ margin-bottom:0; }
+  .prose .toc{ border:1px solid var(--border); border-radius:var(--radius-md); padding:22px 26px; margin:0 0 16px; }
+  .prose .toc h2{ margin:0 0 12px; padding-top:0; border-top:none; font-size:18px; }
+  .prose .toc ol{ margin:0; columns:2; column-gap:32px; }
+  .prose .toc li{ break-inside:avoid; margin-bottom:6px; }
+  .prose .toc a{ font-weight:500; text-decoration:none; }
+  .prose .toc a:hover{ text-decoration:underline; }
+  @media(max-width:640px){
+    .prose .toc ol{ columns:1; }
+    .prose .summary-box, .prose .toc{ padding:18px 18px; }
+    .prose h2{ margin-top:44px; }
+    .prose table{ font-size:14px; }
+  }
+</style>
 </head>
 <body>
 
@@ -45,49 +84,634 @@
       </a>
       <span class="eyebrow">Legal</span>
       <h1>Privacy Policy</h1>
-      <p class="lead">Effective date: July 29, 2026</p>
+      <p class="lead">Effective date: December 11, 2026</p>
     </div>
   </section>
 
   <section class="section" style="border-bottom:none;">
     <div class="wrap prose">
-      <p>NayNay ("NayNay," "we," "us," or "our") provides a platform connecting horse owners, barn managers and staff, and equine professionals — including veterinarians, trainers, farriers, and other specialists — to manage and share horse care records, communications, and related services (the "Service"). This Privacy Policy explains how we collect, use, disclose, and protect information when you use the Service. By accessing or using NayNay, you agree to the collection and use of information as described in this Privacy Policy.</p>
+      <div class="summary-box">
+        <h2 id="privacy-at-a-glance">Privacy at a glance</h2>
+        <ul>
+          <li><strong>Who we are.</strong> NayNay runs naynay.app, the NayNay web and mobile apps, and the NayNay developer API (together, the "Service"). The Service is offered in the United States and intended for users in the United States.</li>
+          <li><strong>What NayNay is for.</strong> NayNay gives each horse one shared record. Owners, barns and equine professionals (vets, trainers, farriers and others) use it to keep and share care records, message each other, schedule visits and pay for services.</li>
+          <li><strong>Owners decide who is connected.</strong> A horse's owner controls which barns and professionals are connected to that horse. Connected users see and contribute to the parts of the record that fit their role.</li>
+          <li><strong>We do not sell your personal information.</strong> We also do not "share" it for cross-context behavioral advertising, and we do not use it for targeted advertising. We do not sell or license horse health data to third parties.</li>
+          <li><strong>Payments run through Stripe.</strong> We do not store full card or bank account numbers. Professionals and barns who get paid through NayNay also have an account with Stripe, and Stripe verifies their identity under <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe's Privacy Policy</a>.</li>
+          <li><strong>AI features are built on third-party models.</strong> When you use AI features, the relevant content is sent to AI model providers that act as our service providers. Under our agreements, they may not use your content to train their models. AI output can be wrong and is not veterinary advice.</li>
+          <li><strong>Third-party apps get data only when you authorize them.</strong> Partner platforms, such as show-registration systems, receive data only after you approve the specific scopes they request. You can revoke that access at any time.</li>
+          <li><strong>You have choices and rights.</strong> You can access, export, correct and delete your information. Depending on where you live, you may have additional legal rights.</li>
+        </ul>
+      </div>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">1. Information we collect</h3>
-      <p><strong>Information you provide.</strong> Account information such as your name, email address, phone number, password, and role (owner, barn staff or manager, veterinarian, trainer, farrier, or other professional). Horse and care records, including health and wellness history, vaccination and immunization records, pre-purchase exam (PPE) documentation, laboratory results and imaging, feeding and medication programs, training and rehabilitation logs, competition and event records, pedigree and bloodline information, and any photos or videos you upload. Payment information, which is collected and stored by our third-party payment processor — NayNay does not store full payment card numbers on our own servers. Communications, including messages, appointment requests, and other content you send through the Service.</p>
-      <p><strong>Information collected automatically.</strong> Device and usage information such as IP address, browser type, operating system, device identifiers, and how you interact with the Service. If you enable location services, we may collect approximate location to support features such as barn or professional discovery.</p>
-      <p><strong>Information from others.</strong> If another user — such as a barn or veterinarian — adds you, your horse, or care records to the Service, we may receive information about you from that user.</p>
+      <nav class="toc" aria-labelledby="contents">
+        <h2 id="contents">Contents</h2>
+        <ol>
+          <li><a href="#who-we-are">Who we are and what this policy covers</a></li>
+          <li><a href="#key-terms">Key terms and user roles</a></li>
+          <li><a href="#information-we-collect">Information we collect</a></li>
+          <li><a href="#horse-data">Horse data and personal information</a></li>
+          <li><a href="#how-we-use-information">How we use information</a></li>
+          <li><a href="#ai-features">AI features</a></li>
+          <li><a href="#how-information-is-shared">How information is shared</a></li>
+          <li><a href="#payments-and-stripe">Payments and Stripe</a></li>
+          <li><a href="#cookies">Cookies and similar technologies</a></li>
+          <li><a href="#communications">Communications, marketing and notifications</a></li>
+          <li><a href="#transfers-and-connections">Horse sales, ownership transfers and removed connections</a></li>
+          <li><a href="#professional-obligations">Professional and barn users: your own obligations</a></li>
+          <li><a href="#data-retention">Data retention</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#your-choices">Your choices and general rights</a></li>
+          <li><a href="#us-state-rights">U.S. state privacy rights (including California)</a></li>
+          <li><a href="#eea-uk-rights">EEA, UK and Swiss privacy rights</a></li>
+          <li><a href="#canada-rights">Canadian privacy rights</a></li>
+          <li><a href="#international-transfers">International data transfers</a></li>
+          <li><a href="#children">Children and minors</a></li>
+          <li><a href="#third-party-services">Third-party sites and services</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">How to contact us</a></li>
+          <li><a href="#annex-a">Annex A: California Notice at Collection</a></li>
+          <li><a href="#annex-b">Annex B: Categories of service providers</a></li>
+        </ol>
+      </nav>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">2. How we use information</h3>
-      <p>We use the information we collect to provide, operate, and maintain the Service, including horse profiles, records, and messaging; connect owners, barns, and professionals within the shared ecosystem for a horse; facilitate scheduling, booking, and payments between users; power natural-language logging, AI-assisted insights, and other intelligent features; communicate with you about the Service, including updates and support; monitor and improve the Service, including through analytics; detect, investigate, and prevent fraudulent, unauthorized, or illegal activity; and comply with our legal obligations.</p>
+      <!-- 1 -->
+      <h2 id="who-we-are">1. Who we are and what this policy covers</h2>
+      <p><strong>1.1 Who is responsible.</strong> NayNay ("NayNay," "we," "us," or "our") is responsible for the personal information described in this policy. Where the EU or UK General Data Protection Regulation ("GDPR") applies, NayNay is the "controller" of that information, except where <a href="#professional-obligations">Section 12</a> says otherwise.</p>
+      <p><strong>1.2 Scope.</strong> This policy covers personal information we process through:</p>
+      <ul>
+        <li>our websites, including naynay.app and its subdomains (the "Site");</li>
+        <li>the NayNay web application and our mobile apps (the "Apps");</li>
+        <li>NayNay Connect and our other developer APIs and integrations (the "API");</li>
+        <li>our communications with you, such as email, in-app messages, push notifications, support, and our contact and beta-signup forms.</li>
+      </ul>
+      <p>Together, these make up the "Service."</p>
+      <p><strong>1.3 What this policy does not cover.</strong></p>
+      <ul>
+        <li><strong>Third-party services.</strong> This policy does not cover Stripe, partner platforms you connect to NayNay, app stores, or sites we link to. Their own privacy policies apply (see Sections <a href="#payments-and-stripe">8</a> and <a href="#third-party-services">21</a>).</li>
+        <li><strong>Other users' own handling of your information.</strong> A vet, trainer, barn or other user may download, print, export or otherwise use information outside NayNay. That user is responsible for how they handle it (see <a href="#professional-obligations">Section 12</a>).</li>
+        <li><strong>Our employees and job applicants.</strong> This policy does not apply to information we handle about our own employees or job applicants in that capacity.</li>
+      </ul>
+      <p><strong>1.4 Relationship to our Terms.</strong> This policy is part of the <a href="terms.html">NayNay Terms of Service</a> (the "Terms"). Capitalized terms not defined here have the meanings given in the <a href="terms.html">Terms</a>.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">3. How information is shared within the ecosystem</h3>
-      <p>NayNay is built around shared access to a horse's record among the people connected to that horse. Owners control which barns and professionals are connected to their horse's profile and can manage those connections at any time. Barns and professionals connected to a horse can view and contribute to the records relevant to their role — for example, a veterinarian can view health records and document exams, while a trainer can view and log training records.</p>
-      <p>We do not sell your personal information to third parties. We may share information with service providers who perform services on our behalf, such as hosting, payment processing, and customer support, under confidentiality obligations. We may disclose information if required by law, legal process, or to protect the rights, property, or safety of NayNay, our users, or others. In connection with a merger, acquisition, financing, or sale of assets, information may be transferred as part of that transaction.</p>
+      <!-- 2 -->
+      <h2 id="key-terms">2. Key terms and user roles</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Term</th><th scope="col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Owner</strong></td><td>A user who adds a horse to NayNay as its owner, or who is designated as an owner or co-owner.</td></tr>
+            <tr><td><strong>Barn</strong></td><td>A boarding, training, breeding or similar facility account, managed by one or more <strong>Barn Managers</strong>, who can invite <strong>Barn Staff</strong>.</td></tr>
+            <tr><td><strong>Professional</strong> or <strong>Pro</strong></td><td>A veterinarian, farrier, trainer, breeder, dentist, bodyworker, nutritionist or other equine service provider who uses NayNay in a professional capacity.</td></tr>
+            <tr><td><strong>Connected User</strong></td><td>A Barn, Barn Staff member or Professional that an Owner has connected to a horse, or who has been connected through a flow the Owner approved.</td></tr>
+            <tr><td><strong>Horse Record</strong></td><td>A horse's profile and everything in it, such as health, vaccinations, pre-purchase exams, labs and imaging, feeding and medication, training and rehab, competition results, pedigree, ownership, insurance, photos, videos and documents.</td></tr>
+            <tr><td><strong>User Content</strong></td><td>Anything you submit to the Service, including Horse Records, messages, notes, files and AI prompts.</td></tr>
+            <tr><td><strong>Partner</strong></td><td>A third-party platform (for example, a show or race registration system) that NayNay has approved for API access and that a user authorizes to receive data.</td></tr>
+            <tr><td><strong>Personal information</strong></td><td>Information that identifies, relates to, or can reasonably be linked to an individual or household. It includes "personal data" under the GDPR.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">4. Payments</h3>
-      <p>Payments made or received through NayNay are processed by a third-party payment processor. That processor's own privacy policy and terms govern the handling of your payment information. NayNay retains records of transactions, such as amounts and dates, but does not store full payment card numbers.</p>
+      <!-- 3 -->
+      <h2 id="information-we-collect">3. Information we collect</h2>
+      <p>We collect information in four ways: you give it to us, other users give it to us, we collect it automatically when you use the Service, and we receive it from third parties such as Stripe and Partners.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">5. Data security</h3>
-      <p>We use commercially reasonable administrative, technical, and physical safeguards designed to protect information from unauthorized access, disclosure, alteration, or destruction, including encryption of data in transit and at rest and role-based access controls. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+      <h3 id="information-you-provide">3.1 Information you provide</h3>
+      <ul>
+        <li><strong>Account and profile.</strong> Name, email address, phone number, password, role, profile photo, time zone and notification preferences. If you sign in with a third-party identity provider where we offer that option, we receive the details that provider shares, such as your name, email address and a provider ID.</li>
+        <li><strong>Professional and business details.</strong> Business or practice name, profession, specialties, service area, business address, any license or credential numbers you choose to show, rates, availability and logo.</li>
+        <li><strong>Barn details.</strong> Barn name, address, facility details, stall and turnout information, staff roster, staff roles and permissions, and, if a Barn uses staff scheduling or time-tracking features, staff schedules and hours worked.</li>
+        <li><strong>Horse Records.</strong> See <a href="#horse-data">Section 4</a>. This includes owner and co-owner details, registration and microchip numbers, insurance policy details, and documents such as Coggins/EIA certificates, health certificates and pre-purchase exam reports.</li>
+        <li><strong>Communications.</strong> Messages, comments, appointment requests and anything else you send to other users through the Service. We also keep your communications with us, such as support requests, feedback and survey responses.</li>
+        <li><strong>Scheduling and invoicing.</strong> Appointments, visit locations (for example, the barn where a visit takes place), services provided, invoice line items, notes and payment status.</li>
+        <li><strong>Voice, photo and video.</strong> If you use voice or dictation features, we process the audio to turn it into text. Photos and videos you upload may include embedded metadata, such as the device model and, if your device settings allow it, the location where they were taken. We do not create voiceprints or other biometric identifiers from your audio, photos or videos.</li>
+        <li><strong>Contact, beta and developer forms.</strong> Name, email address, phone number, the topic you pick, your message and, for developer applications, your company, platform and intended use of data.</li>
+        <li><strong>Event and show entry information.</strong> If you share records with a Partner to enter a show or race, that may include rider details such as name, membership numbers and contact details.</li>
+      </ul>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">6. Data retention and deletion</h3>
-      <p>We retain information for as long as your account is active or as needed to provide the Service, comply with legal obligations, resolve disputes, and enforce our agreements. You may request deletion or export of your data by contacting us at the email below. Certain records may be retained where required by law or where retention is necessary for legitimate business purposes, such as resolving disputes or maintaining transaction records.</p>
+      <h3 id="information-from-other-users">3.2 Information from other users</h3>
+      <p>NayNay is collaborative, so other people may give us information about you:</p>
+      <ul>
+        <li>An Owner may invite you to connect to a horse, giving us your name and email address or phone number.</li>
+        <li>A Barn Manager may add you as staff and record your role, schedule and hours.</li>
+        <li>A Professional may record your name as the owner or agent present at an exam, and may issue you invoices.</li>
+        <li>Co-owners, buyers or sellers may add your details to ownership and transfer records.</li>
+        <li>Any user may mention you in messages or notes.</li>
+      </ul>
+      <p>If someone invites you, we use your contact details to send the invitation and may send a limited number of reminders. If you do not join, we keep those details only as long as needed for that purpose and then delete or de-identify them. The exception is information that is part of a Horse Record a user is entitled to keep, such as the name of a previous owner in an ownership history.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">7. Your choices and rights</h3>
-      <p>Depending on your location, you may have rights to access, correct, delete, or receive a copy of your personal information, or to object to or restrict certain processing. You may exercise these rights by contacting us at the email below. We will respond to verified requests in accordance with applicable law.</p>
+      <h3 id="information-collected-automatically">3.3 Information collected automatically</h3>
+      <ul>
+        <li><strong>Device and log information.</strong> IP address, browser type and version, operating system, device model, device identifiers, app version, language, referring URL, pages and screens viewed, features used, actions taken, crash reports, performance data, and the date and time of each request.</li>
+        <li><strong>Approximate location.</strong> We may infer a general location (such as city or region) from your IP address and use it for security, fraud prevention, tax calculation and default settings.</li>
+        <li><strong>Precise location (optional).</strong> Some App features may ask to use your device's precise location. We collect it only if you grant permission, and you can turn it off in your device settings at any time.</li>
+        <li><strong>Push notification tokens.</strong> Device tokens issued by Apple or Google push notification services, so we can send notifications you have enabled.</li>
+        <li><strong>Cookies and similar technologies.</strong> See <a href="#cookies">Section 9</a>.</li>
+      </ul>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">8. Children's privacy</h3>
-      <p>NayNay is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can take appropriate action.</p>
+      <h3 id="information-from-payment-processors">3.4 Information from payment processors</h3>
+      <p>When you pay or get paid through NayNay, Stripe sends us limited information, such as:</p>
+      <ul>
+        <li>the type, brand, last four digits and expiry date of a stored card;</li>
+        <li>billing name, postal code and country;</li>
+        <li>transaction amounts, fees, status, refunds and disputes;</li>
+        <li>for Professionals and Barns that receive payments, the status of their Stripe connected account, including whether identity verification is complete, whether payouts are enabled, the last four digits of the bank account, and any outstanding requirements.</li>
+      </ul>
+      <p>We do <strong>not</strong> receive or store full card numbers, card security codes, full bank account numbers, or the government ID documents that Stripe collects to verify identity. See <a href="#payments-and-stripe">Section 8</a>.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">9. International users</h3>
-      <p>NayNay is based in the United States. If you access the Service from outside the United States, your information may be transferred to, stored, and processed in the United States or other countries.</p>
+      <h3 id="information-from-partners">3.5 Information from Partners and integrations</h3>
+      <p>If you connect NayNay to a Partner or another third-party service (for example, a show-registration platform or a calendar), we may receive information from that service, such as entry confirmations, results or calendar events, depending on the permissions you grant. The information we receive is governed by the permissions you grant and by the third party's own policies.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">10. Changes to this policy</h3>
-      <p>We may update this Privacy Policy from time to time. We will post the updated policy on this page with a revised effective date. Your continued use of the Service after changes take effect constitutes acceptance of the updated policy.</p>
+      <h3 id="information-from-other-sources">3.6 Information from other sources</h3>
+      <ul>
+        <li><strong>Service providers</strong> that help us prevent fraud and abuse, such as bot detection and email validation.</li>
+        <li><strong>Public sources</strong>, such as public breed registry or competition results databases, if you ask us to import or verify a horse's pedigree or results where that feature is available.</li>
+        <li><strong>Business contacts</strong>, for example a Barn or Partner that refers you to us, or contacts we meet at events.</li>
+      </ul>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">11. Contact us</h3>
-      <p>If you have questions about this Privacy Policy or our data practices, contact us at <a href="mailto:privacy@naynay.app" style="color:var(--teal);font-weight:600;">privacy@naynay.app</a>.</p>
+      <h3 id="sensitive-information">3.7 Sensitive information</h3>
+      <p>We do not ask for or need sensitive personal information about people, such as their health, race, religion, sexual orientation or government ID numbers, to provide the Service. Please do not put this kind of information about people (as opposed to horses) into Horse Records, messages or AI prompts.</p>
+      <p>Under some U.S. state laws, the following count as sensitive personal information:</p>
+      <ul>
+        <li><strong>account login credentials</strong> (your username and password);</li>
+        <li><strong>precise geolocation</strong>, if you enable it;</li>
+        <li><strong>financial account information</strong> connected to payouts, which Stripe collects and processes.</li>
+      </ul>
+      <p>We use these only to provide the Service, secure your account and comply with the law. We do not use them to infer characteristics about you. See <a href="#sensitive-pi">Section 16.4</a>.</p>
+
+      <!-- 4 -->
+      <h2 id="horse-data">4. Horse data and personal information</h2>
+      <p><strong>4.1 Horse data on its own is not personal information.</strong> A horse's vaccination dates, lab values, feeding program or competition results are about an animal, and on their own they generally are not personal information. They are not "health data" about a person under privacy laws such as HIPAA. NayNay is not a HIPAA covered entity or business associate. Veterinary records are not protected by HIPAA, although many U.S. states have laws making veterinary records confidential (see <a href="#professional-obligations">Section 12</a>).</p>
+      <p><strong>4.2 But Horse Records are often linked to people.</strong> A Horse Record usually identifies its owner, its barn, its vet and other people, and can reveal things about them, such as where they keep their horse, what they spend on care and who their providers are. For this reason, <strong>we treat every Horse Record, and every part of it that is linked to a person, as personal information</strong> for purposes of this policy, with the same protections and rights described here.</p>
+      <p><strong>4.3 Who controls a Horse Record.</strong> Under the <a href="terms.html">Terms</a>, each user keeps ownership of the User Content they upload. A Horse Record is assembled by several people, so:</p>
+      <ul>
+        <li>the <strong>Owner</strong> controls who is connected to the horse and who can see the Horse Record;</li>
+        <li>each <strong>contributor</strong> (for example, the vet who documented an exam) is the author of their contributions (see Sections <a href="#transfers-and-connections">11</a> and <a href="#professional-obligations">12</a>);</li>
+        <li>NayNay hosts the Horse Record and processes it according to this policy and the <a href="terms.html">Terms</a>.</li>
+      </ul>
+
+      <!-- 5 -->
+      <h2 id="how-we-use-information">5. How we use information</h2>
+      <h3 id="purposes">5.1 Purposes</h3>
+      <p>We use personal information to:</p>
+      <ol>
+        <li><strong>Provide the Service</strong>: creating and running accounts; hosting and syncing Horse Records; enabling messaging, scheduling, staff management, invoicing and payments; delivering notifications; and providing support.</li>
+        <li><strong>Enable collaboration</strong>: connecting Owners, Barns and Professionals to the horses they work with, sending invitations and applying role-based permissions.</li>
+        <li><strong>Process payments and subscriptions</strong>: billing subscription fees, facilitating payments between users, collecting any applicable fees disclosed to you, handling refunds and disputes, and sending receipts.</li>
+        <li><strong>Power AI features</strong>: see <a href="#ai-features">Section 6</a>.</li>
+        <li><strong>Run integrations you authorize</strong>: sharing data with Partners and other services you choose, and receiving data from them.</li>
+        <li><strong>Keep NayNay safe and secure</strong>: authenticating users; detecting and preventing fraud, spam, abuse, security incidents and other harmful or illegal activity; and enforcing the <a href="terms.html">Terms</a>.</li>
+        <li><strong>Maintain and improve the Service</strong>: troubleshooting, testing, analyzing usage and developing new features, within the limits in <a href="#ai-improvement">Section 6.5</a>.</li>
+        <li><strong>Communicate with you</strong>: sending service, transactional and security messages; sending marketing where permitted (<a href="#communications">Section 10</a>); and running surveys and research you choose to join.</li>
+        <li><strong>Comply with law and protect rights</strong>: meeting tax, accounting and other legal obligations; responding to lawful requests; and establishing, exercising or defending legal claims.</li>
+        <li><strong>Complete corporate transactions</strong> (<a href="#corporate-transactions">Section 7.8</a>).</li>
+        <li><strong>Other purposes with your consent</strong>, or as we disclose to you when we collect the information.</li>
+      </ol>
+      <p>We do not use personal information for cross-context behavioral advertising. We do not make decisions based solely on automated processing that produce legal or similarly significant effects about you.</p>
+
+      <h3 id="legal-bases">5.2 Legal bases for processing (EEA, UK and Switzerland)</h3>
+      <p>The Service is intended for users in the United States. If the GDPR, UK GDPR or Swiss law nonetheless applies to you, we rely on the following legal bases:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Purpose</th><th scope="col">Legal basis</th></tr></thead>
+          <tbody>
+            <tr><td>Running your account and providing Horse Records, messaging, scheduling, staff tools, invoicing and AI features you choose to use</td><td><strong>Contract</strong>: to perform our agreement with you</td></tr>
+            <tr><td>Showing Horse Records to Connected Users and processing information about people who are not users (for example, a co-owner named in a record)</td><td><strong>Legitimate interests</strong>: enabling the collaborative care of the horse that users have asked us to support</td></tr>
+            <tr><td>Processing payments and keeping transaction records</td><td><strong>Contract</strong>; <strong>legal obligation</strong> for tax and accounting records</td></tr>
+            <tr><td>Security, fraud prevention and abuse detection</td><td><strong>Legitimate interests</strong>; <strong>legal obligation</strong> where applicable</td></tr>
+            <tr><td>Analytics and improving the Service, including with de-identified data</td><td><strong>Legitimate interests</strong>, or <strong>consent</strong> where the law requires it for cookies</td></tr>
+            <tr><td>Marketing messages</td><td><strong>Legitimate interests</strong> (with opt-out), or <strong>consent</strong> where required</td></tr>
+            <tr><td>Integrations and Partner data sharing you authorize</td><td><strong>Contract</strong> (at your request); <strong>consent</strong> where required</td></tr>
+            <tr><td>Complying with law, legal claims and corporate transactions</td><td><strong>Legal obligation</strong>; <strong>legitimate interests</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Where we rely on legitimate interests, we have weighed our interests against your rights. You can ask us for more information, and you have the right to object (<a href="#eea-uk-rights">Section 17</a>).</p>
+
+      <!-- 6 -->
+      <h2 id="ai-features">6. AI features</h2>
+      <p>NayNay includes AI-powered features (together, "AI Features"), such as:</p>
+      <ul>
+        <li><strong>Natural-language logging.</strong> You describe what happened in your own words, typed or dictated, and NayNay turns it into structured entries.</li>
+        <li><strong>Insights.</strong> NayNay may analyze a horse's history and highlight possible issues, such as missed doses, overdue vaccinations or patterns worth a closer look.</li>
+      </ul>
+      <p>We may add or change AI Features over time. This section applies to all of them.</p>
+
+      <h3 id="ai-what-is-sent">6.1 What is sent to AI model providers</h3>
+      <p>When you use an AI Feature, we send the relevant content to third-party AI model providers. This can include:</p>
+      <ul>
+        <li>your prompt, dictation transcript or uploaded file;</li>
+        <li>relevant parts of the Horse Record, such as recent health, feeding or training entries;</li>
+        <li>limited context about you, such as your role and units of measure.</li>
+      </ul>
+      <p>We aim to send only what the feature needs. These providers act as our service providers. They may process this content only to provide services to NayNay, under written agreements.</p>
+
+      <h3 id="ai-no-training">6.2 No training of third-party models on your content</h3>
+      <p><strong>Under our agreements, AI model providers may not use your content to train their models.</strong></p>
+
+      <h3 id="ai-provider-retention">6.3 Retention by AI providers</h3>
+      <p>AI providers may keep inputs and outputs temporarily, as permitted by our agreements, to provide their service and to monitor for abuse, and may keep data longer where the law requires.</p>
+
+      <h3 id="ai-human-review">6.4 Human review</h3>
+      <p>We do not routinely have people read your prompts or AI outputs. Authorized NayNay personnel may review specific AI inputs and outputs only:</p>
+      <ul>
+        <li>when you ask us to, for example in a support request or by rating an output;</li>
+        <li>to investigate abuse, a security incident or a violation of the <a href="terms.html">Terms</a>;</li>
+        <li>where the law requires it.</li>
+      </ul>
+      <p>Reviewers are bound by confidentiality obligations.</p>
+
+      <h3 id="ai-improvement">6.5 How NayNay improves its features</h3>
+      <p><strong>NayNay does not use your content to train generative AI models.</strong> NayNay may use de-identified, aggregated information to improve and evaluate its features. Feedback you choose to give us about an AI output (for example, a rating and any comment you add) may be reviewed and used to improve the feature that produced it.</p>
+
+      <h3 id="ai-accuracy">6.6 Accuracy and limits</h3>
+      <p>AI output can be incomplete, outdated or wrong, including when it seems confident. <strong>AI Features are informational only. They are not veterinary advice, a diagnosis or a treatment recommendation, and they do not replace the judgment of a qualified veterinarian or other professional.</strong> Please review AI-generated entries before saving them. You remain responsible for the records you save and for decisions about a horse's care.</p>
+
+      <h3 id="ai-choices">6.7 Your AI choices</h3>
+      <p>You can choose not to use AI Features and log entries manually instead.</p>
+
+      <!-- 7 -->
+      <h2 id="how-information-is-shared">7. How information is shared</h2>
+      <p>We share personal information only as described below. <strong>We do not sell personal information, and we do not share it for cross-context behavioral advertising.</strong></p>
+
+      <h3 id="sharing-connected-users">7.1 With Connected Users, based on their role</h3>
+      <p>Sharing among users is the core of NayNay. When an Owner connects a Barn or Professional to a horse, that Connected User can see and add to the parts of the Horse Record their role and the Owner's settings allow. For example, a veterinarian can view health records and document exams, while a trainer can view and log training records. Owners can see the full Horse Record for their horse and who is connected to it.</p>
+      <p>Other things to know:</p>
+      <ul>
+        <li><strong>Your profile is visible to people you interact with.</strong> Your name, profile photo, role and, for Professionals and Barns, business information are visible to users you are connected to or message.</li>
+        <li><strong>Messages</strong> are visible to everyone in the conversation.</li>
+        <li><strong>Invoices and payment status</strong> are visible to the payer and payee.</li>
+        <li><strong>Staff hours and schedules</strong> are visible to the Barn's managers and the staff member involved.</li>
+        <li><strong>Connected Users can copy information.</strong> Connected Users may download, export, print or screenshot information they can see. Once they do, NayNay cannot control those copies (see Sections <a href="#transfers-and-connections">11</a> and <a href="#professional-obligations">12</a>).</li>
+      </ul>
+
+      <h3 id="sharing-you-initiate">7.2 Sharing you initiate</h3>
+      <p>When you choose to share, we share the information you select with the people or organizations you pick, for example sending pre-purchase exam results, imaging, training history, photos or videos to a prospective buyer, or a vaccination record to a show office. Anyone you share with may keep, forward or reuse what they receive.</p>
+
+      <h3 id="sharing-service-providers">7.3 With service providers</h3>
+      <p>We use vendors to help us run the Service, including providers of:</p>
+      <ul>
+        <li>cloud hosting, database and authentication;</li>
+        <li>file storage and content delivery;</li>
+        <li>AI models;</li>
+        <li>email and push notification delivery;</li>
+        <li>customer support tools;</li>
+        <li>error monitoring and analytics;</li>
+        <li>security and fraud prevention;</li>
+        <li>web fonts (Google Fonts) and website form relay (FormSubmit);</li>
+        <li>accounting, tax and business tools.</li>
+      </ul>
+      <p>These providers may use personal information only to provide services to us, under contracts that require confidentiality and security. See <a href="#annex-b">Annex B</a>.</p>
+
+      <h3 id="sharing-payment-processors">7.4 With payment processors</h3>
+      <p>We share information with Stripe to process payments, verify Professionals and Barns that receive payouts, prevent fraud and comply with financial regulations. See <a href="#payments-and-stripe">Section 8</a>.</p>
+
+      <h3 id="sharing-partners">7.5 With Partners and integrations you authorize</h3>
+      <p>Partners, such as show and race registration platforms using <strong>NayNay Connect</strong>, receive data <strong>only after you authorize them</strong>, and only within the scopes you approve. The current scopes are:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Scope</th><th scope="col">What the Partner receives</th></tr></thead>
+          <tbody>
+            <tr><td><code>horse_profile</code></td><td>Breed, age, sex, color, registration and pedigree numbers</td></tr>
+            <tr><td><code>vaccination_records</code></td><td>Immunization history, including dates and expirations</td></tr>
+            <tr><td><code>test_results</code></td><td>Recent lab and diagnostic results, such as Coggins/EIA testing</td></tr>
+            <tr><td><code>owner_info</code></td><td>Name and contact details needed for entry paperwork</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Before you authorize, you see which scopes the Partner is requesting. We review Partners before granting API access.</p>
+      <p><strong>Once a Partner receives data, it is an independent business, and its own privacy policy governs what it does with that data.</strong> You can revoke a Partner's access at any time from your NayNay account or by contacting us. Revoking stops future sharing. It does not delete data the Partner has already received; ask the Partner to delete it.</p>
+
+      <h3 id="sharing-advisers">7.6 With professional advisers</h3>
+      <p>We may share information with our lawyers, accountants, auditors, insurers and bankers, who are bound by duties of confidentiality, to obtain professional advice and services.</p>
+
+      <h3 id="sharing-legal">7.7 For legal, safety and enforcement reasons</h3>
+      <p>We may disclose information if we believe in good faith that it is reasonably necessary to:</p>
+      <ul>
+        <li>comply with a law, regulation, subpoena, court order or other legal process;</li>
+        <li>respond to lawful requests from public authorities;</li>
+        <li>enforce the <a href="terms.html">Terms</a> or investigate possible violations;</li>
+        <li>detect or prevent fraud, security or technical issues;</li>
+        <li>protect the rights, property or safety of NayNay, our users, horses in our users' care, or the public.</li>
+      </ul>
+      <p>We may also share relevant information with animal-welfare or regulatory authorities where we are legally required to.</p>
+
+      <h3 id="corporate-transactions">7.8 In corporate transactions</h3>
+      <p>If NayNay is involved in a merger, acquisition, financing, reorganization, bankruptcy, receivership, or the sale of all or part of its assets, information may be shared during due diligence (under confidentiality obligations) and transferred as part of the transaction. If that happens, we will require the recipient to honor this policy for information collected under it, or we will notify you of material changes as described in <a href="#changes">Section 22</a>.</p>
+
+      <h3 id="sharing-consent">7.9 With your consent or at your direction</h3>
+      <p>We may share information for any other purpose you consent to or direct.</p>
+
+      <h3 id="aggregated-information">7.10 Aggregated or de-identified information</h3>
+      <p>We may create aggregated or de-identified information that cannot reasonably be used to identify you, and we may use it to improve and evaluate the Service or share it in aggregate form (for example, general statistics about horse care). We maintain and use this information only in de-identified form and will not try to re-identify it, except to test our de-identification methods. <strong>We do not sell or license horse health data to third parties.</strong></p>
+
+      <!-- 8 -->
+      <h2 id="payments-and-stripe">8. Payments and Stripe</h2>
+      <p><strong>8.1 Stripe is our payment processor.</strong> NayNay uses Stripe, Inc. and its affiliates ("Stripe"), including Stripe Connect, to:</p>
+      <ul>
+        <li>process subscription payments and payments from Owners to Professionals and Barns;</li>
+        <li>handle payouts to Professionals and Barns;</li>
+        <li>prevent payment fraud.</li>
+      </ul>
+      <p><strong>8.2 Paying with a card.</strong> When you add a card, you enter it into a form provided by Stripe. Your card details go directly to Stripe. NayNay never receives your full card number or security code. We receive a token and the limited details described in <a href="#information-from-payment-processors">Section 3.4</a>.</p>
+      <p><strong>8.3 Getting paid (connected accounts).</strong> To receive payments, Professionals and Barns onboard with Stripe and create a Stripe connected account. To meet "know your customer," anti-money-laundering, sanctions and tax-reporting requirements, Stripe collects and verifies information such as:</p>
+      <ul>
+        <li>legal name, date of birth, address and phone number;</li>
+        <li>taxpayer identification number (for example, a Social Security number, its last four digits, or an EIN);</li>
+        <li>government ID images;</li>
+        <li>bank account details;</li>
+        <li>business information.</li>
+      </ul>
+      <p><strong>When you provide personal data in connection with Stripe onboarding, Stripe receives that personal data and processes it in accordance with <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe's Privacy Policy</a>.</strong> Stripe processes this data under the <a href="https://stripe.com/connect-account/legal" target="_blank" rel="noopener">Stripe Connected Account Agreement</a> and Stripe's Privacy Policy. NayNay receives only the verification status and the limited information described in <a href="#information-from-payment-processors">Section 3.4</a>. NayNay may also receive transaction information related to your use of Stripe's services, and may share with Stripe information about you and your business so Stripe can provide payment services. NayNay does not store full card or bank account numbers.</p>
+      <p><strong>8.4 Fees and records.</strong> We keep records of transactions, including amounts, dates, parties, fees, refunds and disputes. We need these to provide the Service, prepare tax documents where applicable, resolve disputes and meet our legal obligations (see <a href="#data-retention">Section 13</a>).</p>
+      <p><strong>8.5 Tax forms.</strong> Where required, Stripe or NayNay may issue tax forms, such as IRS Form 1099-K, to Professionals and Barns, and may share the necessary information with tax authorities.</p>
+
+      <!-- 9 -->
+      <h2 id="cookies">9. Cookies and similar technologies</h2>
+      <p><strong>9.1 What we use.</strong> We and our service providers use cookies, local storage and similar technologies, and our Apps may use software development kits (SDKs). They fall into these categories:</p>
+      <div class="table-wrap">
+        <table class="cols-3">
+          <thead><tr><th scope="col">Category</th><th scope="col">Purpose</th><th scope="col">Can you turn it off?</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Essential</strong></td><td>Sign-in, session management, security, remembering your choices such as light or dark theme, and fraud prevention (including Stripe's fraud-prevention scripts on payment pages)</td><td>No. The Service will not work properly without them.</td></tr>
+            <tr><td><strong>Analytics</strong></td><td>Analytics tools may be used to understand how the Service is used, so we can improve it</td><td>You can block or delete cookies in your browser settings. We honor Global Privacy Control signals as described below.</td></tr>
+            <tr><td><strong>Advertising</strong></td><td>We do not use advertising or cross-site tracking cookies.</td><td>Not applicable.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>9.2 Third parties on our website.</strong> Our website loads fonts from <strong>Google Fonts</strong>. When your browser fetches the fonts, Google receives your IP address and browser information. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Our website contact form uses <strong>FormSubmit</strong> (formsubmit.co) to deliver your message to our company inbox.</p>
+      <p><strong>9.3 Mobile apps.</strong> Our Apps may use SDKs for crash reporting, push notifications and analytics. We do not use your device's advertising identifier for advertising.</p>
+      <p><strong>9.4 Global Privacy Control.</strong> We honor a <strong>Global Privacy Control (GPC)</strong> signal from your browser as a request to opt out of the sale or sharing of personal information, and of targeted advertising, where the law requires. Because we do not sell or share personal information or engage in targeted advertising, honoring GPC does not change how the Service works today.</p>
+      <p><strong>9.5 Do Not Track.</strong> Some browsers send "Do Not Track" (DNT) signals. There is no common industry standard for how to respond to them, so we do not currently respond to DNT signals. We do honor GPC as described above.</p>
+      <p><strong>9.6 Your choices.</strong> You can block or delete cookies in your browser settings. If you block essential cookies, parts of the Service may not work.</p>
+
+      <!-- 10 -->
+      <h2 id="communications">10. Communications, marketing and notifications</h2>
+      <p><strong>10.1 Service messages.</strong> We send messages needed to run the Service, such as account verification, security alerts, receipts, invoices, policy changes, and notifications about activity on your horses (for example, a new vet entry or an upcoming vaccination). You cannot opt out of essential service and security messages while you have an account. You may be able to control other activity notifications in your account or device settings.</p>
+      <p><strong>10.2 Marketing email.</strong> With your consent, or where the law otherwise allows, we may send newsletters, product updates and offers. Every marketing email includes an unsubscribe link. We follow the CAN-SPAM Act and similar laws.</p>
+      <p><strong>10.3 Push notifications.</strong> You can turn push notifications on or off in your device settings.</p>
+      <p><strong>10.4 Text messages.</strong> NayNay does not currently send text messages. If we add text messaging, we will get your consent first, and you will be able to opt out at any time by replying STOP. We do not sell or share mobile numbers with third parties for their marketing purposes.</p>
+      <p><strong>10.5 Contact form.</strong> If you contact us through our website form, we use what you send only to respond to you and to keep a record of the conversation. If you give us a phone number on the contact form, we will use it only to reply to your inquiry.</p>
+
+      <!-- 11 -->
+      <h2 id="transfers-and-connections">11. Horse sales, ownership transfers and removed connections</h2>
+      <p>Horses change hands, barns and vets. This section explains what generally happens to the data when they do.</p>
+      <p><strong>11.1 When ownership is transferred in NayNay.</strong></p>
+      <ul>
+        <li>When the current Owner transfers a horse to a new Owner, <strong>the Horse Record moves with the horse</strong>, and the new Owner then controls the horse's connections.</li>
+        <li>The selling Owner's access to the Horse Record may end after the transfer, so we recommend exporting or keeping a copy of anything you need before you transfer.</li>
+        <li>We may limit the previous Owner's personal details that are visible to the new Owner, for example showing them as a previous owner with transfer dates.</li>
+        <li>Connections made under the previous Owner may be reset, in which case the new Owner can reconnect the Barns and Professionals they choose.</li>
+        <li>Messages, invoices and payments between the previous Owner and Professionals or Barns stay with those parties. They do not transfer with the Horse Record.</li>
+        <li><strong>Records entered by Professionals stay part of the horse's record.</strong></li>
+      </ul>
+      <p><strong>11.2 When a horse is sold or leased outside NayNay.</strong> If a horse's ownership changes outside NayNay, the previous Owner should transfer the horse in NayNay or archive or delete the record. If someone tells us that they are the new legal owner of a horse, we may require proof of ownership before taking any action on the record.</p>
+      <p><strong>11.3 When a connection is removed.</strong> If an Owner disconnects a Barn or Professional, or a Barn or Professional leaves:</p>
+      <ul>
+        <li>the Barn or Professional <strong>loses access to new information</strong> about the horse;</li>
+        <li>the Barn or Professional <strong>may keep records they authored</strong>, such as their exam notes, treatment records and invoices, where they have their own legal or professional obligations to keep them (see <a href="#professional-obligations">Section 12</a>);</li>
+        <li>the records the Barn or Professional contributed while connected <strong>stay part of the horse's record</strong>, because they are part of the horse's history.</li>
+      </ul>
+      <p><strong>11.4 When Barn Staff leave a Barn.</strong> When a staff member is removed, they lose access to the Barn's horses. Care logs they wrote stay in the Horse Records and the Barn's records, attributed to them. Their time and hours records, if any, stay with the Barn as the employer's record.</p>
+      <p><strong>11.5 When you delete your account.</strong></p>
+      <ul>
+        <li><strong>Owners:</strong> if you are the only Owner of a horse, you may be asked to transfer, export or delete each Horse Record first.</li>
+        <li><strong>Contributions you made to other people's horses</strong> (for example, a vet's exam notes) stay in those Horse Records, because they are part of the horse's history and other users rely on them. They may remain attributed to you or to a former user, depending on your role.</li>
+        <li>We delete or de-identify the rest of your personal information as described in <a href="#data-retention">Section 13</a>.</li>
+      </ul>
+
+      <!-- 12 -->
+      <h2 id="professional-obligations">12. Professional and barn users: your own obligations</h2>
+      <p><strong>12.1 Your own responsibilities.</strong> Veterinarians, farriers, trainers, Barns and other Professionals often have their own legal and professional duties regarding records and client information. These include state veterinary practice acts, veterinary record-keeping and confidentiality laws, employment and wage-and-hour record rules, and tax rules. <strong>You are responsible for meeting those obligations.</strong> This includes:</p>
+      <ul>
+        <li>having the right to enter and share information about your clients, their horses and your staff;</li>
+        <li>giving any notices and getting any consents your clients or staff are entitled to;</li>
+        <li>keeping records for the periods your profession or jurisdiction requires.</li>
+      </ul>
+      <p><strong>12.2 NayNay is not your records custodian of last resort.</strong> NayNay is a documentation, communication and scheduling platform. It is not a practice-management system of record, and <strong>it does not replace the medical, business or employment records you are legally required to keep.</strong> Records in NayNay may change because of the actions of other users, such as an Owner transferring a horse or deleting a record, and records may be removed when accounts close. NayNay's retention schedule (<a href="#data-retention">Section 13</a>) is designed for NayNay's needs, not yours. <strong>We strongly recommend that you regularly keep your own copies</strong> of records you are required to retain.</p>
+      <p><strong>12.3 Veterinary confidentiality.</strong> Many U.S. states restrict veterinarians from disclosing veterinary records without the client's consent. When an Owner connects a horse to NayNay and invites a veterinarian, the Owner authorizes that veterinarian to share that horse's records with the Owner's other Connected Users through NayNay, as the Owner configures.</p>
+      <p><strong>12.4 Barn staff data.</strong> When a Barn uses NayNay to manage staff schedules, hours and assignments:</p>
+      <ul>
+        <li>the Barn decides what staff information to collect and how to use it;</li>
+        <li>NayNay processes that information on the Barn's behalf, as the Barn's service provider;</li>
+        <li>staff members should direct requests about their employment records to the Barn first. We will help the Barn respond.</li>
+      </ul>
+
+      <!-- 13 -->
+      <h2 id="data-retention">13. Data retention</h2>
+      <p>We keep personal information only as long as we need it for the purposes in this policy. After that, we delete it or de-identify it. Retention depends on the type of data, why we have it, and our legal obligations.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Category</th><th scope="col">Retention period</th></tr></thead>
+          <tbody>
+            <tr><td>Account and profile data</td><td>While your account is active. Deleted within <strong>30 days</strong> after you delete your account, then removed from backups as those backups expire</td></tr>
+            <tr><td>Horse Records (Owner-controlled)</td><td>While the Owner keeps the record; after deletion, as long as needed for the purposes described, and then deleted or de-identified, subject to the exceptions below</td></tr>
+            <tr><td>Contributions to others' Horse Records</td><td>As long as the Horse Record exists (see <a href="#transfers-and-connections">Section 11.5</a>)</td></tr>
+            <tr><td>Invoices, payments and transaction records</td><td><strong>7 years</strong> after the transaction, for tax, accounting and dispute purposes</td></tr>
+            <tr><td>Stripe identity verification data</td><td>Held by Stripe under Stripe's policies. NayNay keeps only verification status, for the life of the connected account plus <strong>7 years</strong></td></tr>
+            <tr><td>Barn staff hours and schedules</td><td>As directed by the Barn, and otherwise as long as needed for the purposes described</td></tr>
+            <tr><td>Marketing preferences and opt-outs</td><td>As long as needed to honor your choice (we keep suppression lists indefinitely)</td></tr>
+            <tr><td>Records of privacy requests</td><td><strong>24 months</strong>, as required by California regulations</td></tr>
+            <tr><td>All other information (including messages, scheduling data, AI prompts and logs, voice input, security logs, analytics, support and contact-form messages, invitations and developer applications)</td><td>As long as needed for the purposes described in this policy, and then deleted or de-identified</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Exceptions.</strong> We may keep information longer:</p>
+      <ul>
+        <li>where the law requires it;</li>
+        <li>to resolve disputes, or for a legal hold or investigation;</li>
+        <li>to enforce our agreements;</li>
+        <li>to prevent fraud or abuse (for example, records of banned accounts).</li>
+      </ul>
+      <p>Residual copies may remain in backups until those backups expire. We do not use backup copies for any other purpose.</p>
+
+      <!-- 14 -->
+      <h2 id="security">14. Security</h2>
+      <p>We use industry-standard administrative, technical and physical safeguards, including encryption, designed to protect personal information. Data is encrypted in transit, and access to Horse Records is limited by role-based permissions.</p>
+      <p>You can help by:</p>
+      <ul>
+        <li>using a strong, unique password;</li>
+        <li>turning on multi-factor authentication if it is available;</li>
+        <li>keeping your devices secure;</li>
+        <li>removing connections you no longer need.</li>
+      </ul>
+      <p>No method of transmission or storage is completely secure, so we cannot guarantee absolute security. If we learn of a security breach that affects your personal information, we will notify you and the authorities as required by law.</p>
+
+      <!-- 15 -->
+      <h2 id="your-choices">15. Your choices and general rights</h2>
+      <p>Wherever you live, you can:</p>
+      <ul>
+        <li><strong>access and update</strong> your account and profile information in your account settings;</li>
+        <li><strong>ask for a copy</strong> of your information and the Horse Records you own;</li>
+        <li><strong>manage connections</strong> to each horse and revoke Partner access;</li>
+        <li><strong>delete</strong> Horse Records you own, or your whole account, in the Service or by contacting us;</li>
+        <li><strong>control communications</strong> (<a href="#communications">Section 10</a>) and <strong>cookies</strong> (<a href="#cookies">Section 9</a>);</li>
+        <li><strong>choose not to use AI Features</strong> (<a href="#ai-choices">Section 6.7</a>).</li>
+      </ul>
+      <p>You can also ask us to access, correct, delete or provide a copy of your personal information by contacting us as described in Section 23. We will respond as required by applicable law.</p>
+      <p><strong>Limits on deletion.</strong> Some information cannot be deleted on request, for example:</p>
+      <ul>
+        <li>transaction records we must keep by law;</li>
+        <li>content in other users' Horse Records that belongs to those users' records (<a href="#transfers-and-connections">Section 11</a>);</li>
+        <li>information we need to keep to prevent fraud.</li>
+      </ul>
+      <p>If this applies to your request, we will explain why.</p>
+
+      <!-- 16 -->
+      <h2 id="us-state-rights">16. U.S. state privacy rights (including California)</h2>
+      <p>This section applies to residents of California, Colorado, Connecticut, Virginia, Texas, Oregon and other states with comprehensive privacy laws. Where a law applies only to businesses above certain thresholds, we may extend these rights voluntarily.</p>
+
+      <h3 id="ccpa-categories">16.1 Information we collect, use and disclose (previous 12 months)</h3>
+      <p>The table below describes our practices in the 12 months before the effective date. The categories are those listed in the California Consumer Privacy Act (CCPA).</p>
+      <div class="table-wrap">
+        <table class="cols-6">
+          <thead><tr><th scope="col">Category (CCPA)</th><th scope="col">Examples</th><th scope="col">Sources</th><th scope="col">Business or commercial purposes</th><th scope="col">Disclosed for a business purpose to</th><th scope="col">Sold or shared?</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Identifiers</strong></td><td>Name, email, phone, postal address, account ID, IP address, device ID</td><td>You; other users; devices; Stripe; Partners</td><td>Provide the Service; collaboration; payments; security; communications; legal compliance</td><td>Service providers; payment processors; Connected Users (per role); Partners you authorize; professional advisers; authorities when legally required</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Customer records (Cal. Civ. Code § 1798.80(e))</strong></td><td>Name, address, phone, limited payment card information (last 4 digits), insurance policy numbers in Horse Records</td><td>You; other users; Stripe</td><td>Provide the Service; payments; support</td><td>Service providers; payment processors; Connected Users; Partners you authorize</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Commercial information</strong></td><td>Subscriptions, invoices, services purchased or provided, transaction history</td><td>You; other users; Stripe</td><td>Payments; billing; accounting; dispute resolution; improving the Service</td><td>Service providers; payment processors; payer and payee; professional advisers</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Internet or other electronic network activity</strong></td><td>Pages viewed, features used, logs, crash data</td><td>Your devices; cookies and SDKs</td><td>Security; analytics; troubleshooting; improving the Service</td><td>Service providers (hosting, analytics, error monitoring)</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Geolocation data</strong></td><td>Approximate location from IP address; precise location if enabled; location metadata in photos you upload</td><td>Your devices</td><td>Security; tax; location features you enable</td><td>Service providers</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Audio, electronic, visual or similar information</strong></td><td>Photos, videos, voice dictation</td><td>You; other users</td><td>Provide the Service; AI logging</td><td>Service providers (storage, AI); Connected Users; Partners you authorize</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Professional or employment-related information</strong></td><td>Profession, credentials, business details; Barn staff roles, schedules and hours</td><td>You; Barns</td><td>Provide the Service; staff management for Barns</td><td>Service providers; Connected Users; the Barn employer</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Inferences</strong></td><td>Preferences inferred from use (for example, which features you use)</td><td>Our analysis of usage</td><td>Improving and personalizing the Service</td><td>Service providers</td><td><strong>No</strong></td></tr>
+            <tr><td><strong>Sensitive personal information</strong></td><td>Account login credentials; precise geolocation (if enabled); financial account information connected to payouts (held by Stripe)</td><td>You; your devices; Stripe</td><td>Account security; location features; payments, only for purposes permitted by Cal. Code Regs. tit. 11, § 7027(m)</td><td>Service providers; Stripe</td><td><strong>No</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We do not collect biometric information. We do not knowingly sell or share the personal information of consumers under 16.</p>
+      <p><strong>Horse Record content</strong> (health, training, competition and so on) is personal information when linked to a person. It falls within the identifiers, commercial information and audio/visual categories above, depending on its form.</p>
+
+      <h3 id="state-rights">16.2 Your rights</h3>
+      <p>Depending on your state, you may have the right to:</p>
+      <ul>
+        <li><strong>Know / access</strong> the categories and specific pieces of personal information we have collected about you, the sources, the purposes, and the categories of third parties we disclosed it to;</li>
+        <li><strong>Correct</strong> inaccurate personal information;</li>
+        <li><strong>Delete</strong> personal information we collected from you, subject to legal exceptions;</li>
+        <li><strong>Portability</strong>: get a copy of your personal information in a portable, readily usable format;</li>
+        <li><strong>Opt out</strong> of the sale of personal information, sharing for cross-context behavioral advertising, targeted advertising, and profiling in furtherance of decisions that produce legal or similarly significant effects. <strong>We do none of these</strong>, but you may still submit a request, and we honor GPC (<a href="#cookies">Section 9.4</a>);</li>
+        <li><strong>Limit</strong> the use and disclosure of sensitive personal information (see <a href="#sensitive-pi">Section 16.4</a>);</li>
+        <li><strong>Get a list of specific third parties</strong> to which we disclosed your personal information, where state law provides this right;</li>
+        <li><strong>Not be discriminated against</strong> for exercising your rights (<a href="#non-discrimination">Section 16.8</a>).</li>
+      </ul>
+
+      <h3 id="sale-and-sharing">16.3 Sale and sharing</h3>
+      <p><strong>We do not sell personal information, and we do not share it for cross-context behavioral advertising. We have not done so in the preceding 12 months.</strong> We do not engage in targeted advertising. When you authorize a Partner through NayNay Connect, we disclose the data at your direction. That is not a "sale" or "sharing" under these laws.</p>
+
+      <h3 id="sensitive-pi">16.4 Sensitive personal information and the right to limit</h3>
+      <p>We use and disclose sensitive personal information only for the purposes allowed without offering a right to limit, including providing the Service you request, security and integrity, short-term transient use, performing services on our behalf, and quality and safety. We do not use it to infer characteristics about you. For that reason, we do not offer a separate "Limit the Use of My Sensitive Personal Information" link. If our practices change, we will update this policy and provide that link before the change takes effect. Where a state law requires consent to process sensitive data, such as precise geolocation, we ask for your consent, for example through your device's permission prompt, before collecting it.</p>
+
+      <h3 id="submit-request">16.5 How to submit a request</h3>
+      <p>Email privacy@naynay.app with the subject "Privacy Request."</p>
+
+      <h3 id="verification">16.6 Verification</h3>
+      <p>To protect your information, we must verify your identity before acting on a request to know, correct, delete or obtain a copy of your information. We do this by:</p>
+      <ul>
+        <li>asking you to submit the request from, or confirm it through, the email address on your account; or</li>
+        <li>matching information you give us against information we already have.</li>
+      </ul>
+      <p>For requests for specific pieces of information, we may ask for additional verification. We use the information you provide for verification only for that purpose. We do not need to verify opt-out requests, but we may deny them if we reasonably believe they are fraudulent.</p>
+
+      <h3 id="authorized-agents">16.7 Authorized agents</h3>
+      <p>You may use an authorized agent to submit a request. We may require:</p>
+      <ul>
+        <li>a signed permission from you, or a valid power of attorney; and</li>
+        <li>that you verify your identity directly with us, or confirm with us that you gave the agent permission (unless the agent holds a power of attorney).</li>
+      </ul>
+
+      <h3 id="non-discrimination">16.8 Non-discrimination and financial incentives</h3>
+      <p>We will not deny you service, charge you a different price, or give you a different quality of service because you exercised your privacy rights. We do not offer financial incentives tied to the collection of personal information.</p>
+
+      <h3 id="response-timing">16.9 Response timing</h3>
+      <p>We will confirm receipt within 10 business days and respond within 45 days. If we need more time, we may extend the response period by up to another 45 days, as the law allows, and we will tell you why.</p>
+
+      <h3 id="appeals">16.10 Appeals</h3>
+      <p>If we decline to act on your request, you may appeal by emailing privacy@naynay.app with the subject "Privacy Request Appeal" within a reasonable time after receiving our decision. We will respond in writing within the time required by your state's law, including an explanation of our decision. If we deny your appeal, you may contact your state Attorney General.</p>
+
+      <h3 id="state-deidentified">16.11 De-identified data</h3>
+      <p>Where we hold de-identified data, we keep it in de-identified form, publicly commit not to re-identify it, and contractually require any recipient not to re-identify it.</p>
+
+      <h3 id="other-state-notices">16.12 Other state notices</h3>
+      <ul>
+        <li><strong>California "Shine the Light."</strong> We do not disclose personal information to third parties for their own direct marketing purposes.</li>
+        <li><strong>Nevada.</strong> We do not sell "covered information" as defined in Nevada law.</li>
+        <li><strong>Washington My Health My Data Act and similar consumer-health laws.</strong> NayNay is not designed to collect information about the health of people. Horse health information is not consumer health data. If you include human health information in free text (for example, a rider's injury in a show note), we handle it only as needed to store it as part of your content, and we do not use it for any other purpose.</li>
+      </ul>
+
+      <!-- 17 -->
+      <h2 id="eea-uk-rights">17. EEA, UK and Swiss privacy rights</h2>
+      <p>The Service is intended for users in the United States. If the GDPR, UK GDPR or the Swiss Federal Act on Data Protection applies to you, you have the right to:</p>
+      <ul>
+        <li><strong>access</strong> your personal data and receive a copy;</li>
+        <li><strong>rectify</strong> inaccurate or incomplete data;</li>
+        <li><strong>erase</strong> your data, subject to legal exceptions;</li>
+        <li><strong>restrict</strong> processing in certain circumstances;</li>
+        <li><strong>data portability</strong>: receive data you provided to us in a structured, commonly used, machine-readable format;</li>
+        <li><strong>object</strong> to processing based on legitimate interests, and to direct marketing at any time;</li>
+        <li><strong>withdraw consent</strong> at any time where we rely on consent, without affecting processing that already took place;</li>
+        <li><strong>lodge a complaint</strong> with a supervisory authority, such as the UK Information Commissioner's Office (<a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>) or the authority in the EEA country where you live. We would appreciate the chance to address your concerns first.</li>
+      </ul>
+      <p>To exercise these rights, contact us as described in Section 23. We respond within one month, which may be extended by two further months for complex requests, as the GDPR allows.</p>
+
+      <!-- 18 -->
+      <h2 id="canada-rights">18. Canadian privacy rights</h2>
+      <p>If you are in Canada, you may request access to and correction of your personal information, withdraw consent (subject to legal or contractual restrictions), and ask about our policies and practices, including our use of service providers outside Canada. Your information is stored and processed in the United States, where courts, law enforcement and national security authorities may be able to access it. To make a request, contact us as described in Section 23. You may also complain to the Office of the Privacy Commissioner of Canada (<a href="https://www.priv.gc.ca" target="_blank" rel="noopener">priv.gc.ca</a>) or the applicable provincial commissioner.</p>
+
+      <!-- 19 -->
+      <h2 id="international-transfers">19. International data transfers</h2>
+      <p>NayNay is based in the United States, and we process personal information in the United States. If you use the Service from outside the United States, your information will be transferred to and processed in the United States, which may have data protection laws different from those in your country. Where the law requires, we rely on appropriate safeguards for these transfers, such as standard contractual clauses. You can request more information by contacting us.</p>
+
+      <!-- 20 -->
+      <h2 id="children">20. Children and minors</h2>
+      <p><strong>The Service is for adults.</strong> You must be <strong>at least 18 years old</strong> to create a NayNay account, consistent with our <a href="terms.html">Terms</a>. We do not allow accounts for minors, we do not direct the Service to children, and we do not knowingly collect personal information from children under 13.</p>
+      <p><strong>Information about minors entered by adults.</strong> Equestrian sports often involve junior riders. Information about a minor may appear in a record only when an adult user, such as a parent, guardian, trainer or barn, enters it and has the authority to do so (for example, a junior rider's name on competition results). We use it only to provide the Service. Please do not provide a minor's contact details.</p>
+      <p>If you believe a child has given us personal information, or that we hold information about a minor that should not be in the Service, please contact us. We will delete it where appropriate.</p>
+
+      <!-- 21 -->
+      <h2 id="third-party-services">21. Third-party sites and services</h2>
+      <p>The Service may link to or integrate with third-party websites and services, such as Stripe, Partners, app stores and sign-in providers. Their own privacy policies govern how they handle information, and we are not responsible for their practices. Please review their policies.</p>
+
+      <!-- 22 -->
+      <h2 id="changes">22. Changes to this policy</h2>
+      <p>We may update this policy from time to time. When we do, we will post the updated version on this page with a new effective date.</p>
+      <p><strong>If we make a material change</strong>, such as using personal information in a materially different way or changing our commitments on AI training in <a href="#ai-features">Section 6</a>, we will give you notice by email or in the Service <strong>before the change takes effect</strong>, and we will ask for your consent where the law requires it. We will not apply a material change to personal information collected before the change without your consent where the law requires it.</p>
+      <p>Previous versions are available on request.</p>
+
+      <!-- 23 -->
+      <h2 id="contact">23. How to contact us</h2>
+      <p>Questions or requests about this policy or your personal information can be sent to privacy@naynay.app.</p>
+
+      <!-- Annex A -->
+      <h2 id="annex-a">Annex A: California Notice at Collection</h2>
+      <p>This notice applies to California residents. It summarizes the information we collect at or before the point of collection.</p>
+      <ul>
+        <li><strong>Categories of personal information collected:</strong> identifiers; customer records; commercial information; internet or other electronic network activity; geolocation data (approximate, and precise only if enabled); audio, electronic and visual information; professional or employment-related information; inferences; and sensitive personal information limited to account login credentials, precise geolocation (if enabled), and financial account information held by Stripe. See <a href="#ccpa-categories">Section 16.1</a>.</li>
+        <li><strong>Purposes:</strong> providing and securing the Service; collaboration among Owners, Barns and Professionals; payments and subscriptions; AI Features; Partner integrations you authorize; communications; analytics and improvement; legal compliance. See <a href="#how-we-use-information">Section 5</a>.</li>
+        <li><strong>Sold or shared?</strong> <strong>No.</strong> We do not sell personal information or share it for cross-context behavioral advertising.</li>
+        <li><strong>Sensitive personal information:</strong> used only for permitted purposes, and not to infer characteristics. See <a href="#sensitive-pi">Section 16.4</a>.</li>
+        <li><strong>Retention:</strong> see <a href="#data-retention">Section 13</a>.</li>
+        <li><strong>Your rights and how to exercise them:</strong> see Sections <a href="#state-rights">16.2</a> to <a href="#appeals">16.10</a>.</li>
+        <li><strong>Full privacy policy:</strong> this page, at <a href="https://naynay.app/privacy.html">naynay.app/privacy.html</a>.</li>
+      </ul>
+
+      <!-- Annex B -->
+      <h2 id="annex-b">Annex B: Categories of service providers</h2>
+      <p>We use service providers in the following categories. Named vendors are listed where we name them elsewhere in this policy.</p>
+      <div class="table-wrap">
+        <table class="cols-3">
+          <thead><tr><th scope="col">Category</th><th scope="col">Purpose</th><th scope="col">Data involved</th></tr></thead>
+          <tbody>
+            <tr><td>Hosting and database</td><td>Core infrastructure, authentication and file storage</td><td>Service data</td></tr>
+            <tr><td>Payments: <strong>Stripe</strong> (Stripe Connect)</td><td>Payments, payouts, identity verification, fraud prevention</td><td>Payment, transaction and identity data</td></tr>
+            <tr><td>AI model providers</td><td>AI Features</td><td>Prompts, relevant Horse Record content, outputs</td></tr>
+            <tr><td>Email delivery</td><td>Service and marketing email</td><td>Name, email address, message content</td></tr>
+            <tr><td>Analytics</td><td>Understanding how the Service is used</td><td>Usage and device data</td></tr>
+            <tr><td>Customer support</td><td>Support requests</td><td>Contact information, request content</td></tr>
+            <tr><td>Website fonts: <strong>Google Fonts</strong></td><td>Delivering fonts to our website</td><td>IP address, browser information</td></tr>
+            <tr><td>Form relay: <strong>FormSubmit</strong> (formsubmit.co)</td><td>Delivering website contact-form messages to our company inbox</td><td>Name, email address, phone number, message</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 </main>
@@ -131,7 +755,7 @@
       <span>Built with and alongside the equine community. Your horse's data is encrypted and handled with the same care we'd want for our own. &copy; 2026 NayNay. All rights reserved.</span>
       <span class="footer-legal">
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms and Conditions</a>
+        <a href="terms.html">Terms of Service</a>
       </span>
     </div>
   </div>
