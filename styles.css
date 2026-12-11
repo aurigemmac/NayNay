@@ -574,3 +574,4 @@ html.modal-open{ overflow:hidden; }
 .pricing-panel[data-audience-panel="pros"] .price-fee{ margin-top:auto; padding-top:var(--space-4); }
 .price-row{ display:flex; align-items:baseline; gap:3px; }
 .price-row .price-amount{ font-size:34px; }
+.price-card h3{ letter-spacing:0; word-spacing:0.2em; }
