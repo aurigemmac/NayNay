@@ -565,15 +565,13 @@ html.modal-open{ overflow:hidden; }
 @media(prefers-reduced-motion:reduce){ .carousel-track{ scroll-behavior:auto; } .see-it .material-symbols-outlined{ transition:none; } }
 
 /* ---------------- Barns & Pros pricing ---------------- */
-.price-split{ margin:0 0 var(--space-4); display:grid; gap:var(--space-3); }
-.price-line{ display:flex; align-items:baseline; justify-content:space-between; gap:var(--space-3); padding-bottom:var(--space-3); border-bottom:1px solid var(--border); }
-.price-line:last-child{ border-bottom:0; padding-bottom:0; }
-.price-line dt{ font-size:13px; font-weight:700; color:var(--text2); }
-.price-line dd{ margin:0; text-align:right; }
-.price-line .price-amount{ font-size:28px; }
-.price-line .price-annual{ text-align:right; }
 .price-card p{ font-size:14px; color:var(--text2); }
 .price-fee{ margin-top:var(--space-3); font-weight:700; color:var(--text) !important; }
 .pricing-panel .pricing-note{ margin-top:var(--space-3); }
-.pricing-panel[data-audience-panel="business"] .price-card{ display:flex; flex-direction:column; }
-.pricing-panel[data-audience-panel="business"] .price-fee{ margin-top:auto; padding-top:var(--space-4); }
+.pricing-panel[data-audience-panel="barns"] .price-card,
+.pricing-panel[data-audience-panel="pros"] .price-card{ display:flex; flex-direction:column; }
+.price-card .price-amount + .price-period{ margin-bottom:0; }
+.pricing-panel[data-audience-panel="barns"] .price-fee,
+.pricing-panel[data-audience-panel="pros"] .price-fee{ margin-top:auto; padding-top:var(--space-4); }
+.price-row{ display:flex; align-items:baseline; gap:3px; }
+.price-row .price-amount{ font-size:34px; }
