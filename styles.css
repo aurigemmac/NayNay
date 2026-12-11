@@ -5,44 +5,73 @@
 =================================================================== */
 
 :root{
-  --radius-sm:8px; --radius-md:16px; --radius-lg:24px; --radius-full:999px;
+  /* Values from the NayNay design system Flutter package
+     (NayNay_Design/packages/naynay_design/TOKENS.md, generated from
+     design_handoff_foundations/tokens.json). The site's older variable
+     names are kept as aliases of the design-system roles. */
 
-  /* Light mode (default) */
-  --bg:#F1F5F9;
-  --surface:#FFFFFF;
-  --surface-alt:#E2E9EF;
-  --border:#D8E0E9;
-  --border-strong:#B0BFCE;
-  --text:#192531;
-  --text2:#657687;
-  --text3:#586879;
-  --teal:#3B6A94;
-  --teal-strong:#24466B;
-  --teal-bg:#E3ECF5;
-  --amber:#8A5A00;
-  --amber-bg:#FFF3E0;
-  --red:#8A2020;
-  --red-bg:#FAECEC;
+  /* Radius (NayNayRadius) */
+  --radius-xxs:4px; --radius-xs:8px; --radius-sm:12px; --radius-md:16px; --radius-lg:24px; --radius-full:999px;
+
+  /* Space (NayNaySpace) */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px;
+  --space-6:24px; --space-7:32px; --space-8:40px; --space-9:48px; --space-10:64px;
+
+  /* Size (NayNaySize) */
+  --hit-min:44px; --button-lg:48px; --button-md:40px; --button-sm:36px;
+
+  /* Color roles, light (NayNay color roles) */
+  --ds-bg:#F1F5F9;
+  --ds-surface:#FFFFFF;
+  --ds-surface2:#E2E9EF;
+  --ds-line:#D8E0E9;
+  --ds-line-strong:#B2BECB;
+  --ds-ink:#192531;
+  --ds-muted:#546576;
+  --ds-brand:#3B6A94;
+  --ds-brand-text:#2F5D88;
+  --ds-on-brand:#FFFFFF;
+  --ds-tint-brand:#E4EBF1;
+  --ds-warning-text:#9A6215; --ds-warning-bg:#FBF0DF;
+  --ds-error-text:#B03A35;   --ds-error-bg:#FBECEA;
+  --ds-success-text:#276B4B; --ds-success-bg:#E3F0E8;
+
+  /* Site aliases */
+  --bg:var(--ds-bg);
+  --surface:var(--ds-surface);
+  --surface-alt:var(--ds-surface2);
+  --border:var(--ds-line);
+  --border-strong:var(--ds-line-strong);
+  --text:var(--ds-ink);
+  --text2:var(--ds-muted);
+  --text3:var(--ds-muted);
+  --teal:var(--ds-brand);
+  --teal-strong:var(--ds-brand-text);
+  --teal-bg:var(--ds-tint-brand);
+  --on-brand:var(--ds-on-brand);
+  --amber:var(--ds-warning-text);
+  --amber-bg:var(--ds-warning-bg);
+  --red:var(--ds-error-text);
+  --red-bg:var(--ds-error-bg);
   --shadow: 0 1px 2px rgba(14,30,46,0.04), 0 8px 24px rgba(14,30,46,0.06);
   --overlay-scrim: linear-gradient(180deg, rgba(10,24,36,0.55) 0%, rgba(10,24,36,0.72) 55%, rgba(10,24,36,0.92) 100%);
 }
 
 [data-theme="dark"]{
-  --bg:#131C25;
-  --surface:#1A242F;
-  --surface-alt:#233140;
-  --border:#293748;
-  --border-strong:#3A4B60;
-  --text:#DDE4EC;
-  --text2:#8595A6;
-  --text3:#647689;
-  --teal:#8FBDE7;
-  --teal-strong:#C3DDF3;
-  --teal-bg:#1B2E42;
-  --amber:#D4A040;
-  --amber-bg:#2A1A00;
-  --red:#E06060;
-  --red-bg:#2A1010;
+  --ds-bg:#131C25;
+  --ds-surface:#1A242F;
+  --ds-surface2:#233140;
+  --ds-line:#293748;
+  --ds-line-strong:#3E4D5F;
+  --ds-ink:#DDE4EC;
+  --ds-muted:#8E9EAE;
+  --ds-brand:#8FBDE7;
+  --ds-brand-text:#8FBDE7;
+  --ds-on-brand:#10151B;
+  --ds-tint-brand:#273544;
+  --ds-warning-text:#F3B368; --ds-warning-bg:#383126;
+  --ds-error-text:#F29B94;   --ds-error-bg:#3F2E32;
+  --ds-success-text:#7CC9A0; --ds-success-bg:#20372E;
   --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 12px 32px rgba(0,0,0,0.35);
   --overlay-scrim: linear-gradient(180deg, rgba(5,12,18,0.65) 0%, rgba(5,12,18,0.8) 55%, rgba(5,12,18,0.96) 100%);
 }
@@ -121,7 +150,8 @@ button{ font-family:inherit; cursor:pointer; }
 .theme-toggle svg{ width:17px; height:17px; }
 .nav-cta{
   font-size:14px; font-weight:700; padding:10px 20px; border-radius:var(--radius-full);
-  background:var(--text); color:var(--bg); border:1px solid var(--text);
+  background:var(--teal); color:var(--on-brand); border:1px solid var(--teal);
+  min-height:var(--button-md); display:inline-flex; align-items:center;
 }
 .nav-burger{ display:none; width:38px;height:38px;align-items:center;justify-content:center;border:1px solid var(--border);border-radius:var(--radius-full);background:var(--surface); }
 .nav-burger svg{ width:18px;height:18px; }
@@ -143,8 +173,7 @@ button{ font-family:inherit; cursor:pointer; }
   border:1px solid transparent; transition:transform 0.15s ease, opacity 0.15s ease;
 }
 .btn:hover{ transform:translateY(-1px); }
-.btn-primary{ background:var(--teal); color:#fff; }
-[data-theme="dark"] .btn-primary{ color:#10151B; }
+.btn-primary{ background:var(--teal); color:var(--on-brand); }
 .btn-secondary{ background:transparent; color:var(--text); border-color:var(--border-strong); }
 .btn-ghost-onDark{ background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.35); }
 .btn-row{ display:flex; gap:14px; flex-wrap:wrap; }
@@ -221,7 +250,7 @@ button{ font-family:inherit; cursor:pointer; }
   padding:26px 24px;
 }
 .feature-icon{
-  width:38px; height:38px; border-radius:var(--radius-sm); background:var(--teal-bg); color:var(--teal-strong);
+  width:38px; height:38px; border-radius:var(--radius-xs); background:var(--teal-bg); color:var(--teal-strong);
   display:flex; align-items:center; justify-content:center; font-size:19px; margin-bottom:14px;
 }
 .feature-card h3{ font-size:16.5px; margin-bottom:8px; }
@@ -261,9 +290,8 @@ button{ font-family:inherit; cursor:pointer; }
 .price-featured{ border-color:var(--teal); border-width:2px; }
 .price-badge{
   position:absolute; top:-13px; left:26px; font-size:11px; font-weight:700;
-  background:var(--teal); color:#fff; padding:4px 12px; border-radius:var(--radius-full);
+  background:var(--teal); color:var(--on-brand); padding:4px 12px; border-radius:var(--radius-full);
 }
-[data-theme="dark"] .price-badge{ color:#10151B; }
 .price-card h3{ font-size:18px; margin-bottom:14px; }
 .price-amount{ font-size:22px; font-weight:700; color:var(--text); display:inline; }
 .price-period{ font-size:13px; color:var(--text3); display:inline; margin-left:3px; }
@@ -319,7 +347,7 @@ button{ font-family:inherit; cursor:pointer; }
 .faq-q svg{ flex-shrink:0; transition:transform 0.2s; color:var(--text3); }
 .faq-item.open .faq-q svg{ transform:rotate(180deg); }
 .faq-a{ max-height:0; overflow:hidden; transition:max-height 0.25s ease; }
-.faq-item.open .faq-a{ max-height:240px; }
+.faq-item.open .faq-a{ max-height:800px; }
 .faq-a p{ padding:0 0 16px; font-size:14px; color:var(--text2); line-height:1.6; }
 @media(max-width:860px){ .faq-cols{ grid-template-columns:1fr; } }
 
@@ -352,6 +380,7 @@ button{ font-family:inherit; cursor:pointer; }
 .page-hero .eyebrow{ }
 .page-hero h1{ font-size:clamp(32px,5vw,48px); margin-bottom:18px; }
 .page-hero p.lead{ font-size:18px; color:var(--text2); max-width:640px; }
+.page-hero .btn-row{ margin-top:var(--space-7); }
 .principle-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:16px; }
 .principle-card{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:26px 24px; }
 .principle-card h3{ font-size:16px; margin-bottom:8px; }
@@ -385,7 +414,7 @@ button{ font-family:inherit; cursor:pointer; }
 .contact-form input[type="email"],
 .contact-form input[type="tel"],
 .contact-form textarea{
-  width:100%; padding:13px 16px; border-radius:var(--radius-sm); border:1px solid var(--border);
+  width:100%; padding:13px 16px; border-radius:var(--radius-xs); border:1px solid var(--border);
   background:var(--surface); color:var(--text); font-size:15px; font-family:inherit;
 }
 .contact-form textarea{ min-height:130px; resize:vertical; line-height:1.5; }
@@ -396,18 +425,19 @@ button{ font-family:inherit; cursor:pointer; }
 .topic-option{ display:block; cursor:pointer; }
 .topic-option input{ position:absolute; opacity:0; width:0; height:0; }
 .topic-option span{
-  display:block; padding:12px 16px; border-radius:var(--radius-sm); border:1px solid var(--border);
+  display:block; padding:12px 16px; border-radius:var(--radius-xs); border:1px solid var(--border);
   background:var(--surface); font-size:14px; font-weight:600; color:var(--text2); text-align:center;
   transition:border-color 0.15s, background 0.15s, color 0.15s;
 }
 .topic-option input:checked + span{ border-color:var(--teal); background:var(--teal-bg); color:var(--teal-strong); }
 .topic-option input:focus-visible + span{ outline:2px solid var(--teal); outline-offset:2px; }
-.form-status{ padding:14px 18px; border-radius:var(--radius-sm); font-size:14px; font-weight:600; }
+.form-status{ padding:14px 18px; border-radius:var(--radius-xs); font-size:14px; font-weight:600; }
 .form-status-success{ background:var(--teal-bg); color:var(--teal-strong); }
 .form-status-error{ background:var(--red-bg); color:var(--red); }
 .contact-aside .eyebrow{ margin-bottom:10px; }
 
-.back-home{ display:inline-flex; align-items:center; gap:6px; font-size:14px; color:var(--text2); margin-bottom:10px; }
+.back-home{ display:inline-flex; align-items:center; gap:6px; min-height:var(--hit-min); font-size:14px; font-weight:600; color:var(--text2); margin-bottom:var(--space-6); }
+.back-home:hover{ color:var(--teal); }
 .back-home svg{ width:14px; height:14px; }
 
 /* ---------------- 404 page ---------------- */
@@ -458,7 +488,7 @@ button{ font-family:inherit; cursor:pointer; }
   padding:22px 20px;
 }
 .scope-icon{
-  width:36px; height:36px; border-radius:var(--radius-sm); background:var(--teal-bg); color:var(--teal-strong);
+  width:36px; height:36px; border-radius:var(--radius-xs); background:var(--teal-bg); color:var(--teal-strong);
   display:flex; align-items:center; justify-content:center; font-size:18px; margin-bottom:12px;
 }
 .scope-card h3{ font-family:'JetBrains Mono',monospace; font-size:13.5px; font-weight:500; margin-bottom:8px; color:var(--text); }
@@ -533,3 +563,15 @@ html.modal-open{ overflow:hidden; }
   .carousel-slide .phone{ height:min(64dvh,560px); }
 }
 @media(prefers-reduced-motion:reduce){ .carousel-track{ scroll-behavior:auto; } .see-it .material-symbols-outlined{ transition:none; } }
+
+/* ---------------- Barns & Pros pricing ---------------- */
+.price-card p{ font-size:14px; color:var(--text2); }
+.price-fee{ margin-top:var(--space-3); font-weight:700; color:var(--text) !important; }
+.pricing-panel .pricing-note{ margin-top:var(--space-3); }
+.pricing-panel .price-card{ display:flex; flex-direction:column; }
+.price-card .price-amount + .price-period{ margin-bottom:0; }
+.pricing-panel[data-audience-panel="barns"] .price-fee,
+.pricing-panel[data-audience-panel="pros"] .price-fee{ margin-top:auto; padding-top:var(--space-4); }
+.price-row{ display:flex; align-items:baseline; gap:3px; }
+.price-row .price-amount{ font-size:34px; }
+.price-card h3{ letter-spacing:0; word-spacing:0.2em; }
