@@ -568,8 +568,7 @@ html.modal-open{ overflow:hidden; }
 .price-card p{ font-size:14px; color:var(--text2); }
 .price-fee{ margin-top:var(--space-3); font-weight:700; color:var(--text) !important; }
 .pricing-panel .pricing-note{ margin-top:var(--space-3); }
-.pricing-panel[data-audience-panel="barns"] .price-card,
-.pricing-panel[data-audience-panel="pros"] .price-card{ display:flex; flex-direction:column; }
+.pricing-panel .price-card{ display:flex; flex-direction:column; }
 .price-card .price-amount + .price-period{ margin-bottom:0; }
 .pricing-panel[data-audience-panel="barns"] .price-fee,
 .pricing-panel[data-audience-panel="pros"] .price-fee{ margin-top:auto; padding-top:var(--space-4); }
