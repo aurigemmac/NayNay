@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Terms and Conditions — NayNay</title>
+<title>Terms of Service — NayNay</title>
 <link rel="icon" href="favicon.ico" type="image/x-icon">
 <link rel="icon" type="image/png" sizes="256x256" href="images/favicon-mark.png">
 <link rel="canonical" href="https://naynay.app/terms.html" />
@@ -11,6 +11,41 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+  /* Legal page typography, scoped to .prose */
+  .prose{ max-width:760px; }
+  .prose h2{ font-size:clamp(22px,3.2vw,26px); margin:56px 0 16px; padding-top:8px; scroll-margin-top:96px; }
+  .prose h3{ font-size:18px; font-weight:600; margin:28px 0 10px; scroll-margin-top:96px; }
+  .prose p, .prose li{ overflow-wrap:break-word; }
+  .prose ul, .prose ol{ max-width:760px; margin:0 0 18px; padding-left:24px; color:var(--text2); font-size:16px; line-height:1.75; }
+  .prose li{ margin-bottom:8px; }
+  .prose li::marker{ color:var(--text3); }
+  .prose strong{ color:var(--text); font-weight:700; }
+  .prose a{ color:var(--teal); font-weight:600; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px; }
+  .prose a:hover{ text-decoration-thickness:2px; }
+  .prose a:focus-visible{ outline:2px solid var(--teal); outline-offset:2px; border-radius:2px; }
+  .prose .legal-notice{ background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--teal); border-radius:var(--radius-md); padding:24px 24px 6px; margin:0 0 40px; }
+  .prose .legal-notice h2{ font-size:20px; margin:0 0 14px; padding-top:0; }
+  .prose .legal-notice p{ font-size:15px; }
+  .prose .legal-toc{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; margin:0 0 16px; }
+  .prose .legal-toc h2{ font-size:20px; margin:0 0 14px; padding-top:0; }
+  .prose .legal-toc ol{ margin:0; columns:2; column-gap:32px; font-size:15px; line-height:1.5; }
+  .prose .legal-toc li{ break-inside:avoid; margin-bottom:8px; }
+  .prose .legal-toc a{ font-weight:600; text-decoration:none; }
+  .prose .legal-toc a:hover{ text-decoration:underline; }
+  .prose .table-scroll{ overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 18px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--surface); }
+  .prose table{ width:100%; min-width:480px; border-collapse:collapse; font-size:15px; line-height:1.6; }
+  .prose th, .prose td{ text-align:left; vertical-align:top; padding:12px 16px; border-bottom:1px solid var(--border); color:var(--text2); }
+  .prose th{ color:var(--text); font-weight:700; }
+  .prose tbody tr:last-child td{ border-bottom:none; }
+  @media(max-width:600px){
+    .prose h2{ margin-top:44px; }
+    .prose .legal-notice, .prose .legal-toc{ padding:20px 18px; }
+    .prose .legal-notice{ padding-bottom:4px; }
+    .prose .legal-toc ol{ columns:1; }
+    .prose ul, .prose ol{ padding-left:20px; }
+  }
+</style>
 </head>
 <body>
 
@@ -44,73 +79,604 @@
         Back to home
       </a>
       <span class="eyebrow">Legal</span>
-      <h1>Terms and Conditions</h1>
-      <p class="lead">Effective date: July 29, 2026</p>
+      <h1>Terms of Service</h1>
+      <p class="lead">Effective date: December 11, 2026</p>
     </div>
   </section>
 
   <section class="section" style="border-bottom:none;">
     <div class="wrap prose">
-      <p>These Terms and Conditions ("Terms") govern your access to and use of NayNay's website, mobile application, and related services (collectively, the "Service"), operated by NayNay ("NayNay," "we," "us," or "our"). By creating an account or using the Service, you agree to be bound by these Terms. If you do not agree, do not use the Service.</p>
+      <aside class="legal-notice" aria-labelledby="important-notice">
+        <h2 id="important-notice">Important notice. Please read.</h2>
+        <p><strong>1. Binding arbitration and class action waiver.</strong> SECTION 28 CONTAINS AN ARBITRATION AGREEMENT. EXCEPT FOR CERTAIN TYPES OF DISPUTES DESCRIBED IN SECTION 28, YOU AND NAYNAY AGREE THAT DISPUTES BETWEEN US WILL BE RESOLVED BY BINDING, INDIVIDUAL ARBITRATION ADMINISTERED BY THE AMERICAN ARBITRATION ASSOCIATION, AND YOU WAIVE YOUR RIGHT TO A JURY TRIAL AND TO PARTICIPATE IN A CLASS ACTION, CLASS ARBITRATION, OR REPRESENTATIVE PROCEEDING. YOU MAY OPT OUT OF ARBITRATION WITHIN 30 DAYS AS DESCRIBED IN <a href="#section-28">SECTION 28.10</a>.</p>
+        <p><strong>2. Automatic renewal.</strong> IF YOU BUY A PAID SUBSCRIPTION, IT WILL AUTOMATICALLY RENEW AT THE END OF EACH MONTHLY OR ANNUAL BILLING PERIOD, AND WE WILL CHARGE YOUR PAYMENT METHOD THE THEN-CURRENT SUBSCRIPTION PRICE (PLUS APPLICABLE TAXES) UNTIL YOU CANCEL. YOU CAN CANCEL AT ANY TIME IN YOUR ACCOUNT SETTINGS OR BY EMAILING <a href="mailto:support@naynay.app">SUPPORT@NAYNAY.APP</a>, AND CANCELLATION TAKES EFFECT AT THE END OF YOUR CURRENT BILLING PERIOD. SEE <a href="#section-11">SECTION 11</a>.</p>
+        <p><strong>3. Not for emergencies; not veterinary advice.</strong> NayNay is a records, communication, scheduling, and payments platform. It is not a veterinary service and is not monitored in real time. <strong>If a horse may be sick or injured, call your veterinarian directly. Do not rely on NayNay messages, reminders, or AI features in an emergency.</strong> See <a href="#section-8">Sections 8</a> and <a href="#section-13">13</a>.</p>
+      </aside>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">1. Eligibility and accounts</h3>
-      <p>You must be at least 18 years old to create an account. If you create an account on behalf of a barn, practice, or other organization, you represent that you have authority to bind that organization to these Terms. You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account.</p>
+      <nav class="legal-toc" aria-labelledby="toc-heading">
+        <h2 id="toc-heading">Table of contents</h2>
+        <ol>
+          <li><a href="#section-1">Agreement to these Terms</a></li>
+          <li><a href="#section-2">Definitions</a></li>
+          <li><a href="#section-3">Eligibility</a></li>
+          <li><a href="#section-4">Accounts and Organization Accounts</a></li>
+          <li><a href="#section-5">NayNay's role</a></li>
+          <li><a href="#section-6">User roles and professional responsibilities</a></li>
+          <li><a href="#section-7">Horse profiles, connections, and records</a></li>
+          <li><a href="#section-8">Animal welfare, safety, and emergencies</a></li>
+          <li><a href="#section-9">Bookings and services between users</a></li>
+          <li><a href="#section-10">Payments between users (NayNay Payments)</a></li>
+          <li><a href="#section-11">Subscriptions, automatic renewal, and billing</a></li>
+          <li><a href="#section-12">Free, beta, and preview features</a></li>
+          <li><a href="#section-13">AI features</a></li>
+          <li><a href="#section-14">Your content</a></li>
+          <li><a href="#section-15">Confidentiality of other users' information</a></li>
+          <li><a href="#section-16">Acceptable use</a></li>
+          <li><a href="#section-17">Third-party services and integrations</a></li>
+          <li><a href="#section-18">Developer API and NayNay Connect</a></li>
+          <li><a href="#section-19">NayNay's intellectual property</a></li>
+          <li><a href="#section-20">Copyright policy (DMCA)</a></li>
+          <li><a href="#section-21">Privacy and security</a></li>
+          <li><a href="#section-22">Mobile apps and app stores</a></li>
+          <li><a href="#section-23">Suspension and termination</a></li>
+          <li><a href="#section-24">Changes to the Service and to these Terms</a></li>
+          <li><a href="#section-25">Disclaimers</a></li>
+          <li><a href="#section-26">Limitation of liability</a></li>
+          <li><a href="#section-27">Indemnification</a></li>
+          <li><a href="#section-28">Dispute resolution, binding arbitration, and class action waiver</a></li>
+          <li><a href="#section-29">Governing law and venue</a></li>
+          <li><a href="#section-30">Export controls and sanctions</a></li>
+          <li><a href="#section-31">U.S. government users</a></li>
+          <li><a href="#section-32">General terms</a></li>
+          <li><a href="#section-33">Contact us</a></li>
+        </ol>
+      </nav>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">2. Description of the service</h3>
-      <p>NayNay provides a platform for horse owners, barn managers and staff, and equine professionals to create and share horse profiles, health and care records, training and competition information, messaging, scheduling, and related tools. NayNay may add, modify, or discontinue features of the Service at any time without liability to you.</p>
+      <h2 id="section-1">1. Agreement to these Terms</h2>
+      <h3>1.1 Who we are</h3>
+      <p>These Terms of Service ("<strong>Terms</strong>") are a binding agreement between you and NayNay ("<strong>NayNay</strong>," "<strong>we</strong>," "<strong>us</strong>," or "<strong>our</strong>"). They govern your access to and use of the websites at naynay.app and its subdomains, the NayNay web, iOS, and Android applications, NayNay Payments, NayNay Connect, our APIs, and all related features, content, and services (together, the "<strong>Service</strong>").</p>
+      <h3>1.2 How you accept</h3>
+      <p>You accept these Terms by checking a box or clicking a button that states you agree (for example, "Create account" next to a statement that you agree to these Terms), or by accessing or using the Service after we have presented these Terms to you. If you do not agree, do not use the Service.</p>
+      <h3>1.3 Acting for an organization</h3>
+      <p>If you use the Service on behalf of a barn, veterinary practice, training business, or other entity, "you" includes that entity, and you represent that you have authority to bind it to these Terms. See Section 4.4.</p>
+      <h3>1.4 Additional terms</h3>
+      <p>Some features are subject to additional terms that we present when you use them ("<strong>Additional Terms</strong>"), including:</p>
+      <ul>
+        <li>the Stripe Connected Account Agreement and related Stripe terms (Section 10.2), for Providers who receive payments;</li>
+        <li>the separate developer agreement we provide when we approve access to our API or NayNay Connect (Section 18);</li>
+        <li>any order form or written agreement for custom pricing (Section 11.12); and</li>
+        <li>any beta or pilot terms (Section 12).</li>
+      </ul>
+      <p>Additional Terms are part of these Terms. If an Additional Term conflicts with these Terms, the Additional Term controls for that feature, except that Section 28 (Dispute Resolution) controls unless the Additional Term expressly says otherwise.</p>
+      <h3>1.5 Privacy Policy</h3>
+      <p>Our <a href="privacy.html">Privacy Policy</a> explains how we collect, use, and share personal information. It is not part of these Terms, but you acknowledge you have had the opportunity to read it.</p>
+      <h3>1.6 Consent to electronic communications</h3>
+      <p>By using the Service, you consent to receive communications from us electronically, including by email, in-app message, push notification, and posting on the Service. You agree that all agreements, notices, disclosures, receipts, and other communications we provide electronically satisfy any legal requirement that they be in writing, to the same extent as a signed paper document (including under the U.S. Electronic Signatures in Global and National Commerce Act). You are responsible for keeping your email address current. You may withdraw this consent by closing your account; you may request a paper copy of any notice by emailing <a href="mailto:legal@naynay.app">legal@naynay.app</a>. Transactional and legal notices (for example, billing receipts, renewal reminders, and changes to these Terms) are part of the Service and you cannot opt out of them while you have an account; you can opt out of marketing emails at any time using the unsubscribe link.</p>
+      <h3>1.7 Text messages</h3>
+      <p>If we offer text messages and you provide a mobile number and opt in, you agree that NayNay may send you automated text messages related to your account, appointments, reminders, and security (for example, verification codes). Message frequency varies; message and data rates may apply. Reply STOP to opt out or HELP for help. Consent to text messages is not a condition of any purchase. We will not send marketing texts without your separate express written consent.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">3. User roles and responsibilities</h3>
-      <p>The Service supports multiple user roles, including owners, barn managers and staff, veterinarians, trainers, farriers, and other professionals. You are solely responsible for the accuracy and completeness of any information, records, or documentation you enter into the Service. NayNay is not responsible for verifying the accuracy of information entered by any user.</p>
+      <h2 id="section-2">2. Definitions</h2>
+      <p>In these Terms:</p>
+      <ul>
+        <li>"<strong>Owner</strong>" means a user who owns, leases, or is otherwise legally responsible for a horse and creates or controls that horse's profile.</li>
+        <li>"<strong>Barn</strong>" means a boarding, training, breeding, or similar facility using an Organization Account, and "<strong>Barn Manager</strong>" and "<strong>Staff</strong>" mean the administrators and team members of a Barn.</li>
+        <li>"<strong>Professional</strong>" or "<strong>Pro</strong>" means an individual or business providing equine services, including veterinarians, veterinary technicians, farriers, trainers, instructors, breeders, equine dentists, chiropractors, bodyworkers, nutritionists, and transporters.</li>
+        <li>"<strong>Provider</strong>" means a Barn or Professional that offers services or receives payments through the Service. "<strong>Client</strong>" means a user (usually an Owner) who books or pays for a Provider's services.</li>
+        <li>"<strong>Business User</strong>" means any user who uses the Service for business, commercial, or professional purposes, including Barns, Professionals, Providers, and developers. A Business User is not a consumer for purposes of these Terms.</li>
+        <li>"<strong>Organization Account</strong>" means an account established for a Barn, practice, or other entity, with one or more administrators ("<strong>Org Admins</strong>") and members.</li>
+        <li>"<strong>Horse Profile</strong>" means the record for a horse on the Service, including identification, ownership, health, vaccination, pre-purchase exam, lab and imaging, feeding and medication, training and rehabilitation, competition, pedigree, insurance, and media records.</li>
+        <li>"<strong>Connection</strong>" means a permission granted by an Owner (or other authorized user) that allows another user or Organization to view and/or contribute to a Horse Profile.</li>
+        <li>"<strong>User Content</strong>" means any content you submit to the Service, including records, notes, observations, messages, documents, photos, videos, voice recordings, and AI Inputs.</li>
+        <li>"<strong>AI Features</strong>," "<strong>AI Inputs</strong>," and "<strong>AI Outputs</strong>" have the meanings in Section 13.</li>
+        <li>"<strong>Provider Services</strong>" means any services provided by a Provider to a Client, whether or not booked or paid through the Service.</li>
+        <li>"<strong>Stripe</strong>" means Stripe, Inc. and its affiliates.</li>
+      </ul>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">4. Scheduling and payments</h3>
-      <p>NayNay may facilitate scheduling and payment between owners, barns, and professionals through a third-party payment processor. NayNay is not a party to the underlying agreement between users for services rendered, such as veterinary care, training, or boarding, and is not responsible for the performance, quality, or outcome of those services. Fees, cancellation policies, and refund terms for services booked through NayNay are set by the professional or barn providing the service, not by NayNay, except where NayNay separately charges subscription fees for use of the Service itself.</p>
+      <h2 id="section-3">3. Eligibility</h2>
+      <h3>3.1 Age</h3>
+      <p>You must be at least 18 years old (or the age of majority where you live, if higher) to create an account or use the Service. We do not offer accounts to minors. A parent or guardian must hold the account for a horse owned or ridden by a minor.</p>
+      <h3>3.2 Other requirements</h3>
+      <p>You may use the Service only if you can form a binding contract with NayNay; you are not barred from using the Service under applicable law; you are not located in, or ordinarily resident in, a country or region subject to comprehensive U.S. sanctions, and you are not on any U.S. government restricted-party list (Section 30); and we have not previously suspended or terminated your account for violation of these Terms.</p>
+      <h3>3.3 Availability</h3>
+      <p>The Service is offered to users in the United States. If you access the Service from outside the United States, you do so at your own initiative and are responsible for compliance with local law.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">5. Subscription fees</h3>
-      <p>Certain features of the Service require payment of subscription fees, as described on our pricing page. Fees are billed in advance on a monthly or annual basis, are non-refundable except as required by law, and are subject to change with notice. We may suspend or terminate access to paid features for non-payment.</p>
+      <h2 id="section-4">4. Accounts and Organization Accounts</h2>
+      <h3>4.1 Registration</h3>
+      <p>You must provide accurate, current, and complete information when you register and keep it up to date, including your name, contact information, and the role you select (for example, Owner, Barn, or Professional). You may not create an account for anyone else without their permission, and you may not misrepresent your role, credentials, or affiliation.</p>
+      <h3>4.2 Security</h3>
+      <p>You are responsible for safeguarding your login credentials and for all activity under your account, except activity resulting from our breach of these Terms. Use a strong, unique password and enable multi-factor authentication if we offer it. Notify us immediately at <a href="mailto:security@naynay.app">security@naynay.app</a> if you suspect unauthorized access.</p>
+      <h3>4.3 One person, one login</h3>
+      <p>Individual logins may not be shared. Barns should add each staff member to their Organization Account with their own login.</p>
+      <h3>4.4 Organization Accounts</h3>
+      <p>(a) <em>Authority.</em> The person who creates an Organization Account represents that they are authorized to bind the organization, and the organization is responsible for the acts and omissions of its Org Admins and members in connection with the Service.</p>
+      <p>(b) <em>Org Admin control.</em> Org Admins may add and remove members, assign roles and permissions, access, export, modify, or delete content created within the Organization Account (subject to Section 7), manage billing, and close the Organization Account. Members acknowledge that their Org Admins may access content they create within the Organization Account, including messages sent on behalf of the organization and staff time records.</p>
+      <p>(c) <em>Content created by members.</em> As between a member and the organization, content created by a member in the course of their work for the organization (for example, feed logs, medication administration records, and barn messages) belongs to and remains with the organization when the member leaves. A member's personal account and content (for example, records for their own personal horses) remain theirs.</p>
+      <p>(d) <em>Staff hours and employment.</em> If a Barn uses the Service to record Staff hours, schedules, or tasks, that information is for the Barn's convenience only. The Service is not a payroll system or a timekeeping system of record, and the Barn is solely responsible for compliance with wage-and-hour, employment, worker-classification, recordkeeping, and payroll laws. NayNay is not the employer, joint employer, or payroll provider of any Staff.</p>
+      <p>(e) <em>Disputes over control.</em> If there is a dispute among owners, partners, or members of an organization about who controls an Organization Account, we may rely on the Org Admin of record, the person who pays for the account, or documentation we find reasonably reliable, and we may suspend changes to the account until the dispute is resolved. We are not required to resolve such disputes.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">6. Acceptable use</h3>
-      <p>You agree not to use the Service for any unlawful purpose or in violation of these Terms; upload false, misleading, or fraudulent information, including falsified health or care records; impersonate any person or entity, or misrepresent your role or affiliation; interfere with or disrupt the Service, including through unauthorized access, hacking, or introduction of malicious code; use automated means to access or scrape the Service without our prior written consent; or use the Service to harass, defame, or harm another user.</p>
-      <p>We reserve the right to investigate and take appropriate action against anyone who violates this section, including removing content, suspending or terminating accounts, and reporting to law enforcement.</p>
+      <h2 id="section-5">5. NayNay's role</h2>
+      <h3>5.1 A platform, not a provider of equine services</h3>
+      <p>NayNay provides software that lets Owners, Barns, and Professionals keep records, communicate, schedule, and pay one another. <strong>NayNay does not provide veterinary, farrier, training, boarding, breeding, transport, or any other equine services, does not practice veterinary medicine, and does not supervise, direct, or control any Provider or the Provider Services.</strong> Providers are solely responsible for their services.</p>
+      <h3>5.2 Not a party to user agreements</h3>
+      <p>Any agreement for Provider Services (including boarding agreements, training agreements, veterinary service terms, lease agreements, and purchase or sale agreements for horses) is solely between the users involved. NayNay is not a party to those agreements and, except for our limited role in processing payments described in Section 10, has no responsibility for their formation, performance, or enforcement.</p>
+      <h3>5.3 No employment or agency</h3>
+      <p>Providers are independent businesses and are not employees, agents, joint venturers, or partners of NayNay. Except for the limited payment collection agency described in Section 10.3, nothing in these Terms creates any agency, partnership, joint venture, franchise, or employment relationship between NayNay and any user.</p>
+      <h3>5.4 No verification or endorsement</h3>
+      <p>NayNay does not verify any user's identity, licensure, certifications, qualifications, insurance, experience, or background, and does not verify the accuracy of any record. Profile labels such as "veterinarian" or "farrier" reflect what the user told us. You are responsible for evaluating any user you choose to connect with, hire, or pay. Our inclusion of a user on the Service is not an endorsement or recommendation. If we later introduce any form of verification, it will be limited to the checks we describe at that time and will not be a guarantee.</p>
+      <h3>5.5 Not a horse marketplace or broker</h3>
+      <p>The Service may let you share records with prospective buyers or lessees. NayNay is not a seller, buyer, dealer, broker, agent, auctioneer, or appraiser of horses, does not inspect or warrant any horse, and is not a party to any sale, lease, or trial. Buyers should conduct their own due diligence, including an independent pre-purchase examination by a veterinarian they select. Shared records may be incomplete, out of date, or inaccurate.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">7. Content and records ownership</h3>
-      <p>As between you and NayNay, you retain ownership of the horse records, photos, videos, and other content you upload to the Service ("User Content"). By submitting User Content, you grant NayNay a worldwide, non-exclusive, royalty-free, sublicensable license to host, store, reproduce, modify, and display that User Content solely as necessary to operate, provide, and improve the Service, including sharing it with other users you have connected to a horse's profile. This license ends when you delete the applicable content or your account, except to the extent copies have been retained as permitted under our Privacy Policy or as required by law.</p>
+      <h2 id="section-6">6. User roles and professional responsibilities</h2>
+      <h3>6.1 Owners</h3>
+      <p>Owners represent that they own, lease, or are otherwise authorized to manage each horse for which they create or control a Horse Profile, and that they have the right to share the information they add. Owners remain solely responsible for the care of their horses and for all decisions about care, treatment, training, competition, purchase, and sale.</p>
+      <h3>6.2 Barns</h3>
+      <p>Barns are responsible for the care provided at their facilities, for supervising their Staff, for the accuracy of records their Staff create (for example, feed and medication administration logs), and for complying with laws applicable to their business, including animal welfare, boarding, lien, zoning, and employment laws.</p>
+      <h3>6.3 Professionals</h3>
+      <p>If you use the Service as a Professional, you represent and agree that:</p>
+      <p>(a) <em>Licensure.</em> You hold, and will maintain, all licenses, registrations, certifications, permits, and insurance required by law in each jurisdiction where you provide services (for example, a state veterinary license and, where applicable, DEA registration), and you will provide services only within the scope of your license;</p>
+      <p>(b) <em>Professional judgment.</em> You are solely responsible for your professional judgment, the services you provide, and compliance with your professional and ethical standards (including, for veterinarians, the applicable state practice act and the AVMA Principles of Veterinary Medical Ethics, and for others, the standards of your profession). NayNay does not and will not interfere with your professional judgment;</p>
+      <p>(c) <em>Veterinarian-client-patient relationship.</em> For veterinarians: the Service does not establish a veterinarian-client-patient relationship ("VCPR"). You are responsible for determining whether a VCPR exists under applicable law before diagnosing, treating, prescribing, or providing advice, including by messaging or any telehealth-like interaction, and for complying with telemedicine and prescribing laws;</p>
+      <p>(d) <em>Medical records.</em> You are solely responsible for maintaining complete and accurate professional and medical records as required by law (including retention periods and content requirements). <strong>NayNay is not a veterinary or medical records system of record.</strong> You must keep your own records as your professional rules require (for example, by using export tools where available) and must not rely solely on NayNay to retain records you are legally required to keep;</p>
+      <p>(e) <em>Client confidentiality.</em> You are responsible for complying with any client-confidentiality obligations that apply to you (many state veterinary practice acts restrict disclosure of patient records without client consent). Before you share records with anyone other than the horse's Owner and users the Owner has connected, you must have any required consent;</p>
+      <p>(f) <em>Controlled and prescription drugs.</em> You will not use the Service to sell, dispense, or arrange the sale of prescription or controlled drugs except as lawfully permitted to you, and you will document medications accurately;</p>
+      <p>(g) <em>Competition rules.</em> Where you administer or document medications for competition horses, you remain responsible for compliance with applicable rules (for example, US Equestrian, FEI, HISA, or breed-registry medication rules); and</p>
+      <p>(h) <em>Business compliance.</em> You are responsible for your own business licensing, taxes, insurance, advertising claims, and consumer-protection obligations, including your own cancellation and refund policies.</p>
+      <h3>6.4 Representations about others</h3>
+      <p>You may add records or information about horses and people only if you have the right to do so. When you add a person (for example, a co-owner, rider, or staff member), you represent that you have any necessary permission to provide their contact information to us so that we can invite them.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">8. Intellectual property</h3>
-      <p>The Service, including its software, design, text, graphics, and trademarks, is owned by NayNay or our licensors and is protected by intellectual property laws. Except for the limited rights expressly granted to you to use the Service, no other rights are granted, and all rights not expressly granted are reserved by NayNay.</p>
+      <h2 id="section-7">7. Horse profiles, connections, and records</h2>
+      <h3>7.1 Owner control of Connections</h3>
+      <p>The Owner of record for a Horse Profile controls which users and Organizations are connected to it, and what role-based permissions they have. Connected users can view and contribute to the parts of the Horse Profile relevant to their role (for example, a veterinarian can document exams; a trainer can log training). An Owner can remove a Connection at any time.</p>
+      <h3>7.2 Contributions and authorship</h3>
+      <p>Each record identifies the user who created it. A record created by a Professional or Barn ("<strong>Contributed Record</strong>") is the professional work of its author, and is also part of the horse's history. To balance these interests:</p>
+      <p>(a) the author may correct or annotate a Contributed Record, but may not silently delete a Contributed Record from another person's Horse Profile; where the Service supports it, corrections are shown as amendments alongside the original record;</p>
+      <p>(b) an Owner may hide a Contributed Record from other Connections but may not alter its content; an Owner may add a comment or dispute note; and</p>
+      <p>(c) we may maintain version history and audit logs of changes, and we may retain prior versions for integrity, security, and legal purposes.</p>
+      <h3>7.3 Removing a Connection</h3>
+      <p>When a Connection is removed, the removed user or Organization will lose access to the Horse Profile going forward, except that, where the Service supports it, they may retain access to (and may export) the Contributed Records they authored, and records reasonably necessary to meet their legal record-keeping obligations.</p>
+      <h3>7.4 Accuracy of records</h3>
+      <p>Records on the Service are created by users, not by NayNay. NayNay does not review records for accuracy, completeness, or timeliness. Data imported from documents, photos, voice notes, or third parties (including through AI Features) may contain errors. Before relying on any record for a medical, purchase, competition, travel, or regulatory purpose (for example, Coggins/EIA results or health certificates), confirm it with the originating Professional or official source. Records on the Service are not official certificates unless issued and signed by an authorized person in a form accepted by the relevant authority.</p>
+      <h3>7.5 Sale, lease, death, or transfer of a horse</h3>
+      <p>(a) <em>Transfers.</em> Where the Service supports it, an Owner may transfer a Horse Profile to a new Owner. Upon transfer, the new Owner becomes the Owner of record and controls Connections going forward. The following rules apply unless the Service tells you otherwise at the time of transfer.</p>
+      <p>(b) <em>What moves with the horse.</em> Unless the transferring Owner chooses otherwise before transfer, the horse's identification, health, vaccination, lab and imaging, pedigree, and competition records transfer with the Horse Profile, because these records are generally most valuable to the horse's ongoing care. The transferring Owner may elect to withhold specific records (for example, private notes, financial records, invoices, and messages), which are not transferred.</p>
+      <p>(c) <em>What the prior Owner keeps.</em> The prior Owner retains a read-only copy of records from their period of ownership, plus invoices and messages to which they were a party, and may export them.</p>
+      <p>(d) <em>Existing Connections.</em> On transfer, existing Connections end unless the new Owner re-approves them, subject to Section 7.3.</p>
+      <p>(e) <em>Leases and co-ownership.</em> Where a horse is leased or co-owned, the Owner of record may grant a lessee or co-owner management permissions. The Owner of record remains the controlling party unless they transfer ownership.</p>
+      <p>(f) <em>Deceased horses.</em> An Owner may archive a Horse Profile for a deceased horse. Archived profiles remain available to the Owner subject to our data retention practices.</p>
+      <h3>7.6 Ownership disputes</h3>
+      <p>NayNay does not determine legal ownership of any horse. If two or more people claim ownership of a horse or control of a Horse Profile, we may (but are not required to): rely on the Owner of record; request documentation (for example, a bill of sale, registration papers, a court order, or a lien or brand-inspection record); lock the Horse Profile against transfers, deletions, or Connection changes while the dispute is pending; and comply with a valid court order or the written agreement of the disputing parties. We are not liable for actions we take in good faith under this Section. Creating a Horse Profile on the Service is not evidence of ownership.</p>
+      <h3>7.7 Duplicate profiles</h3>
+      <p>If more than one Horse Profile exists for the same horse, we may merge, link, or archive duplicates in consultation with the relevant Owners, and we may use registration numbers, microchip numbers, or other identifiers to detect duplicates.</p>
+      <h3>7.8 Data export</h3>
+      <p>You may export the User Content you are entitled to access, in the formats we make available, while your account is active and during the post-closure window in Section 23.5.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">9. Third-party services</h3>
-      <p>The Service may integrate with or link to third-party services, including payment processors. NayNay is not responsible for the practices, content, or availability of any third-party service, and your use of those services is governed by their own terms.</p>
+      <h2 id="section-8">8. Animal welfare, safety, and emergencies</h2>
+      <h3>8.1 Not for emergencies</h3>
+      <p>THE SERVICE IS NOT AN EMERGENCY SERVICE AND IS NOT MONITORED IN REAL TIME BY NAYNAY OR BY ANY VETERINARIAN. MESSAGES, BOOKING REQUESTS, REMINDERS, NOTIFICATIONS, AND AI FLAGS MAY BE DELAYED, MAY NOT BE DELIVERED, OR MAY NOT BE READ. IF A HORSE OR PERSON MAY BE SICK, INJURED, OR IN DANGER, CALL YOUR VETERINARIAN, AN EMERGENCY VETERINARY SERVICE, OR 911 DIRECTLY.</p>
+      <h3>8.2 Reminders and schedules are aids, not guarantees</h3>
+      <p>Medication, feeding, vaccination, farrier, and other reminders and task lists are conveniences. They depend on accurate data entry, working devices, notification settings, and connectivity. You remain responsible for ensuring that care is actually provided as required.</p>
+      <h3>8.3 Not veterinary advice</h3>
+      <p>Content on the Service that is not authored by a Professional for your horse (including AI Outputs, templates, educational content, and suggested schedules) is general information only and is not veterinary advice, diagnosis, or treatment. Content authored by a Professional is that Professional's responsibility, not NayNay's.</p>
+      <h3>8.4 Inherent risks</h3>
+      <p>Equine activities involve inherent risks of injury and death to people and animals. NayNay has no control over, and is not responsible for, any equine activity, care, or service arranged, documented, or paid for through the Service. Nothing in these Terms waives any protection a Provider may have under applicable equine activity liability laws, and NayNay makes no representation about their application.</p>
+      <h3>8.5 Welfare concerns</h3>
+      <p>You may not use the Service to facilitate animal cruelty, neglect, soring, illegal doping, or other abuse. If we become aware of content suggesting that an animal is in danger or that the law is being broken, we may (but are not obligated to) preserve the relevant content, contact the users involved, and share information with animal-control, law-enforcement, or regulatory authorities as permitted by law and our <a href="privacy.html">Privacy Policy</a>. Documenting injuries or conditions for the purpose of care or reporting is permitted.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">10. Disclaimers</h3>
-      <p>THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND ANY WARRANTIES ARISING FROM COURSE OF DEALING OR USAGE OF TRADE. NAYNAY DOES NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR SECURE.</p>
-      <p>NAYNAY IS A DOCUMENTATION, COMMUNICATION, AND SCHEDULING PLATFORM. IT IS NOT A SUBSTITUTE FOR PROFESSIONAL VETERINARY, TRAINING, OR OTHER EXPERT JUDGMENT. ANY AI-GENERATED INSIGHTS, RECOMMENDATIONS, OR FLAGS PROVIDED THROUGH THE SERVICE ARE INFORMATIONAL ONLY AND SHOULD NOT BE RELIED UPON AS A SUBSTITUTE FOR THE INDEPENDENT JUDGMENT OF A QUALIFIED PROFESSIONAL. YOU ARE SOLELY RESPONSIBLE FOR ALL DECISIONS REGARDING THE CARE, TRAINING, TREATMENT, PURCHASE, OR SALE OF ANY HORSE.</p>
+      <h2 id="section-9">9. Bookings and services between users</h2>
+      <h3>9.1 Booking</h3>
+      <p>Providers may publish availability, propose visits, and accept booking requests. A booking is confirmed when the Provider accepts it (or, for Provider-initiated visits, when the Client accepts). A confirmed booking is an agreement between the Client and the Provider on the terms shown at the time of booking, including price, scope, and the Provider's cancellation policy.</p>
+      <h3>9.2 Provider terms and policies</h3>
+      <p>Providers set their own prices, cancellation and no-show policies, deposit requirements, and refund policies ("<strong>Provider Policies</strong>"), which must be clear, lawful, and displayed to the Client before booking or invoicing. NayNay is not responsible for Provider Policies, but we may require Providers to use or display certain standard fields, and we may refuse to process charges that are inconsistent with the Provider Policy the Client accepted.</p>
+      <h3>9.3 Pricing accuracy</h3>
+      <p>Providers are responsible for the accuracy of their prices, estimates, and invoices, including any taxes, mileage, emergency, after-hours, or materials charges. Estimates are not binding on the Client unless the Client agreed to them; final invoices must reflect services actually rendered.</p>
+      <h3>9.4 Disputes between users</h3>
+      <p>Disputes about Provider Services (for example, quality, outcomes, missed appointments, boarding conditions, or charges) are between the Client and the Provider, and you agree to try to resolve them directly. We may, at our discretion, provide tools to help (for example, sharing message history with both parties), but we are not obligated to mediate or decide any dispute. Any decision we make about a payment (for example, whether to process a refund requested by a Provider or how to respond to a chargeback) is not a determination of the parties' rights against each other. <strong>You release NayNay from claims arising out of disputes between users, except to the extent caused by NayNay's own breach of these Terms, gross negligence, or willful misconduct. If you are a California resident, you waive California Civil Code Section 1542, which says: "A general release does not extend to claims that the creditor or releasing party does not know or suspect to exist in his or her favor at the time of executing the release and that, if known by him or her, would have materially affected his or her settlement with the debtor or released party." You waive any similar law in other jurisdictions.</strong></p>
+      <h3>9.5 Messaging</h3>
+      <p>You may use messaging only for communications related to horses, care, services, and the Service. Do not use messaging for spam, harassment, or unsolicited marketing.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">11. Limitation of liability</h3>
-      <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT WILL NAYNAY, ITS OFFICERS, DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, OR GOODWILL, ARISING OUT OF OR RELATED TO YOUR USE OF THE SERVICE, EVEN IF NAYNAY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
-      <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, NAYNAY'S TOTAL AGGREGATE LIABILITY FOR ANY CLAIM ARISING OUT OF OR RELATED TO THESE TERMS OR THE SERVICE WILL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID TO NAYNAY FOR THE SERVICE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, OR (B) ONE HUNDRED DOLLARS ($100).</p>
-      <p>SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES, SO SOME OF THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU.</p>
+      <h2 id="section-10">10. Payments between users (NayNay Payments)</h2>
+      <h3>10.1 Overview</h3>
+      <p>NayNay Payments lets Clients pay Providers by card (and any other payment methods we enable) for Provider Services, through Stripe Connect.</p>
+      <h3>10.2 Stripe terms for Providers</h3>
+      <p>Payment processing services for Providers on NayNay are provided by Stripe and are subject to the <a href="https://stripe.com/connect-account/legal/full" rel="noopener">Stripe Connected Account Agreement</a>, which includes the <a href="https://stripe.com/legal/ssa" rel="noopener">Stripe Terms of Service</a> (collectively, the "<strong>Stripe Services Agreement</strong>"). By agreeing to these Terms or continuing to operate as a Provider on NayNay, you agree to be bound by the Stripe Services Agreement, as the same may be modified by Stripe from time to time. As a condition of NayNay enabling payment processing services through Stripe, you agree to provide NayNay accurate and complete information about you and your business, and you authorize NayNay to share it and transaction information related to your use of the payment processing services provided by Stripe. Stripe processes your data as described in the <a href="https://stripe.com/privacy" rel="noopener">Stripe Privacy Policy</a>. Information about Stripe's acquiring banks is available at <a href="https://stripe.com/legal/acquirer-disclosure" rel="noopener">stripe.com/legal/acquirer-disclosure</a>.</p>
+      <h3>10.3 Limited payment collection agent</h3>
+      <p>Each Provider appoints NayNay as its limited payment collection agent solely for the purpose of accepting payments from Clients for Provider Services, through Stripe. A Client's payment obligation to the Provider is satisfied when the payment is successfully made through NayNay Payments, and the Provider agrees to look solely to that payment (and not to the Client) for the amount paid, regardless of whether funds are later paid out to the Provider, except where the payment is reversed, refunded, or charged back as described below. NayNay does not hold Provider funds; funds are held and paid out by Stripe under the Stripe Services Agreement. <strong>NayNay is not a bank, money transmitter, or escrow agent, and NayNay Payments is not a deposit account.</strong></p>
+      <h3>10.4 Card on file and authorization</h3>
+      <p>When a Client saves a payment method or confirms a booking or invoice, the Client authorizes the Provider (through NayNay and Stripe) to charge that payment method for (a) the amount shown at booking or on the invoice, (b) any deposit or cancellation/no-show fee permitted by the Provider Policy the Client accepted, and (c) any applicable taxes and fees we disclose. Clients may remove a saved payment method at any time, but remain responsible for amounts already authorized.</p>
+      <h3>10.5 NayNay fees on payments</h3>
+      <p>NayNay may charge a service fee to Clients and/or a platform fee to Providers on payments made through NayNay Payments. Any NayNay service or platform fee is disclosed in the Service before you confirm a payment. Card processing fees apply as disclosed at the time of payment. Fees are non-refundable except as stated in Section 10.7 or required by law. Fee changes do not apply to transactions completed before they take effect.</p>
+      <h3>10.6 Payouts</h3>
+      <p>Stripe pays out Provider funds to the bank account or debit card the Provider designates, on Stripe's payout schedule for the Provider's Stripe account. Payouts may be delayed or held by Stripe, or by NayNay where we control payout timing, to address suspected fraud, risk, disputes, negative balances, chargebacks, verification requirements, or legal obligations. Providers must complete Stripe identity verification and keep their information current.</p>
+      <h3>10.7 Refunds and cancellations</h3>
+      <p>Refunds of Provider Services are governed by the Provider Policy. A Provider may issue full or partial refunds through the Service. Except where NayNay is at fault (for example, a duplicate charge caused by our system error), <strong>refunds are funded by the Provider</strong>, and NayNay may deduct the refunded amount from the Provider's balance or future payouts. NayNay's own fees on a refunded transaction are refunded only where we say so when the fee is disclosed or where required by law. NayNay may, but is not required to, issue a refund to a Client on a Provider's behalf where (i) the Provider has agreed, (ii) the charge clearly violated the Provider Policy the Client accepted, (iii) the charge resulted from fraud or error, or (iv) required by law or card-network rules, and the Provider agrees to reimburse NayNay for any such refund.</p>
+      <h3>10.8 Chargebacks and disputes</h3>
+      <p>If a Client disputes a charge with their card issuer, the Provider is responsible for the disputed amount, any dispute fees, and associated costs, and must respond promptly with evidence through the tools provided. NayNay and Stripe may recover these amounts from the Provider's balance, future payouts, or the Provider's payment method on file, and may share transaction records, messages, and Horse Profile records relevant to the dispute with Stripe and the card networks. Clients agree to contact the Provider (and then NayNay) before initiating a chargeback, and acknowledge that fraudulent chargebacks may result in account suspension.</p>
+      <h3>10.9 Reserves, set-off, and negative balances</h3>
+      <p>To the extent permitted by the Stripe Services Agreement and applicable law, NayNay may establish a reserve on, or delay, a Provider's payouts where we reasonably believe there is elevated risk of refunds, chargebacks, or fraud, and may set off amounts a Provider owes NayNay (including subscription fees, refunds funded by NayNay, and chargebacks) against amounts payable to that Provider. If a Provider's balance becomes negative, the Provider agrees to pay the deficit promptly upon request.</p>
+      <h3>10.10 Taxes</h3>
+      <p>Users are responsible for their own taxes. Providers are solely responsible for determining, collecting, reporting, and remitting all taxes on their Provider Services (including sales, use, and gross-receipts taxes) and for their own income taxes, unless NayNay expressly agrees in writing to calculate or collect a tax on a Provider's behalf. NayNay is responsible for taxes on its own fees. Providers must provide accurate taxpayer information (for example, IRS Form W-9). Stripe issues tax forms (for example, IRS Form 1099-K) and reports payment information to tax authorities where required. NayNay does not give tax advice.</p>
+      <h3>10.11 Permitted payments</h3>
+      <p>NayNay Payments may be used only to pay for lawful Provider Services, such as care, boarding, training, and lessons, and goods supplied as part of those services. <strong>NayNay Payments may not be used to pay for the purchase of a horse, including any purchase price or deposit.</strong> Payments must reflect a genuine transaction between the parties.</p>
+      <h3>10.12 Off-platform payments</h3>
+      <p>Users may pay or be paid outside NayNay Payments. NayNay is not responsible for, and provides no support or protection for, off-platform payments.</p>
+      <h3>10.13 Currency</h3>
+      <p>All payments are in U.S. dollars unless we state otherwise.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">12. Indemnification</h3>
-      <p>You agree to defend, indemnify, and hold harmless NayNay and its officers, directors, employees, and agents from and against any claims, liabilities, damages, losses, and expenses, including reasonable attorneys' fees, arising out of or in any way connected with your access to or use of the Service; your User Content; your violation of these Terms; or your violation of any rights of another party, including in connection with care, treatment, training, or transactions involving a horse.</p>
+      <h2 id="section-11">11. Subscriptions, automatic renewal, and billing</h2>
+      <h3>11.1 Plans</h3>
+      <p>We offer free and paid plans for Owners and Barns, billed monthly or annually, as described on our <a href="index.html#pricing">pricing page</a> and at checkout. Plan limits (for example, the number of horses, media quality, and video) are part of each plan's description. There is currently no paid subscription tier for Professionals.</p>
+      <h3>11.2 Free plans</h3>
+      <p>Free plans have the limits shown on our pricing page. We may change free-plan features or limits, or introduce fees for features that are currently free, with advance notice to you. We will never move you to a paid plan or charge you without your express, affirmative consent.</p>
+      <h3>11.3 Automatic renewal disclosure</h3>
+      <p>When you purchase a paid subscription:</p>
+      <p>(a) <strong>your subscription will automatically renew</strong> at the end of each billing period (monthly or annually, as you selected) for the same period, until you cancel;</p>
+      <p>(b) <strong>we will charge your payment method on file</strong> at the start of each renewal period the then-current price for your plan, plus applicable taxes;</p>
+      <p>(c) the price, billing frequency, and the date of your first charge are shown at checkout before you confirm, and we will send you an acknowledgment by email that includes these terms and how to cancel;</p>
+      <p>(d) <strong>you can cancel at any time</strong>, as described in Section 11.5; and</p>
+      <p>(e) where required by law, we will send you a reminder before an annual renewal, stating the renewal date, the amount, and how to cancel.</p>
+      <p>You must affirmatively agree to these automatic renewal terms at checkout before we charge you.</p>
+      <h3>11.4 Free trials and promotional pricing</h3>
+      <p>If we offer a free trial or introductory price, we will describe it at sign-up, including the length of the trial or promotional period, the price that will apply afterward, when the first full-price charge will occur, and how to cancel. <strong>Unless you cancel before the trial or promotional period ends, your subscription will convert to a paid subscription at the then-current price and your payment method will be charged.</strong> Where the law requires, we will remind you before a trial converts to a paid subscription. Each user may receive only one free trial per plan unless we say otherwise.</p>
+      <h3>11.5 How to cancel</h3>
+      <p>You may cancel a paid subscription at any time:</p>
+      <ul>
+        <li><strong>online</strong> in your account settings (no phone call, chat, or "retention" conversation is required);</li>
+        <li><strong>through the app store</strong>, if you subscribed through Apple or Google (Section 22); or</li>
+        <li>by emailing <a href="mailto:support@naynay.app">support@naynay.app</a> from the email address on your account.</li>
+      </ul>
+      <p>We will confirm cancellation by email. We may present a single offer (for example, a discount) during online cancellation, but you will always be able to complete cancellation without accepting it.</p>
+      <h3>11.6 Effect of cancellation</h3>
+      <p>Cancellation takes effect at the end of your current billing period, and you keep access to paid features until then. You will not be charged again. After the paid period ends, your account moves to the free plan, if one is available. Your existing content is not deleted solely because of the downgrade, but you may lose access to paid features and may not be able to add new horses or upload new media until you are within your plan's limits.</p>
+      <h3>11.7 Refunds</h3>
+      <p>Except as stated in this Section, in Section 24, or as required by law, subscription fees are non-refundable and we do not provide refunds or credits for partial periods or unused features.</p>
+      <ul>
+        <li><strong>Billing errors:</strong> we will refund charges made in error.</li>
+        <li><strong>App store purchases:</strong> billing and refunds are handled by Apple or Google under their policies.</li>
+      </ul>
+      <h3>11.8 Price changes</h3>
+      <p>We may change subscription prices. We will notify you at least 30 days before a price increase applies to you, by email or in the Service, and the new price will apply starting with your next renewal after the notice period. If you do not want to pay the new price, you may cancel before the renewal. Where required by law, we will obtain your affirmative consent to a price increase.</p>
+      <h3>11.9 Plan changes</h3>
+      <p>If you upgrade, we will show you any charge before you confirm the change. If you downgrade, the change takes effect at the next renewal.</p>
+      <h3>11.10 Payment methods and failed payments</h3>
+      <p>You must provide a valid payment method and authorize us (and Stripe, our payment processor) to charge it. If a payment fails, we may retry the charge, and we may use updated card information provided by your card issuer (account updater services). If payment remains unsuccessful, we may, after notice to you, downgrade your account or suspend paid features (with the effects in Section 11.6). We do not charge late fees. You remain responsible for undisputed amounts owed.</p>
+      <h3>11.11 Taxes</h3>
+      <p>Prices do not include taxes unless stated. We will charge applicable sales, use, or similar taxes where required, based on your billing address.</p>
+      <h3>11.12 Custom pricing</h3>
+      <p>Owners with more than 25 horses and other users may receive custom pricing under an order form, which will control over conflicting terms in this Section.</p>
+      <h3>11.13 Billing disputes</h3>
+      <p>If you believe you were charged in error, contact us promptly at <a href="mailto:support@naynay.app">support@naynay.app</a>. Contacting us first lets us fix errors quickly; it does not limit any rights you have with your card issuer.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">13. Termination</h3>
-      <p>We may suspend or terminate your access to the Service at any time, with or without cause or notice, including for violation of these Terms. You may stop using the Service or delete your account at any time. Sections of these Terms that by their nature should survive termination, including Sections 7 through 12, will survive.</p>
+      <h2 id="section-12">12. Free, beta, and preview features</h2>
+      <p>We may offer features identified as "beta," "preview," "early access," "pilot," or similar ("<strong>Beta Features</strong>"), including during our beta program. Beta Features are provided for evaluation, may contain errors, may change or be discontinued at any time, and may not be supported. <strong>Beta Features and free plans are provided "as is" without any warranty or service commitment, and, to the extent permitted by law, NayNay's total liability arising from Beta Features and free plans is limited to $100.</strong> Do not rely on Beta Features as your only copy of important records. We may ask you to keep information about Beta Features confidential.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">14. Dispute resolution; binding arbitration; class action waiver</h3>
-      <p>Please read this section carefully. It affects your legal rights. You and NayNay agree to first attempt to resolve any dispute informally by contacting <a href="mailto:legal@naynay.app" style="color:var(--teal);font-weight:600;">legal@naynay.app</a>. If a dispute is not resolved within 30 days, you and NayNay agree that any dispute arising out of or relating to these Terms or the Service will be resolved by binding arbitration on an individual basis, rather than in court, except that either party may bring an individual action in small claims court.</p>
-      <p>YOU AND NAYNAY EACH WAIVE THE RIGHT TO A JURY TRIAL AND THE RIGHT TO PARTICIPATE IN A CLASS ACTION, CLASS ARBITRATION, OR REPRESENTATIVE ACTION. Arbitration will be conducted by a mutually agreed-upon arbitration provider in accordance with its rules then in effect. The arbitration will take place in the State of Delaware, unless you and NayNay agree otherwise.</p>
+      <h2 id="section-13">13. AI features</h2>
+      <h3>13.1 What they are</h3>
+      <p>The Service may include features that use artificial intelligence and machine learning ("<strong>AI Features</strong>"), such as natural-language and voice logging (converting what you say or type into structured records), document and image extraction, summaries, and AI-assisted insights, flags, and recommendations about health, care, or performance. Content you provide to AI Features is "<strong>AI Input</strong>," and content they generate is "<strong>AI Output</strong>."</p>
+      <h3>13.2 AI Outputs may be wrong</h3>
+      <p>AI Outputs are generated automatically and <strong>may be inaccurate, incomplete, out of date, or inappropriate</strong>, including by misinterpreting veterinary shorthand, units, doses, drug names, or dates, or by "hallucinating" information that is not in your records. AI Outputs may not be unique, and other users may receive similar outputs.</p>
+      <h3>13.3 Not veterinary advice; human review required</h3>
+      <p><strong>AI OUTPUTS ARE NOT VETERINARY, MEDICAL, NUTRITIONAL, TRAINING, OR OTHER PROFESSIONAL ADVICE, AND ARE NOT A DIAGNOSIS.</strong> AI flags are not a substitute for examination by a qualified veterinarian, and the absence of a flag does not mean a horse is healthy. You are responsible for reviewing AI Outputs before relying on them. In particular, <strong>review every AI-generated record (including medication names, doses, and vital signs) before you submit it to a Horse Profile</strong>; once you submit it, it is your User Content and you are responsible for it as if you had typed it yourself. Professionals remain responsible for their professional records regardless of whether they used AI Features to create them.</p>
+      <h3>13.4 Ownership of AI Inputs and Outputs</h3>
+      <p>As between you and NayNay, you own your AI Inputs and, to the extent permitted by law, the AI Outputs generated for you, and we assign to you any rights we may have in those AI Outputs. Your AI Inputs and AI Outputs are User Content and are subject to the license in Section 14.2.</p>
+      <h3>13.5 Model providers and training</h3>
+      <p>AI Features may be powered by third-party model providers acting as our service providers, as described in our <a href="privacy.html">Privacy Policy</a>. <strong>Under our agreements with them, our third-party model providers may not use your AI Inputs, AI Outputs, or User Content to train their models.</strong> NayNay does not use your User Content to train generative AI models. NayNay may use de-identified, aggregated data to improve the Service, as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+      <h3>13.6 Voice and audio</h3>
+      <p>If you use voice logging, you authorize us to record and process your audio to transcribe it. You are responsible for obtaining any consent required by law from other people whose voices may be captured (some states require all-party consent to record conversations).</p>
+      <h3>13.7 Prohibited AI uses</h3>
+      <p>You may not: (a) use AI Features to generate content that violates Section 16; (b) represent AI Outputs as the work or opinion of a licensed Professional when they were not reviewed and adopted by that Professional; (c) use AI Features to fabricate, backdate, or alter health, vaccination, test, or ownership records; (d) attempt to extract model prompts, system instructions, or underlying models, or to bypass safety measures ("jailbreaking" or "prompt injection"); (e) use AI Outputs to develop competing AI models or services; or (f) use AI Features to make automated decisions that produce legal or similarly significant effects on individuals (for example, credit, employment, or insurance eligibility decisions).</p>
+      <h3>13.8 Changes</h3>
+      <p>AI Features may change frequently as models change, and we may limit usage (for example, by volume) to protect the Service.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">15. Governing law</h3>
-      <p>These Terms are governed by the laws of the State of Delaware, without regard to its conflict of laws principles, except to the extent preempted by U.S. federal law.</p>
+      <h2 id="section-14">14. Your content</h2>
+      <h3>14.1 You own your content</h3>
+      <p>As between you and NayNay, you retain all rights in your User Content. These Terms do not transfer ownership of your User Content to NayNay.</p>
+      <h3>14.2 License to NayNay</h3>
+      <p>You grant NayNay a worldwide, non-exclusive, royalty-free, sublicensable (to our service providers and to users as described below), and transferable (only with a permitted assignment of these Terms) license to host, store, copy, process, transmit, adapt (for example, to reformat, transcribe, translate, resize, or extract data from), and display your User Content, <strong>solely to</strong> (a) provide, secure, maintain, and support the Service for you and for the users and Organizations you share it with (including through Connections, transfers, and integrations you authorize); (b) improve the Service as described in Section 13.5 and our <a href="privacy.html">Privacy Policy</a>; (c) prevent fraud and abuse and enforce these Terms; and (d) comply with law. <strong>We will not use your User Content to advertise or market NayNay (for example, featuring your horse's photo or your testimonial) without your permission.</strong></p>
+      <h3>14.3 License to other users</h3>
+      <p>When you share User Content with other users (for example, by adding a record to a Horse Profile with Connections, sending a message, or sharing records with a prospective buyer or event organizer), you grant those users a non-exclusive license to access, view, download, and use it for purposes related to the horse's care, management, sale, competition, and their legitimate business records, consistent with Section 15.</p>
+      <h3>14.4 Duration</h3>
+      <p>The licenses in Sections 14.2 and 14.3 continue until your User Content is deleted from the Service, except that: (a) Contributed Records remain available to others as described in Section 7; (b) content shared with others before deletion may remain in their copies or exports; and (c) we may retain backup and archival copies for a limited period, and copies required for legal, security, or dispute purposes, as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+      <h3>14.5 Your responsibilities</h3>
+      <p>You represent and warrant that you have all rights necessary to submit your User Content and grant these licenses, and that your User Content and our use of it as permitted by these Terms will not violate any law or infringe any third party's rights (including copyright, privacy, publicity, or confidentiality rights). You are responsible for backing up your User Content.</p>
+      <h3>14.6 Usage data and aggregated data</h3>
+      <p>NayNay may collect and use data about how the Service is used (for example, feature usage, performance metrics, and device information) and may create aggregated, de-identified data that does not identify you, any individual, or any specific horse or Owner. NayNay owns this data and may use it to operate and improve the Service, <strong>provided that we will not attempt to re-identify it and will not disclose it in a form that identifies you, your horses, or your business.</strong> <strong>We do not sell horse health data.</strong></p>
+      <h3>14.7 Feedback</h3>
+      <p>If you give us suggestions, ideas, or feedback about the Service ("<strong>Feedback</strong>"), you grant NayNay a perpetual, irrevocable, worldwide, royalty-free license to use it for any purpose without obligation to you. We will not identify you publicly as the source of Feedback without your permission.</p>
+      <h3>14.8 Moderation</h3>
+      <p>We are not obligated to monitor User Content, but we may review, restrict, or remove any User Content that we reasonably believe violates these Terms or the law or creates risk for NayNay or others. Where practical and lawful, we will notify you and give you an opportunity to respond. We will not remove or alter medical records solely because a user disagrees with them; see Section 7.2.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">16. Changes to these terms</h3>
-      <p>We may modify these Terms at any time. We will post the updated Terms on this page with a revised effective date. Your continued use of the Service after changes take effect constitutes acceptance of the updated Terms. If you do not agree to the updated Terms, you must stop using the Service.</p>
+      <h2 id="section-15">15. Confidentiality of other users' information</h2>
+      <p>Through Connections, Organization Accounts, messaging, and integrations, you may access information belonging to others, including personal information, horse health records, business information, invoices, and messages ("<strong>Others' Information</strong>"). You agree to:</p>
+      <p>(a) access and use Others' Information only for the purpose for which it was shared (for example, caring for the horse, providing your services, evaluating a horse you are considering buying, or completing an event registration) and in compliance with law;</p>
+      <p>(b) not disclose Others' Information to anyone who is not authorized to see it, except as required by law or with the owner's consent;</p>
+      <p>(c) not use Others' Information to solicit users for unrelated purposes, build lists, or compete with or disparage the user who shared it;</p>
+      <p>(d) not sell, rent, or commercially exploit Others' Information;</p>
+      <p>(e) protect it with reasonable safeguards, including securing devices on which you access the Service; and</p>
+      <p>(f) when your access ends (for example, a Connection is removed or your employment with a Barn ends), stop accessing it and, except for records you are legally required to keep or that you authored, delete copies you downloaded unless the owner agrees otherwise.</p>
+      <p>Prospective buyers or lessees who receive shared records agree to use them only to evaluate the horse.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">17. Miscellaneous</h3>
-      <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and NayNay regarding the Service. If any provision of these Terms is found unenforceable, the remaining provisions will remain in full effect. NayNay's failure to enforce any right or provision of these Terms will not be considered a waiver of that right or provision. You may not assign these Terms without our prior written consent; we may assign these Terms without restriction. Neither party will be liable for any failure to perform due to causes beyond its reasonable control.</p>
+      <h2 id="section-16">16. Acceptable use</h2>
+      <p>You agree not to, and not to help or allow anyone else to:</p>
+      <h3>Records and honesty</h3>
+      <ol class="legal-list" start="1">
+        <li>upload false, misleading, falsified, backdated, or fraudulent records, including health, vaccination, Coggins/EIA, drug-test, pre-purchase exam, pedigree, registration, ownership, or competition records;</li>
+        <li>misrepresent a horse's identity, age, breeding, soundness, history, or ownership, including to defraud a buyer, insurer, lender, or event organizer;</li>
+        <li>impersonate any person or entity (including a veterinarian or other Professional), or falsely claim a license, credential, affiliation, or role;</li>
+        <li>use another Professional's name, signature, license number, or letterhead without authorization;</li>
+      </ol>
+      <h3>Animals and safety</h3>
+      <ol class="legal-list" start="5">
+        <li>facilitate animal cruelty, neglect, soring, illegal doping, or other abuse, or the illegal sale or transport of animals;</li>
+        <li>sell, buy, or arrange the transfer of prescription or controlled drugs except as lawfully permitted to a licensed Professional;</li>
+        <li>use the Service in a way that could foreseeably endanger a person or animal (for example, deliberately falsifying a medication record);</li>
+      </ol>
+      <h3>People</h3>
+      <ol class="legal-list" start="8">
+        <li>harass, threaten, stalk, defame, discriminate against, or intimidate anyone;</li>
+        <li>post content that is unlawful, obscene, sexually explicit, hateful, or that depicts gratuitous violence (documentation of injuries for care or welfare reporting is permitted);</li>
+        <li>collect, scrape, or harvest personal information or Others' Information, or use it for spam, telemarketing, or unsolicited messages;</li>
+        <li>violate anyone's privacy, publicity, or intellectual property rights, including by uploading photos, videos, or documents you do not have the right to share;</li>
+      </ol>
+      <h3>Payments</h3>
+      <ol class="legal-list" start="12">
+        <li>use NayNay Payments for fake, inflated, or self-dealing transactions, money laundering, cash advances, the purchase of a horse, or to pay for anything other than genuine services or permitted goods;</li>
+        <li>initiate fraudulent chargebacks or refund requests;</li>
+        <li>use the Service for any business or product listed in Stripe's Restricted Businesses list;</li>
+      </ol>
+      <h3>The Service</h3>
+      <ol class="legal-list" start="15">
+        <li>access, search, or collect data from the Service by automated means (bots, scrapers, crawlers) except through an API we have approved you to use under Section 18, or as permitted by robots.txt for public search engines;</li>
+        <li>probe, scan, or test the vulnerability of the Service, or breach or circumvent security or authentication measures, except with our prior written permission (please report suspected vulnerabilities to <a href="mailto:security@naynay.app">security@naynay.app</a>);</li>
+        <li>interfere with or disrupt the Service, including by sending viruses, malware, excessive requests, or denial-of-service attacks;</li>
+        <li>reverse engineer, decompile, or disassemble the Service, except to the extent applicable law expressly permits despite this restriction;</li>
+        <li>access the Service to build a competing product, or copy its features, design, or content for that purpose;</li>
+        <li>circumvent plan limits (for example, by creating multiple free accounts to avoid the horse limit or sharing an account among multiple people);</li>
+        <li>resell, sublicense, or provide the Service to third parties except as permitted for Organization Accounts or under a written agreement with us;</li>
+        <li>use the Service in violation of export control or sanctions laws (Section 30); or</li>
+        <li>violate any applicable law or regulation, or encourage others to do so.</li>
+      </ol>
+      <p>We may investigate violations and take action under Section 23, including removing content, suspending accounts, withholding payouts as permitted in Section 10.9, and cooperating with law enforcement.</p>
 
-      <h3 style="font-family:'DM Sans',sans-serif;font-size:18px;margin:32px 0 10px;">18. Contact us</h3>
-      <p>Questions about these Terms can be sent to <a href="mailto:legal@naynay.app" style="color:var(--teal);font-weight:600;">legal@naynay.app</a>.</p>
+      <h2 id="section-17">17. Third-party services and integrations</h2>
+      <h3>17.1 Third-party services</h3>
+      <p>The Service may link to or integrate with services we do not control, such as Stripe, Apple and Google app stores, map and calendar services, cloud storage, AI model providers, event and show-registration platforms, breed registries, and partner applications using NayNay Connect ("<strong>Third-Party Services</strong>"). Your use of Third-Party Services is governed by their terms and privacy policies, not these Terms.</p>
+      <h3>17.2 Your authorizations</h3>
+      <p>When you connect a Third-Party Service or authorize a partner through NayNay Connect, you direct NayNay to share the data covered by the scopes you approve (for example, horse profile, vaccination records, test results, and owner information) with that service. <strong>Once shared, that data is subject to the third party's practices, and NayNay is not responsible for how it is used.</strong> You may revoke an authorization at any time, which stops future sharing but does not retrieve data already shared.</p>
+      <h3>17.3 No endorsement or warranty</h3>
+      <p>NayNay does not endorse and is not responsible for Third-Party Services, including their availability, accuracy, security, or the acceptance by any event organizer of records shared through the Service. We may suspend an integration at any time.</p>
+
+      <h2 id="section-18">18. Developer API and NayNay Connect</h2>
+      <h3>18.1 Approval and separate agreement</h3>
+      <p>Access to NayNay's APIs, SDKs, NayNay Connect, developer documentation, client IDs, and credentials (together, "<strong>Developer Tools</strong>") requires our approval and acceptance of a separate developer agreement that we provide at that time, which governs in the event of conflict. The minimum terms below also apply to any developer use.</p>
+      <h3>18.2 Minimum developer terms</h3>
+      <p>If you use Developer Tools, you agree to:</p>
+      <p>(a) use them only for the use case NayNay approved, and only to access data that a user has expressly authorized for that use case, within the scopes approved;</p>
+      <p>(b) display NayNay's consent screen unaltered, request only the scopes you need, and honor revocations promptly, including by deleting data you no longer have authorization to keep, except as required by law;</p>
+      <p>(c) maintain a publicly available privacy policy that accurately describes your use of NayNay data, and comply with all privacy and data-protection laws;</p>
+      <p>(d) not sell NayNay data, use it for advertising or data brokering, combine it to re-identify individuals, or use it to train AI models, unless expressly permitted in writing;</p>
+      <p>(e) not represent that data received through NayNay is verified, certified, or official, except as NayNay expressly authorizes in writing (data originates from users and NayNay does not verify it; see Section 7.4);</p>
+      <p>(f) keep credentials confidential, implement reasonable security, and notify NayNay at <a href="mailto:security@naynay.app">security@naynay.app</a> within 72 hours of discovering any unauthorized access to NayNay data;</p>
+      <p>(g) comply with rate limits and technical documentation, and not attempt to circumvent them; and</p>
+      <p>(h) allow NayNay to monitor API usage and audit compliance on reasonable notice.</p>
+      <h3>18.3 Our rights</h3>
+      <p>NayNay may review, approve, suspend, or revoke any developer's access at any time, and change or discontinue Developer Tools. Developer Tools are provided "as is" and are subject to Sections 25 through 27.</p>
+
+      <h2 id="section-19">19. NayNay's intellectual property</h2>
+      <h3>19.1 Ownership</h3>
+      <p>The Service, including its software, code, interfaces, design, text, graphics, templates, AI Features (excluding your AI Inputs and AI Outputs), documentation, and all related intellectual property rights, is owned by NayNay or its licensors and protected by law. All rights not expressly granted in these Terms are reserved.</p>
+      <h3>19.2 Your license to use the Service</h3>
+      <p>Subject to these Terms, NayNay grants you a limited, revocable, non-exclusive, non-transferable, non-sublicensable license to access and use the Service for your personal or internal business purposes during your subscription or account term.</p>
+      <h3>19.3 Trademarks</h3>
+      <p>"NayNay," our logos, and other marks are trademarks of NayNay. You may not use them without our prior written permission, except to refer accurately to the Service. Other marks belong to their owners.</p>
+      <h3>19.4 Open-source software</h3>
+      <p>Components of the Service may be licensed under open-source licenses, which govern your use of those components to the extent they conflict with these Terms.</p>
+
+      <h2 id="section-20">20. Copyright policy (DMCA)</h2>
+      <h3>20.1 Notice of claimed infringement</h3>
+      <p>NayNay responds to notices of alleged copyright infringement that comply with the U.S. Digital Millennium Copyright Act ("<strong>DMCA</strong>"). If you believe content on the Service infringes your copyright, send our designated agent a written notice that includes:</p>
+      <ol>
+        <li>your physical or electronic signature;</li>
+        <li>identification of the copyrighted work claimed to be infringed;</li>
+        <li>identification of the material claimed to be infringing and information reasonably sufficient to let us locate it (for example, a URL or screenshot);</li>
+        <li>your name, address, telephone number, and email address;</li>
+        <li>a statement that you have a good-faith belief that use of the material is not authorized by the copyright owner, its agent, or the law; and</li>
+        <li>a statement, under penalty of perjury, that the information in the notice is accurate and that you are the copyright owner or authorized to act on the owner's behalf.</li>
+      </ol>
+      <p>Send notices to our designated copyright agent at <a href="mailto:copyright@naynay.app">copyright@naynay.app</a>.</p>
+      <h3>20.2 Counter-notice</h3>
+      <p>If your content was removed and you believe it was removed by mistake or misidentification, you may send a counter-notice to our agent that includes: your physical or electronic signature; identification of the material removed and where it appeared; a statement under penalty of perjury that you have a good-faith belief the material was removed as a result of mistake or misidentification; and your name, address, and telephone number, and a statement that you consent to the jurisdiction of the federal district court for your address and will accept service of process from the person who submitted the original notice. We may restore the content in 10 to 14 business days unless the complainant notifies us that it has filed a court action.</p>
+      <h3>20.3 Repeat infringers</h3>
+      <p>We will terminate, in appropriate circumstances, the accounts of users who are repeat infringers.</p>
+      <h3>20.4 Misrepresentations</h3>
+      <p>Under 17 U.S.C. &sect; 512(f), anyone who knowingly materially misrepresents that material is infringing, or was removed by mistake, may be liable for damages.</p>
+
+      <h2 id="section-21">21. Privacy and security</h2>
+      <h3>21.1 Privacy</h3>
+      <p>Our <a href="privacy.html">Privacy Policy</a> describes how we handle personal information. By using the Service, you acknowledge that we will process your information as described there, including sharing information with users you connect with and with service providers such as Stripe.</p>
+      <h3>21.2 Security</h3>
+      <p>We use administrative, technical, and physical safeguards designed to protect the Service and User Content, as described in our <a href="privacy.html">Privacy Policy</a>. No system is perfectly secure, and we cannot guarantee that unauthorized access will never occur. We will notify affected users of security incidents as required by law.</p>
+      <h3>21.3 Not a HIPAA-covered service</h3>
+      <p>Animal health records are not "protected health information" under HIPAA, and NayNay is not a HIPAA covered entity or business associate. Do not use the Service to store human medical information beyond what is incidentally necessary (for example, an emergency contact).</p>
+      <h3>21.4 Data processing for Business Users</h3>
+      <p>If you are a Business User who uses the Service to process personal information of your own clients or staff and you need a data processing agreement, contact <a href="mailto:privacy@naynay.app">privacy@naynay.app</a>.</p>
+      <h3>21.5 Legal requests</h3>
+      <p>We may access, preserve, and disclose information if we believe in good faith it is reasonably necessary to comply with law or valid legal process (for example, a subpoena in a dispute over a horse), protect the safety of any person or animal, address fraud or security issues, or protect NayNay's rights. Where permitted and practical, we will notify affected users of legal requests for their content before disclosure.</p>
+
+      <h2 id="section-22">22. Mobile apps and app stores</h2>
+      <h3>22.1 License</h3>
+      <p>Subject to these Terms, NayNay grants you a limited, non-exclusive, non-transferable, revocable license to install and use our mobile apps on devices you own or control, for use with the Service. Updates may be installed automatically.</p>
+      <h3>22.2 App store purchases</h3>
+      <p>If you subscribe through Apple's App Store or Google Play, where available, your payment, renewal, cancellation, and refunds follow Apple's or Google's billing and refund rules, and you must manage or cancel the subscription through your app-store account settings.</p>
+      <h3>22.3 Apple-specific terms</h3>
+      <p>If you download our app from the Apple App Store:</p>
+      <p>(a) these Terms are between you and NayNay only, not Apple, and NayNay (not Apple) is solely responsible for the app and its content;</p>
+      <p>(b) your license to use the app is limited to use on Apple-branded products you own or control and as permitted by the Usage Rules in the Apple Media Services Terms and Conditions, except that the app may be accessed by other accounts associated with you through Family Sharing or volume purchasing;</p>
+      <p>(c) Apple has no obligation to provide maintenance or support for the app;</p>
+      <p>(d) if the app fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price of the app (if any); to the maximum extent permitted by law, Apple has no other warranty obligation with respect to the app, and any other claims, losses, liabilities, damages, costs, or expenses attributable to any failure to conform to any warranty are NayNay's responsibility, subject to these Terms;</p>
+      <p>(e) NayNay, not Apple, is responsible for addressing any claims by you or a third party relating to the app or your possession or use of it, including product liability claims, claims that the app fails to conform to any applicable legal or regulatory requirement, and claims under consumer protection, privacy, or similar laws;</p>
+      <p>(f) in the event of any third-party claim that the app or your possession and use of it infringes that third party's intellectual property rights, NayNay, not Apple, will be solely responsible for the investigation, defense, settlement, and discharge of the claim;</p>
+      <p>(g) you represent and warrant that you are not located in a country subject to a U.S. Government embargo or designated as a "terrorist supporting" country, and you are not on any U.S. Government list of prohibited or restricted parties;</p>
+      <p>(h) questions, complaints, or claims about the app should be directed to NayNay using the contact information in Section 33;</p>
+      <p>(i) you must comply with applicable third-party terms of agreement when using the app (for example, your wireless data service agreement); and</p>
+      <p>(j) Apple and its subsidiaries are third-party beneficiaries of these Terms with respect to the app, and upon your acceptance of these Terms, Apple will have the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary.</p>
+      <h3>22.4 Google Play</h3>
+      <p>If you download our app from Google Play, you acknowledge that Google is not responsible for the app, and the Google Play Terms of Service also apply to your use of Google Play.</p>
+
+      <h2 id="section-23">23. Suspension and termination</h2>
+      <h3>23.1 By you</h3>
+      <p>You may stop using the Service at any time and may close your account in your account settings or by contacting <a href="mailto:support@naynay.app">support@naynay.app</a>. Closing an account does not cancel amounts already owed, and does not automatically cancel an app-store subscription (Section 22.2). If you are a Provider, you remain responsible for refunds, chargebacks, and obligations relating to transactions processed before closure.</p>
+      <h3>23.2 By NayNay</h3>
+      <p>We may suspend or terminate your access to all or part of the Service, or remove content, if: (a) you materially breach these Terms or Additional Terms; (b) we are required to by law or by Stripe, an app store, or a card network; (c) your use creates a risk of harm or legal liability for NayNay, other users, horses, or third parties (including suspected fraud or welfare concerns); or (d) we discontinue the Service or a feature (Section 24.1).</p>
+      <h3>23.3 Notice</h3>
+      <p>Where reasonably practical and lawful, we will give you notice and an opportunity to cure before suspension or termination, except where immediate action is reasonably necessary to prevent harm, comply with law, or protect the Service. If we terminate a paid subscription for convenience (not for your breach), we will refund prepaid fees for the unused period.</p>
+      <h3>23.4 Appeals</h3>
+      <p>If you believe we suspended or terminated your account in error, contact <a href="mailto:legal@naynay.app">legal@naynay.app</a>. We will review your appeal in good faith.</p>
+      <h3>23.5 Effect of termination; data export window</h3>
+      <p>Upon termination or closure of your account:</p>
+      <p>(a) your right to use the Service ends, except as stated here;</p>
+      <p>(b) <strong>for 30 days after closure</strong> (or, if we terminated for your breach involving fraud, illegality, or harm, any shorter period we reasonably determine, unless prohibited by law), you may request an export of your User Content, where available, in the formats then available;</p>
+      <p>(c) after the export window, we may delete your User Content in accordance with our <a href="privacy.html">Privacy Policy</a>, except (i) Contributed Records and shared content that remain available to other users under Sections 7 and 14.4, (ii) transaction and tax records we must keep, and (iii) content we must retain for legal reasons;</p>
+      <p>(d) if a terminated user is the Owner of record of a Horse Profile with active Connections, we may, after notice, permit a co-owner or the Barn where the horse is boarded to request transfer of the Horse Profile under Section 7.5, or archive it; and</p>
+      <p>(e) all outstanding fees become due.</p>
+      <h3>23.6 Survival</h3>
+      <p>Sections 2, 5, 7.3, 7.6, 8, 9.4, 10.7 through 10.10 (for amounts owed), 13.2 through 13.4, 14.4 through 14.7, 15, 19, 20.4, 23.5, 23.6, and 25 through 33, and any other provisions that by their nature should survive, survive termination.</p>
+
+      <h2 id="section-24">24. Changes to the Service and to these Terms</h2>
+      <h3>24.1 Changes to the Service</h3>
+      <p>We continually improve the Service and may add, change, or remove features. If we discontinue a material paid feature or the Service as a whole, we will give at least 30 days' notice where practical and, for paid subscriptions, a prorated refund of prepaid fees for the unused period if the change materially reduces the value of your plan.</p>
+      <h3>24.2 Changes to these Terms</h3>
+      <p>We may update these Terms from time to time. If we make <strong>material</strong> changes, we will notify you in advance of the date they take effect, by email to the address on your account or by notice in the Service, and we will update the effective date at the top of these Terms. Non-material changes (for example, clarifications, or changes required by law that must take effect sooner) may take effect when posted. We may ask you to affirmatively accept updated Terms (for example, by clicking "I agree") to continue using the Service.</p>
+      <h3>24.3 Your choice</h3>
+      <p>If you do not agree to an update, you may close your account before it takes effect, and if you have a prepaid subscription, we will refund the prepaid fees for the unused portion of your current period. If you continue to use the Service after the effective date, the updated Terms apply to you going forward.</p>
+      <h3>24.4 No retroactive changes</h3>
+      <p>Updated Terms do not apply retroactively and do not apply to disputes that arose (or of which either party had notice) before the update took effect, which will be governed by the version in effect when the dispute arose. Changes to Section 28 are subject to Section 28.11.</p>
+
+      <h2 id="section-25">25. Disclaimers</h2>
+      <p><strong>25.1</strong> TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SERVICE (INCLUDING AI FEATURES, BETA FEATURES, AND DEVELOPER TOOLS) IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND ANY WARRANTIES ARISING FROM COURSE OF DEALING OR USAGE OF TRADE.</p>
+      <p><strong>25.2</strong> WITHOUT LIMITING THE FOREGOING, NAYNAY DOES NOT WARRANT THAT: (A) THE SERVICE WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE; (B) ANY RECORD, CONTENT, OR AI OUTPUT IS ACCURATE, COMPLETE, OR RELIABLE; (C) ANY REMINDER, NOTIFICATION, OR MESSAGE WILL BE DELIVERED OR RECEIVED; (D) ANY USER IS WHO THEY CLAIM TO BE OR IS LICENSED, QUALIFIED, OR INSURED; (E) ANY PROVIDER SERVICES WILL BE PERFORMED OR WILL BE OF ANY PARTICULAR QUALITY; (F) ANY HORSE IS AS DESCRIBED IN ANY RECORD; OR (G) ANY EVENT ORGANIZER, REGISTRY, INSURER, OR AUTHORITY WILL ACCEPT RECORDS FROM THE SERVICE.</p>
+      <p><strong>25.3</strong> NAYNAY IS NOT RESPONSIBLE FOR THE CONDUCT, ONLINE OR OFFLINE, OF ANY USER OR THIRD PARTY, OR FOR THE CARE, HEALTH, INJURY, OR DEATH OF ANY ANIMAL, EXCEPT TO THE EXTENT CAUSED BY NAYNAY'S OWN BREACH OF THESE TERMS, GROSS NEGLIGENCE, OR WILLFUL MISCONDUCT.</p>
+      <p><strong>25.4</strong> SOME JURISDICTIONS DO NOT ALLOW THE DISCLAIMER OF IMPLIED WARRANTIES, SO SOME OF THE ABOVE MAY NOT APPLY TO YOU. IN THAT CASE, ANY IMPLIED WARRANTY IS LIMITED TO THE SHORTEST PERIOD PERMITTED BY LAW. THIS SECTION DOES NOT LIMIT ANY NON-WAIVABLE RIGHTS YOU HAVE UNDER CONSUMER PROTECTION LAW.</p>
+
+      <h2 id="section-26">26. Limitation of liability</h2>
+      <h3>26.1 Excluded damages</h3>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, NEITHER NAYNAY NOR ITS AFFILIATES, OFFICERS, DIRECTORS, EMPLOYEES, AGENTS, LICENSORS, OR SUPPLIERS WILL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, BUSINESS, GOODWILL, OR DATA, OR THE VALUE OF ANY ANIMAL, ARISING OUT OF OR RELATING TO THESE TERMS OR THE SERVICE, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+      <h3>26.2 Cap</h3>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, NAYNAY'S TOTAL LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THESE TERMS OR THE SERVICE WILL NOT EXCEED THE GREATER OF (A) THE AMOUNTS YOU PAID TO NAYNAY (EXCLUDING AMOUNTS PAID TO PROVIDERS THROUGH NAYNAY PAYMENTS) IN THE 12 MONTHS BEFORE THE EVENT GIVING RISE TO THE CLAIM, OR (B) ONE HUNDRED U.S. DOLLARS ($100).</p>
+      <h3>26.3 Provider funds</h3>
+      <p>The cap in Section 26.2 does not reduce NayNay's obligation (if any) to remit to a Provider funds collected on the Provider's behalf and not subject to refund, chargeback, reserve, or set-off under Section 10.</p>
+      <h3>26.4 Exceptions</h3>
+      <p>NOTHING IN THESE TERMS EXCLUDES OR LIMITS LIABILITY FOR: (A) DEATH OR PERSONAL INJURY CAUSED BY A PARTY'S NEGLIGENCE; (B) FRAUD OR FRAUDULENT MISREPRESENTATION; (C) GROSS NEGLIGENCE OR WILLFUL MISCONDUCT; OR (D) ANY OTHER LIABILITY THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW. IF YOU ARE A RESIDENT OF NEW JERSEY OR ANOTHER JURISDICTION THAT DOES NOT ALLOW CERTAIN LIMITATIONS, THOSE LIMITATIONS APPLY TO YOU ONLY TO THE EXTENT PERMITTED IN THAT JURISDICTION.</p>
+      <h3>26.5 Basis of the bargain</h3>
+      <p>These limitations reflect a reasonable allocation of risk and are an essential basis of the bargain between you and NayNay; the Service, including free plans, would not be offered without them.</p>
+
+      <h2 id="section-27">27. Indemnification</h2>
+      <h3>27.1 By you</h3>
+      <p>To the extent permitted by law, you will defend, indemnify, and hold harmless NayNay and its affiliates, officers, directors, employees, and agents from and against third-party claims, and related losses, damages, liabilities, fines, and costs (including reasonable attorneys' fees), to the extent arising out of: (a) your User Content; (b) your breach of these Terms or Additional Terms or violation of law; (c) your violation of any third party's rights; (d) for Providers, the Provider Services you offer or perform (including professional malpractice, injury to persons or animals, and Provider Policies) and your taxes; and (e) for Business Users, your acts and omissions and those of your Staff and Org members. <strong>This indemnity does not apply to the extent a claim results from NayNay's own breach of these Terms, negligence, or willful misconduct.</strong></p>
+      <h3>27.2 Procedure</h3>
+      <p>NayNay will promptly notify you of the claim (delay relieves your obligations only to the extent of prejudice), give you control of the defense and settlement (but no settlement that imposes obligations on or admits fault of NayNay without its consent, which will not be unreasonably withheld), and provide reasonable cooperation at your expense. NayNay may participate with counsel of its choice at its own expense.</p>
+
+      <h2 id="section-28">28. Dispute resolution, binding arbitration, and class action waiver</h2>
+      <p><strong>PLEASE READ THIS SECTION CAREFULLY. IT AFFECTS YOUR LEGAL RIGHTS, INCLUDING YOUR RIGHT TO FILE A LAWSUIT IN COURT AND TO HAVE A JURY HEAR YOUR CLAIMS.</strong></p>
+      <h3>28.1 Scope</h3>
+      <p>This Section 28 (the "<strong>Arbitration Agreement</strong>") applies to any dispute, claim, or controversy between you and NayNay (including our affiliates, officers, directors, employees, and agents) arising out of or relating to these Terms, the Service, NayNay Payments, any communications or advertising, or the relationship between you and NayNay, whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory, and whether arising before or after you accepted these Terms (each, a "<strong>Dispute</strong>"). It does not apply to disputes solely between users (for example, between an Owner and a Provider) to which NayNay is not a party.</p>
+      <h3>28.2 Informal resolution first</h3>
+      <p>Before starting arbitration or a small-claims action, you and NayNay agree to try to resolve the Dispute informally. The party raising the Dispute must send a written notice ("<strong>Notice of Dispute</strong>") that includes the sender's name, the email address associated with the account (if any), a description of the Dispute, and the specific relief sought. You must send your notice by email to <a href="mailto:legal@naynay.app">legal@naynay.app</a>; we will send ours to the email address on your account. <strong>The Notice of Dispute must be personally signed by you (or by NayNay's authorized representative), even if you are represented by counsel; an electronic signature is sufficient.</strong> For 60 days after the notice is received, the parties will try in good faith to resolve the Dispute, and, if either party requests, will hold an individual settlement conference by telephone or video in which you (and an authorized NayNay representative) personally participate (your counsel may also participate). Statutes of limitations and filing-fee deadlines are tolled while the parties engage in this process. A court may enforce this Section 28.2, and an arbitration provider may refuse to accept or may stay filings that do not comply with it.</p>
+      <h3>28.3 Agreement to arbitrate</h3>
+      <p>If the Dispute is not resolved under Section 28.2, <strong>you and NayNay agree to resolve the Dispute by final and binding arbitration on an individual basis</strong>, except as provided in Section 28.4. The Federal Arbitration Act (9 U.S.C. &sect; 1 et seq.) governs the interpretation and enforcement of this Arbitration Agreement. The arbitrator, and not any court, has exclusive authority to resolve disputes about the interpretation, applicability, enforceability, or formation of this Arbitration Agreement, except that a court has exclusive authority to decide (a) whether Section 28.4 applies, (b) disputes about Sections 28.7 (Class and Representative Action Waiver) and 28.8 (Mass Arbitration), including their enforceability, and (c) whether a party has satisfied Section 28.2.</p>
+      <h3>28.4 Exceptions</h3>
+      <p>Either party may instead:</p>
+      <p>(a) bring an individual action in a small-claims court with jurisdiction, for so long as it remains in that court on an individual basis;</p>
+      <p>(b) bring an action in court for injunctive or other equitable relief to stop the infringement, misappropriation, or misuse of that party's intellectual property rights or the unauthorized access to or use of the Service (for example, hacking or scraping); and</p>
+      <p>(c) to the extent a claim seeks <strong>public injunctive relief</strong> (relief whose primary purpose and effect is to prohibit unlawful acts that threaten future injury to the general public) and that relief cannot be waived or arbitrated under applicable law, that request will be severed and decided by a court after the arbitration of all individual claims and remedies is complete, and the court proceeding will be stayed until then.</p>
+      <h3>28.5 Arbitration rules and provider</h3>
+      <p>The arbitration will be administered by the <strong>American Arbitration Association ("AAA")</strong>:</p>
+      <ul>
+        <li>if you are using the Service for personal, family, or household purposes, under the <strong>AAA Consumer Arbitration Rules</strong>;</li>
+        <li>if you are a Business User, under the <strong>AAA Commercial Arbitration Rules</strong>; and</li>
+        <li>in either case, where applicable, under the <strong>AAA Mass Arbitration Supplementary Rules</strong>,</li>
+      </ul>
+      <p>each as in effect when the arbitration is filed and as modified by this Arbitration Agreement (available at <a href="https://www.adr.org" rel="noopener">adr.org</a>). If the AAA is unavailable or unwilling to administer the arbitration consistent with this Arbitration Agreement, the arbitration will be administered by <strong>JAMS</strong> under its Streamlined Arbitration Rules &amp; Procedures (for claims under $250,000) or Comprehensive Arbitration Rules &amp; Procedures, and the JAMS Consumer Minimum Standards where applicable. If neither is available, a court will appoint an arbitrator under 9 U.S.C. &sect; 5.</p>
+      <h3>28.6 Arbitration procedure</h3>
+      <p>(a) <em>Arbitrator.</em> A single neutral arbitrator who is a retired judge or an attorney licensed to practice law with at least 10 years of experience, selected under the applicable rules.</p>
+      <p>(b) <em>Location and hearing.</em> Unless you and NayNay agree otherwise, any in-person hearing will take place in the county (or parish) of your billing address or residence, or, for Business Users, in Wilmington, Delaware. For claims of $25,000 or less, the arbitration will be conducted solely on written submissions unless a party requests a hearing or the arbitrator decides one is needed; either party may request that any hearing be conducted by video.</p>
+      <p>(c) <em>Fees.</em> Payment of filing, administrative, and arbitrator fees will be governed by the applicable AAA rules. For consumers, <strong>NayNay will pay the fees that the AAA Consumer Arbitration Rules assign to businesses.</strong> Each party bears its own attorneys' fees and costs, unless the arbitrator awards them under applicable law.</p>
+      <p>(d) <em>Relief.</em> The arbitrator may award any individual relief that a court could award, including damages, declaratory relief, and injunctive relief, <strong>but only in favor of the individual party seeking relief and only to the extent necessary to provide relief warranted by that party's individual claim.</strong> The arbitrator will issue a reasoned written decision. Judgment on the award may be entered in any court with jurisdiction.</p>
+      <p>(e) <em>Effect of award.</em> An award and any judgment confirming it apply only to the specific case and cannot be used in any other case except to enforce the award itself.</p>
+      <h3>28.7 Class and representative action waiver</h3>
+      <p><strong>YOU AND NAYNAY AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN AN INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS, COLLECTIVE, CONSOLIDATED, PRIVATE ATTORNEY GENERAL, OR REPRESENTATIVE PROCEEDING.</strong> Unless both you and NayNay agree otherwise, the arbitrator may not consolidate more than one person's claims (except as provided in Section 28.8) and may not preside over any form of class or representative proceeding.</p>
+      <p><em>Severability of the waiver.</em> If a court decides, after all appeals are exhausted, that the limitations in this Section 28.7 are unenforceable as to a particular claim or request for relief, then that claim or request for relief (and only that claim or request) will be severed from the arbitration and decided by a court under Section 29 after the arbitration of all other claims is complete, and the court proceeding will be stayed until then. <strong>In no case will a class or representative arbitration take place.</strong> If this specific paragraph is found unenforceable, then the entirety of this Arbitration Agreement (except Section 28.13) will be null and void.</p>
+      <h3>28.8 Mass arbitration</h3>
+      <p>If 25 or more demands for arbitration that are substantially similar are filed against NayNay or by NayNay by or with the assistance of the same or coordinated counsel or organizations ("<strong>Mass Filing</strong>"), then, in addition to the AAA Mass Arbitration Supplementary Rules:</p>
+      <p>(a) the parties' counsel will meet and confer in good faith to discuss ways to resolve the claims efficiently, including the use of bellwether proceedings, and statutes of limitations will be tolled for all claims in the Mass Filing from the date the first demand is filed;</p>
+      <p>(b) the demands may be administered in batches of up to 100 demands each (or another size the parties agree to or the AAA sets), with one batch filed, processed, and assigned to a single arbitrator at a time, and with fees assessed per batch as permitted under the AAA's fee schedule for mass arbitrations;</p>
+      <p>(c) each batch will proceed only after the prior batch is resolved, unless the parties agree otherwise, and the arbitrator for each batch may apply the rulings from prior batches as persuasive (not binding) guidance; and</p>
+      <p>(d) a court will have authority to enforce this Section 28.8 and, if necessary, to enjoin a Mass Filing or the assessment of fees that do not comply with it.</p>
+      <p>Nothing in this Section 28.8 limits either party's right to an individualized decision on the merits of its claim.</p>
+      <h3>28.9 Time limit</h3>
+      <p>To the extent permitted by law, any Dispute must be brought (by Notice of Dispute under Section 28.2) <strong>within one (1) year</strong> after the claim arose; otherwise it is permanently barred. This Section 28.9 does not apply where a law prohibits shortening the limitations period, and does not apply to claims for unpaid fees owed by a user.</p>
+      <h3>28.10 30-day right to opt out</h3>
+      <p><strong>You can decline this Arbitration Agreement by sending us an opt-out notice within 30 days after you first accept these Terms</strong> (or, if you were an existing user before December 11, 2026, within 30 days after you first accept this version of the Terms). Email <a href="mailto:legal@naynay.app">legal@naynay.app</a> with the subject line "Arbitration Opt-Out," and include your name, the email address associated with your account, and a clear statement that you opt out of the Arbitration Agreement. Opting out will not affect any other part of these Terms or your use of the Service. If you opt out, Section 29 governs where Disputes are heard.</p>
+      <h3>28.11 Changes to this Arbitration Agreement</h3>
+      <p>Notwithstanding Section 24, if NayNay makes any material change to this Section 28 (other than a change to a notice address or contact information), you may reject that change by sending us written notice to <a href="mailto:legal@naynay.app">legal@naynay.app</a> within 30 days of the change's effective date, in which case your account will continue to be governed by the most recent version of this Section 28 that you accepted. Any change to this Section 28 will not apply to any Dispute for which a Notice of Dispute was sent before the change took effect.</p>
+      <h3>28.12 Jury trial waiver</h3>
+      <p>IF FOR ANY REASON A DISPUTE PROCEEDS IN COURT RATHER THAN IN ARBITRATION (INCLUDING BECAUSE YOU OPTED OUT OR A CLAIM IS EXEMPT FROM ARBITRATION), <strong>YOU AND NAYNAY EACH WAIVE ANY RIGHT TO A JURY TRIAL</strong>, TO THE EXTENT PERMITTED BY LAW.</p>
+      <h3>28.13 Severability; survival</h3>
+      <p>Except as provided in Section 28.7, if any part of this Arbitration Agreement is found to be invalid or unenforceable, that part will be severed and the rest will remain in effect. This Arbitration Agreement survives termination of these Terms and of your account.</p>
+
+      <h2 id="section-29">29. Governing law and venue</h2>
+      <h3>29.1 Governing law</h3>
+      <p>These Terms and any Dispute are governed by the Federal Arbitration Act (for Section 28) and otherwise by the laws of the State of Delaware, without regard to its conflict-of-laws rules. If you are a consumer, this choice of law does not deprive you of the protection of any mandatory consumer-protection law of the state where you reside.</p>
+      <h3>29.2 Venue</h3>
+      <p>For any Dispute that is not subject to arbitration (or if you opt out), you and NayNay consent to the exclusive jurisdiction of the state and federal courts located in New Castle County, Delaware, except that <strong>if you are a consumer, you may instead bring the Dispute in the state or federal court for the county in which you reside</strong>, and NayNay may bring a claim against a consumer only in that county. This Section does not limit either party's right to seek emergency injunctive relief in any court with jurisdiction for the matters in Section 28.4(b).</p>
+
+      <h2 id="section-30">30. Export controls and sanctions</h2>
+      <p>The Service is subject to U.S. export control and economic sanctions laws, including the Export Administration Regulations and regulations administered by the U.S. Treasury Department's Office of Foreign Assets Control (OFAC). You represent that you are not (a) located in, organized under the laws of, or ordinarily resident in any country or region subject to comprehensive U.S. sanctions, or (b) identified on, or owned or controlled by anyone on, any U.S. government restricted-party list (including OFAC's Specially Designated Nationals List and the Commerce Department's Entity List). You will not export, re-export, or transfer access to the Service in violation of these laws.</p>
+
+      <h2 id="section-31">31. U.S. government users</h2>
+      <p>The Service and its documentation are "commercial products" and "commercial computer software" and "commercial computer software documentation" as defined in 48 C.F.R. &sect; 2.101, and are provided to U.S. government users only as commercial items and with only those rights granted to all other users under these Terms, consistent with 48 C.F.R. &sect; 12.212 and 48 C.F.R. &sect;&sect; 227.7202-1 through 227.7202-4, as applicable. If a government agency needs rights not granted here, it must negotiate with NayNay in writing.</p>
+
+      <h2 id="section-32">32. General terms</h2>
+      <h3>32.1 Entire agreement</h3>
+      <p>These Terms (including Additional Terms and any documents expressly incorporated by reference) are the entire agreement between you and NayNay about the Service and supersede all prior or contemporaneous agreements, proposals, and representations on that subject, including prior versions of these Terms except as provided in Section 24.4. A signed order form or enterprise agreement controls over these Terms to the extent of any conflict.</p>
+      <h3>32.2 Assignment</h3>
+      <p>You may not assign or transfer these Terms or your account without our prior written consent, except that an Organization may assign these Terms to a successor in a merger, acquisition, or sale of substantially all of its assets on notice to us. NayNay may assign these Terms without consent in connection with a merger, acquisition, corporate reorganization, or sale of all or substantially all of its assets or the relevant business, on notice to you. Any prohibited assignment is void. These Terms bind and benefit the parties' permitted successors and assigns.</p>
+      <h3>32.3 Force majeure</h3>
+      <p>Neither party is liable for delay or failure to perform (other than payment obligations) caused by events beyond its reasonable control, including natural disasters, severe weather, fire, flood, epidemic, animal disease outbreaks or quarantines, war, terrorism, civil unrest, labor disputes (other than involving that party's own workforce), government action, failures of the internet, utilities, hosting providers, or payment networks, or cyberattacks not caused by that party's failure to maintain reasonable security.</p>
+      <h3>32.4 Notices</h3>
+      <p>We may give you notices by email to the address associated with your account, by in-app notice, or by posting in the Service; email notices are effective when sent and other notices when posted. You must send legal notices to NayNay by email to <a href="mailto:legal@naynay.app">legal@naynay.app</a>; these are effective upon receipt.</p>
+      <h3>32.5 Severability</h3>
+      <p>Except as provided in Section 28.7, if any provision of these Terms is held invalid or unenforceable, it will be enforced to the maximum extent permissible (or modified to the minimum extent necessary to make it enforceable), and the remaining provisions remain in full force.</p>
+      <h3>32.6 No waiver</h3>
+      <p>Our failure to enforce any provision is not a waiver of our right to do so later. Any waiver must be in writing and signed by an authorized representative of NayNay.</p>
+      <h3>32.7 Relationship</h3>
+      <p>You and NayNay are independent contractors (see also Section 5.3).</p>
+      <h3>32.8 No third-party beneficiaries</h3>
+      <p>Except as stated in Section 22.3 (Apple) and for the indemnified parties in Section 27, there are no third-party beneficiaries of these Terms.</p>
+      <h3>32.9 Interpretation and headings</h3>
+      <p>Headings and the summaries in the Important Notice are for convenience only and do not affect interpretation. "Including" and similar words mean "including without limitation." "Or" is not exclusive. References to Sections are to sections of these Terms. These Terms will not be construed against the drafter. If we provide a translation, the English version controls to the extent permitted by law.</p>
+      <h3>32.10 Survival</h3>
+      <p>Provisions that by their nature should survive termination survive, as described in Section 23.6.</p>
+      <h3>32.11 Equitable relief</h3>
+      <p>Subject to Section 28, a breach of Sections 15, 16, 18, or 19 may cause irreparable harm for which damages are an inadequate remedy, and the non-breaching party may seek injunctive relief, in addition to other remedies, without posting a bond where permitted by law.</p>
+      <h3>32.12 California consumers</h3>
+      <p>Under California Civil Code &sect; 1789.3, California users are entitled to the following notice: the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs may be contacted in writing at 1625 North Market Blvd., Suite N 112, Sacramento, California 95834, or by telephone at (800) 952-5210.</p>
+
+      <h2 id="section-33">33. Contact us</h2>
+      <p>You can reach NayNay by email:</p>
+      <div class="table-scroll" role="region" aria-label="NayNay contact addresses" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Topic</th><th scope="col">Email</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Legal notices, arbitration opt-outs, and these Terms</td><td><a href="mailto:legal@naynay.app">legal@naynay.app</a></td></tr>
+            <tr><td>Privacy</td><td><a href="mailto:privacy@naynay.app">privacy@naynay.app</a></td></tr>
+            <tr><td>Support, billing, and cancellation</td><td><a href="mailto:support@naynay.app">support@naynay.app</a></td></tr>
+            <tr><td>Security reports</td><td><a href="mailto:security@naynay.app">security@naynay.app</a></td></tr>
+            <tr><td>Copyright (DMCA designated agent)</td><td><a href="mailto:copyright@naynay.app">copyright@naynay.app</a></td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 </main>
@@ -154,7 +720,7 @@
       <span>Built with and alongside the equine community. Your horse's data is encrypted and handled with the same care we'd want for our own. &copy; 2026 NayNay. All rights reserved.</span>
       <span class="footer-legal">
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms and Conditions</a>
+        <a href="terms.html">Terms of Service</a>
       </span>
     </div>
   </div>
