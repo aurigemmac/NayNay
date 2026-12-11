@@ -86,8 +86,8 @@
         </div>
         <div class="dev-step">
           <div class="dev-step-num">03</div>
-          <h3>Everyone works from one record</h3>
-          <p>Schedule, document, and upload in one place. Everyone connected to the horse sees the same up-to-date record.</p>
+          <h3>Log care and schedule visits</h3>
+          <p>Record a feeding change or a ride, book the farrier, or upload a vet report. Everyone you've connected sees it on the horse's record right away.</p>
         </div>
       </div>
     </div>
@@ -433,9 +433,8 @@
       </div>
 
       <div class="pricing-toggle" role="group" aria-label="Pricing for">
-        <button class="toggle-opt active" data-audience="owners">Owners</button>
-        <button class="toggle-opt" data-audience="barns">Barns</button>
-        <button class="toggle-opt" data-audience="pros">Pros</button>
+        <button class="toggle-opt active" type="button" data-audience="owners">Owners</button>
+        <button class="toggle-opt" type="button" data-audience="business">Barns &amp; Pros</button>
       </div>
 
       <div class="pricing-panel" data-audience-panel="owners">
@@ -463,42 +462,64 @@
         <p class="pricing-addon">More than 25 horses? <a href="contact.html?topic=other&amp;message=I%27m%20interested%20in%20custom%20pricing%20for%20more%20than%2025%20horses." style="color:var(--teal);font-weight:600;">Contact us</a> for custom pricing.</p>
       </div>
 
-      <div class="pricing-panel" data-audience-panel="barns" hidden>
+      <div class="pricing-panel" data-audience-panel="business" hidden>
         <div class="pricing-grid">
           <div class="price-card">
-            <h3>Free</h3>
-            <div class="price-amount">$0</div>
-            <div class="price-period">forever</div>
-            <p>The same starting point as an Owner account — 1 horse, no card required.</p>
+            <h3>1 Horse</h3>
+            <dl class="price-split">
+              <div class="price-line">
+                <dt>Barns</dt>
+                <dd><span class="price-amount">$0</span><span class="price-period">/mo</span>
+                <span class="price-annual">Free forever. No card required.</span></dd>
+              </div>
+              <div class="price-line">
+                <dt>Pros</dt>
+                <dd><span class="price-amount">$0</span><span class="price-period">/mo</span></dd>
+              </div>
+            </dl>
+            <p>Start with one horse and your whole team. Staff, scheduling, documentation, and payments are all included.</p>
+            <p class="price-fee">Integrated payments: 2% NayNay fee*</p>
           </div>
           <div class="price-card">
             <h3>Up to 5 Horses</h3>
-            <div class="price-amount">$100</div><div class="price-period">/mo</div>
-            <div class="price-annual">or $1,000/yr (2 months free)</div>
+            <dl class="price-split">
+              <div class="price-line">
+                <dt>Barns</dt>
+                <dd><span class="price-amount">$100</span><span class="price-period">/mo</span>
+                <span class="price-annual">or $1,000/yr (2 months free)</span></dd>
+              </div>
+              <div class="price-line">
+                <dt>Pros</dt>
+                <dd><span class="price-amount">$0</span><span class="price-period">/mo</span></dd>
+              </div>
+            </dl>
             <p>Photos upload at standard quality on this plan.</p>
+            <p class="price-fee">Integrated payments: 2% NayNay fee*</p>
           </div>
           <div class="price-card price-featured">
             <span class="price-badge">Includes Media Upgrade</span>
             <h3>5+ Horses</h3>
-            <div class="price-amount">$200</div><div class="price-period">/mo</div>
-            <div class="price-annual">or $2,000/yr (2 months free)</div>
-            <p>One flat price for your whole barn. Full photo quality, plus video, included on your plan — plus up to 25 of your own personal horses.</p>
+            <dl class="price-split">
+              <div class="price-line">
+                <dt>Barns</dt>
+                <dd><span class="price-amount">$200</span><span class="price-period">/mo</span>
+                <span class="price-annual">or $2,000/yr (2 months free)</span></dd>
+              </div>
+              <div class="price-line">
+                <dt>Pros</dt>
+                <dd><span class="price-amount">$0</span><span class="price-period">/mo</span></dd>
+              </div>
+            </dl>
+            <p>One flat price for any number of horses. Full photo quality and video included, plus up to 25 of your own personal horses.</p>
+            <p class="price-fee">Integrated payments: 2% NayNay fee*</p>
           </div>
         </div>
-        <p class="pricing-addon">Barn tasks, staff, boarding, and payments are included on every plan.*</p>
-      </div>
-
-      <div class="pricing-panel" data-audience-panel="pros" hidden>
-        <div class="callout-box" style="max-width:640px;margin:0 auto;text-align:center;">
-          <span class="eyebrow">Vets, farriers, trainers &amp; other professionals</span>
-          <h3 style="margin-bottom:10px;">Free to use.*</h3>
-          <p>There's no priced Pro tier, and none is planned. Every horse in your client network is free and never counts toward a limit — for you or for them. If you personally own more than one horse, those horses are billed on the Owner plan above, not as a Pro product.</p>
-        </div>
+        <p class="pricing-addon">Pros are free on every tier, and horses in your client network never count toward a limit, for you or for them.</p>
+        <p class="pricing-note">* Barns and pros pay a 2% NayNay fee only on payments processed through NayNay's integrated payments. If you don't take payments through NayNay, there's no fee.</p>
       </div>
 
       <p class="pricing-note">Staff are free — included with whichever barn they work at, at no extra charge.</p>
       <p class="pricing-close">No credit card required to get started.</p>
-      <p class="pricing-note">* A 2% fee applies only to payments you take through NayNay. If you don't take payments through NayNay, there's no fee.</p>
     </div>
   </section>
 
