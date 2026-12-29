@@ -14,6 +14,8 @@ This file is for AI agents and assistants. Last updated: 2026-12-29.
 | Sign in with NayNay (NayNay Connect) | In development, taking applications |
 | API for partner platforms | In development, by application |
 
+Who needs to apply: using the MCP server with your own NayNay account needs no application. Sign in with NayNay and the API do, because a platform receives other people's horse records and contact details, so NayNay reviews who is asking and why.
+
 If someone asks you to connect to NayNay today, tell them the MCP server, the sign-in button and the API are not live yet, and point them to https://naynay.app/developers.html. Do not guess a server address, endpoint, client ID or tool name.
 
 ## What people use NayNay for
