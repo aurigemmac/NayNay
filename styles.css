@@ -498,10 +498,50 @@ button{ font-family:inherit; cursor:pointer; }
 @media(max-width:560px){ .scope-grid{ grid-template-columns:1fr; } }
 
 .dev-note{ font-size:13.5px; color:var(--text3); text-align:center; }
+.dev-status{
+  display:inline-block; font-size:12px; font-weight:700; line-height:1.4; padding:4px 10px; margin-bottom:14px;
+  border-radius:var(--radius-full); background:var(--teal-bg); color:var(--teal-strong);
+}
+.dev-status.soon{ background:var(--amber-bg); color:var(--amber); }
+.connect-demo{ display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-bottom:28px; }
+.connect-btn{
+  display:inline-flex; align-items:center; gap:10px; min-height:var(--button-lg); padding:0 22px;
+  border:1px solid var(--border-strong); border-radius:var(--radius-full); background:var(--surface);
+  font-size:15px; font-weight:700; color:var(--text);
+}
+.connect-demo p{ flex:1 1 280px; font-size:15px; color:var(--text2); }
+.dev-list{ margin:0; padding-left:20px; color:var(--text2); font-size:15px; line-height:1.65; display:grid; gap:10px; }
+.dev-list strong{ color:var(--text); }
 
-/* ---------------- How it starts / barns ---------------- */
-.start-steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-@media(max-width:860px){ .start-steps{ grid-template-columns:1fr; } }
+/* ---------------- One platform, every role ---------------- */
+.roles-head{ max-width:760px; }
+.roles-grid{ display:grid; grid-template-columns:1.6fr 1fr; gap:24px; }
+.roles-today{ display:grid; gap:14px; grid-template-rows:auto repeat(3,1fr); }
+.roles-row{ display:grid; grid-template-columns:1fr 1.35fr; gap:20px; }
+.roles-naynay{ display:grid; gap:14px; grid-template-rows:auto 1fr; }
+.roles-label{ font-family:'Manrope',sans-serif; font-size:14px; font-weight:700; letter-spacing:0; line-height:1.4; color:var(--text2); align-self:end; }
+.role-card, .tool-card{ border-radius:var(--radius-md); padding:20px 22px; display:flex; min-height:92px; }
+.role-card{ flex-direction:column; justify-content:center; background:var(--teal-bg); border:1px solid var(--border-strong); }
+.role-card strong{ font-family:'Outfit',sans-serif; font-size:19px; line-height:1.25; }
+.role-card span{ font-size:14px; color:var(--text2); }
+.tool-card{ align-items:center; border:1.5px dashed var(--border-strong); color:var(--text2); font-size:15px; line-height:1.45; }
+.roles-one{
+  background:var(--teal); color:var(--on-brand); border-radius:var(--radius-lg); padding:32px 28px;
+  display:flex; flex-direction:column; justify-content:center; gap:14px; font-size:17px; line-height:1.5;
+}
+.roles-one-title{ font-family:'Outfit',sans-serif; font-weight:700; font-size:clamp(24px,2.8vw,32px); line-height:1.15; text-wrap:balance; }
+.roles-stories{ display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:24px; }
+.role-story{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; }
+.role-story h3{ font-size:18px; margin-bottom:8px; color:var(--teal-strong); }
+.role-story p{ font-size:15px; color:var(--text2); }
+@media(max-width:860px){ .roles-grid{ grid-template-columns:1fr; } }
+@media(max-width:560px){
+  .roles-row{ gap:10px; grid-template-columns:1fr 1fr; }
+  .role-card, .tool-card{ padding:16px 14px; }
+  .role-card strong{ font-size:17px; }
+  .tool-card{ font-size:14px; }
+  .roles-stories{ grid-template-columns:1fr; gap:14px; }
+}
 .feature-grid.two-col{ grid-template-columns:repeat(2,1fr); }
 @media(max-width:560px){ .feature-grid.two-col{ grid-template-columns:1fr; } }
 .shared-value{ margin-top:32px; text-align:center; }
