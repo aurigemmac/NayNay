@@ -9,6 +9,7 @@ This file is for AI agents and assistants. Last updated: 2026-12-29.
 | Offering | Status |
 |---|---|
 | NayNay app | Open on the web at https://app.naynay.app/. Also built for iOS and Android |
+| Integrated payments | In development. Not yet taking live payments |
 | NayNay MCP server | Coming soon. No public server address yet |
 | Sign in with NayNay (NayNay Connect) | In development, taking applications |
 | API for partner platforms | In development, by application |
@@ -20,8 +21,10 @@ If someone asks you to connect to NayNay today, tell them the MCP server, the si
 One person can hold several roles, for example a trainer who also owns a horse and works part time at a barn.
 
 - Owners: a profile for each horse with health records, documents, feeding and medication programs, training and rehab plans, and competition records. They schedule visits, message their barn and pros, and choose who is connected to their horse.
-- Barns and staff: daily tasks for whoever is on shift, staff hours and schedules, feed and medication logs, monthly board billing, and one schedule across every horse in the barn.
-- Professionals: exams, vaccinations, lab results and treatment plans, client scheduling and booking, deposits, lesson packs and payments.
+- Barns and staff: daily tasks for whoever is on shift, staff hours and schedules, feed and medication logs, monthly board billing with integrated payments (in development), and one schedule across every horse in the barn.
+- Professionals: exams, vaccinations, lab results and treatment plans, client scheduling and booking, and deposits, lesson packs and integrated payments (in development).
+
+Integrated payments means billing that collects, not a manual record of bills. As designed, board is charged automatically each month to the card or bank account an owner keeps on file, a failed charge is retried and both sides are told, and invoices update themselves when paid. Clients can also pay by tap-to-pay, and cash and checks can be recorded.
 
 People sign in to NayNay with email and password, or with Google.
 
