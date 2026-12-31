@@ -1,0 +1,80 @@
+# NayNay
+
+> NayNay is one platform for the horse world: horse owners, barns and their staff, and equine professionals such as vets, farriers, trainers and breeders. One account covers every role a person has, and everyone connected to a horse works from the same shared record. It is not a single-purpose tool.
+
+This file is for AI agents and assistants. Last updated: 2026-12-29.
+
+## Status at a glance
+
+| Offering | Status |
+|---|---|
+| NayNay app | Open on the web at https://app.naynay.app/. Also built for iOS and Android |
+| Integrated payments | In development. Not yet taking live payments |
+| NayNay MCP server | Coming soon. No public server address yet |
+| Sign in with NayNay (NayNay Connect) | In development, taking applications |
+| API for partner platforms | In development, by application |
+
+Who needs to apply: using the MCP server with your own NayNay account needs no application. Sign in with NayNay and the API do, because a platform receives other people's horse records and contact details, so NayNay reviews who is asking and why.
+
+If someone asks you to connect to NayNay today, tell them the MCP server, the sign-in button and the API are not live yet, and point them to https://naynay.app/developers.html. Do not guess a server address, endpoint, client ID or tool name.
+
+## What people use NayNay for
+
+One person can hold several roles, for example a trainer who also owns a horse and works part time at a barn.
+
+- Owners: a profile for each horse with health records, documents, feeding and medication programs, training and rehab plans, and competition records. They schedule visits, message their barn and pros, and choose who is connected to their horse.
+- Barns and staff: daily tasks for whoever is on shift, staff hours and schedules, feed and medication logs, monthly board billing with integrated payments (in development), and one schedule across every horse in the barn.
+- Professionals: exams, vaccinations, lab results and treatment plans, client scheduling and booking, and deposits, lesson packs and integrated payments (in development).
+
+Integrated payments means billing that collects, not a manual record of bills. As designed, board is charged automatically each month to the card or bank account an owner keeps on file, a failed charge is retried and both sides are told, and invoices update themselves when paid. Clients can also pay by tap-to-pay, and cash and checks can be recorded.
+
+People sign in to NayNay with email and password, or with Google.
+
+## MCP server (coming soon)
+
+An MCP (Model Context Protocol) server is planned so people can use their NayNay data in an AI assistant. It is intended to work with Claude, ChatGPT and Copilot.
+
+- Decided: a barn's staff hours, pay rates and amounts owed are meant to be readable through the API, so a connector can bring them into payroll and accounting tools. NayNay does not pay staff itself.
+- Not announced: the server address, the tool list, the sign-in method, and whether it will change data or only read it.
+- Early access: https://naynay.app/contact.html?topic=developer
+
+## Sign in with NayNay (in development)
+
+NayNay Connect is a button that a partner site, such as a show or race registration platform, puts on its own page. It is planned to work like this:
+
+1. The platform applies, NayNay reviews it, and an approved platform gets a client ID.
+2. The platform adds the button and lists the scopes it needs.
+3. A horse's owner clicks the button and signs in to NayNay, or creates an account.
+4. NayNay shows who is asking and what for, and the owner picks which horses to share.
+5. The owner approves or declines, and goes back to the platform either way.
+
+### Scopes
+
+There are four:
+
+- `horse_profile`: breed, age, sex, color, and registration or pedigree numbers
+- `vaccination_records`: each vaccination's name, date and next due date, marked vet-confirmed or owner-documented
+- `test_results`: recent lab and diagnostic results, such as Coggins/EIA, marked vet-confirmed or owner-documented
+- `owner_info`: the approving owner's name, phone and email
+
+### Permission rules
+
+- Only the horse's owner can approve. Connected trainers, vets and barns cannot.
+- Approval covers only the horses the owner picks.
+- The owner approves or declines the full set of requested scopes.
+- Each approval sends one copy of the record as it stands then. It is not an ongoing sync.
+- Anything missing from the record is reported as not on file.
+- The owner can revoke access at any time. That stops further sharing but does not remove data already sent.
+
+## API (in development)
+
+Planned as read-only access for approved platforms. It is limited to the four scopes above, the owner's approval, and the platform's client ID. There is no public endpoint or reference documentation yet.
+
+## Links
+
+- [Home](https://naynay.app/)
+- [Agents & Devs](https://naynay.app/developers.html)
+- [Contact and applications](https://naynay.app/contact.html?topic=developer)
+- [About](https://naynay.app/about.html)
+- [Privacy Policy](https://naynay.app/privacy.html)
+- [Terms of Service](https://naynay.app/terms.html)
